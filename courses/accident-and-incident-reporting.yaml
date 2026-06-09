@@ -1,0 +1,314 @@
+course_id: accident-and-incident-reporting
+course_title: Accident and Incident Reporting in Adult Social Care
+category: governance
+level: induction
+audience: Adult social care workers who need to identify, escalate, document and learn
+  from accidents, incidents and near misses.
+duration_minutes: 45
+source_policies:
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+- policy_code: HR02
+  title: Health and Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/risk
+    assessment/HR02-Health and Safety Policy and Procedure.md
+learning_objectives:
+- Distinguish between accidents, incidents and near misses.
+- Know what to do immediately after an event.
+- Record information accurately, factually and promptly.
+- Understand when escalation or external reporting may be required.
+- Support a learning culture that improves safety.
+slides:
+- slide_number: 1
+  slide_title: Why Reporting Matters
+  purpose: Introduce the purpose of reporting.
+  key_points:
+  - Reporting protects people and improves care
+  - It supports investigation and follow-up action
+  - It helps meet legal and regulatory duties
+  - Near misses matter too
+  speaker_notes: Start with the message that reporting is about safety and learning,
+    not just paperwork. Good reporting helps organisations respond well in the moment
+    and improve systems over time.
+  suggested_visual: Incident report linking to safety improvement outcomes
+- slide_number: 2
+  slide_title: Accident, Incident or Near Miss?
+  purpose: Define the main categories clearly.
+  key_points:
+  - Accident: unplanned event causing injury or harm
+  - Incident: event affecting safety, care or security
+  - Near miss: event that could have caused harm but did not
+  - All may require reporting
+  speaker_notes: Learners often use these terms loosely. Clarifying them helps staff
+    recognise what needs recording and escalation, especially where no injury occurred
+    but risk was present.
+  suggested_visual: Three-column comparison chart
+- slide_number: 3
+  slide_title: Immediate Priorities After an Event
+  purpose: Explain what happens first.
+  key_points:
+  - Make the area safe
+  - Give or seek urgent care if needed
+  - Escalate to the right person promptly
+  - Preserve key facts and evidence where appropriate
+  speaker_notes: Safety and immediate care come before paperwork. Once the situation
+    is stable, staff should follow the reporting route without delay.
+  suggested_visual: Step sequence from event to immediate response
+- slide_number: 4
+  slide_title: What Good Records Look Like
+  purpose: Teach accurate and defensible documentation.
+  key_points:
+  - Record facts, not assumptions
+  - Include time, place, people involved and what happened
+  - Document actions taken and who was informed
+  - Write as soon as possible while details are fresh
+  speaker_notes: Explain the difference between observation and opinion. Good reports
+    are clear, factual and useful to anyone reviewing the event later.
+  suggested_visual: Example incident form with factual fields highlighted
+- slide_number: 5
+  slide_title: Escalation and External Reporting
+  purpose: Introduce the idea of wider notification requirements.
+  key_points:
+  - Some events need urgent management escalation
+  - Some may need external notification under specific rules
+  - Follow local procedures for reportable events
+  - Ask if unsure, do not guess
+  speaker_notes: Keep this high-level and practical. Staff do not need to memorise
+    every regulation, but they do need to understand that some events carry additional
+    reporting duties.
+  suggested_visual: Escalation ladder with internal and external pathways
+- slide_number: 6
+  slide_title: Learning from Incidents
+  purpose: Connect reporting to improvement.
+  key_points:
+  - Review causes and contributory factors
+  - Update risk assessments or care arrangements if needed
+  - Share learning appropriately
+  - Reduce repeat harm
+  speaker_notes: Emphasise that learning culture means using events to improve systems,
+    not just completing forms. Good follow-up can prevent a more serious future incident.
+  suggested_visual: Cause-to-action improvement loop
+- slide_number: 7
+  slide_title: Confidentiality and Respect
+  purpose: Reinforce privacy and professionalism.
+  key_points:
+  - Share information on a need-to-know basis
+  - Keep records secure
+  - Be respectful in wording
+  - Avoid blame-filled or emotional language
+  speaker_notes: Incident reporting often involves sensitive information about staff
+    and service users. Clear, respectful language and secure handling are essential.
+  suggested_visual: Locked file and respectful communication icon set
+- slide_number: 8
+  slide_title: Common Reporting Mistakes to Avoid
+  purpose: Prevent poor practice.
+  key_points:
+  - Delayed reporting
+  - Missing key facts
+  - Writing opinions as facts
+  - Failing to escalate near misses
+  speaker_notes: This slide helps learners spot weak habits that undermine safety.
+    Stress that near misses can be just as important as accidents when it comes to
+    prevention.
+  suggested_visual: Red cross checklist of reporting mistakes
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the reporting standard expected.
+  key_points:
+  - Respond first, record promptly
+  - Be factual and clear
+  - Escalate concerns properly
+  - Learn from every event
+  speaker_notes: Close by framing reporting as part of professional, safe care. Encourage
+    staff to report early rather than second-guess whether something is important
+    enough.
+  suggested_visual: Summary graphic with notebook, alert and learning icons
+quiz_questions:
+- question: What is a near miss?
+  options:
+    A: An event that definitely caused serious injury
+    B: An event that could have caused harm but did not
+    C: A routine daily care task
+    D: An issue that should never be recorded
+  correct_answer: B
+  explanation: A near miss is a warning sign that harm could have happened and should
+    still be reported.
+- question: What should come before completing paperwork?
+  options:
+    A: Leaving the scene without telling anyone
+    B: Making the situation safe and responding to immediate needs
+    C: Asking social media for advice
+    D: Guessing who was at fault
+  correct_answer: B
+  explanation: Immediate safety and care needs are the first priority.
+- question: Which type of wording is best in an incident report?
+  options:
+    A: Factual and specific
+    B: Emotional and blaming
+    C: Vague and rushed
+    D: Based on rumours
+  correct_answer: A
+  explanation: Incident reports should be accurate, factual and clear.
+- question: Why should near misses be reported?
+  options:
+    A: They show where systems may need improvement
+    B: They are not important
+    C: They only matter if a manager is watching
+    D: They replace risk assessments
+  correct_answer: A
+  explanation: Near misses help identify risk and prevent future harm.
+- question: What should you do if you are unsure whether an incident needs escalation?
+  options:
+    A: Ignore it
+    B: Ask and follow procedure
+    C: Delete the record
+    D: Wait several days
+  correct_answer: B
+  explanation: When unsure, staff should seek guidance and follow the reporting route
+    rather than guessing.
+- question: Which description best matches an accident?
+  options:
+    A: An unplanned event causing injury or harm
+    B: A planned review meeting
+    C: A harmless rumour
+    D: Any event that only affects paperwork
+  correct_answer: A
+  explanation: An accident is an unplanned event that results in injury or harm.
+- question: What information should usually be included in a good incident record?
+  options:
+    A: Time, place, people involved, what happened and actions taken
+    B: Only the name of the person writing it
+    C: Opinions about personality
+    D: Anything remembered weeks later
+  correct_answer: A
+  explanation: Good records are factual, timely and detailed enough to support review.
+- question: Why is it important to write the report as soon as possible?
+  options:
+    A: Because fresh details are less likely to be forgotten
+    B: Because reports cannot be edited later
+    C: Because delay improves accuracy
+    D: Because only same-day reports are legal
+  correct_answer: A
+  explanation: Prompt recording helps keep the information accurate and complete.
+- question: What does “record facts, not assumptions” mean?
+  options:
+    A: Write only what you observed or were told clearly, without guessing motives
+    B: Leave out important detail
+    C: Choose the most likely cause even if unconfirmed
+    D: Use dramatic language to show concern
+  correct_answer: A
+  explanation: Reports should separate direct facts from opinions or speculation.
+- question: Why might some incidents need urgent management escalation?
+  options:
+    A: Because they may involve serious harm, ongoing risk or wider reporting duties
+    B: Because managers enjoy paperwork
+    C: Because all minor issues need external press statements
+    D: Because escalation replaces first aid
+  correct_answer: A
+  explanation: Serious or significant events may need immediate oversight and additional
+    action.
+- question: How should incident information be handled?
+  options:
+    A: Shared freely with anyone who is curious
+    B: Kept secure and shared on a need-to-know basis
+    C: Posted in group chats for discussion
+    D: Stored only in personal notebooks
+  correct_answer: B
+  explanation: Incident records often contain sensitive information and must be handled
+    professionally.
+- question: Which is a common reporting mistake?
+  options:
+    A: Promptly escalating a near miss
+    B: Writing opinions as if they were facts
+    C: Recording who was informed
+    D: Making the area safe first
+  correct_answer: B
+  explanation: Mixing opinion with fact weakens the quality and reliability of the
+    report.
+- question: What is the benefit of preserving key evidence where appropriate?
+  options:
+    A: It supports accurate review and investigation
+    B: It delays care unnecessarily
+    C: It removes the need to report
+    D: It is only useful for fictional scenarios
+  correct_answer: A
+  explanation: Relevant evidence can help establish what happened and what needs to
+    change.
+- question: Why should an incident report avoid blame-filled language?
+  options:
+    A: Because professional, respectful wording supports fair review
+    B: Because blame always improves learning
+    C: Because feelings matter more than facts
+    D: Because no one should ever be told about risk
+  correct_answer: A
+  explanation: Neutral language helps others understand the event without distorting
+    the facts.
+- question: What should happen after incident review identifies contributory factors?
+  options:
+    A: Risk assessments or care arrangements should be updated if needed
+    B: The original report should be destroyed
+    C: The event should never be discussed again
+    D: Only the person involved should know
+  correct_answer: A
+  explanation: Learning should lead to practical changes that reduce future risk.
+- question: Which event most clearly counts as a near miss?
+  options:
+    A: A service user slips but is caught before hitting the floor
+    B: A planned medication round
+    C: A staff member attends training
+    D: A scheduled fire drill
+  correct_answer: A
+  explanation: A near miss is an event where harm almost happened but was avoided.
+- question: Why is reporting part of a learning culture rather than just administration?
+  options:
+    A: Because it helps improve systems and prevent repeat harm
+    B: Because forms are the main purpose of care
+    C: Because it removes the need for judgement
+    D: Because every report proves someone is guilty
+  correct_answer: A
+  explanation: Good reporting turns events into learning and safer future practice.
+- question: What should you do if someone needs urgent medical help after an incident?
+  options:
+    A: Finish the form first
+    B: Seek emergency help and appropriate care without delay
+    C: Wait to see if the problem resolves tomorrow
+    D: Only tell a colleague at the end of the shift
+  correct_answer: B
+  explanation: Immediate clinical or emergency needs must always come before documentation.
+- question: Why should who was informed be included in the record?
+  options:
+    A: It shows what escalation took place and supports accountability
+    B: It is not relevant to incident management
+    C: It replaces the description of the event
+    D: It should only be remembered verbally
+  correct_answer: A
+  explanation: Documenting who was informed helps show the reporting pathway and follow-up
+    action.
+- question: Which statement best reflects good reporting practice in social care?
+  options:
+    A: Report promptly, be clear and factual, and escalate properly
+    B: Only report if someone insists
+    C: Wait until all facts are perfect before saying anything
+    D: Record events informally to save time
+  correct_answer: A
+  explanation: Strong reporting practice supports immediate safety, organisational
+    learning and accountability.
+compliance_notes:
+- Accidents, incidents and near misses should be reported promptly according to procedure.
+- Records should be factual, timely and secure.
+- Significant events may require internal escalation and additional external notification.
+handoff_prompt: 'Turn this into a clean, practical reporting deck for care staff with
+  strong visual structure. Use comparison charts for accident/incident/near miss,
+  flow diagrams for immediate response, and examples of good factual recording. Keep
+  the tone professional and confidence-building, showing that reporting is about safety,
+  learning and accountability rather than blame.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

@@ -1,0 +1,437 @@
+course_id: equality-dignity-human-rights
+course_title: Equality, Dignity and Human Rights
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 40
+source_policies:
+- policy_code: CR29
+  title: Equality, Diversity and Human Rights Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR29-Equality, Diversity and Human Rights Policy and Procedure.md
+- policy_code: CR21
+  title: Dignity, Respect and Choice Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR21-Dignity, Respect and Choice Policy and Procedure.md
+learning_objectives:
+- Identify the nine protected characteristics under the Equality Act 2010
+- Explain how the Human Rights Act 1998 applies to adult social care
+- Describe how to deliver care that upholds dignity, respect and choice
+- Know the duty to make reasonable adjustments for people with disabilities
+- Recognise and challenge discrimination, bullying and harassment
+- Understand the importance of person-centred care planning in promoting rights
+slides:
+- slide_number: 1
+  slide_title: Why Equality, Dignity and Human Rights Matter in Care
+  purpose: Set the context and explain why these principles are central to good care
+  key_points:
+  - Good care is rights-respecting care — where there is poor care, rights are being
+    rejected
+  - People's human rights need the most protection when they are most dependent on
+    others
+  - The CQC assesses whether care respects dignity, equality and human rights
+  - Legislation including the Equality Act 2010, Human Rights Act 1998 and Mental
+    Capacity Act 2005 underpins these duties
+  speaker_notes: 'Open with the CQC''s statement that rights-respecting care is good
+    care. When rights are ignored, poor care follows. This is not about box-ticking
+    — it is about treating every person as a unique individual with the same fundamental
+    rights as everyone else.
+
+    '
+  suggested_visual: 'Shield icon with a person silhouette inside, surrounded by words:
+    Dignity, Equality, Rights, Choice'
+- slide_number: 2
+  slide_title: The Equality Act 2010 — Protected Characteristics
+  purpose: Introduce the nine characteristics that are protected by law
+  key_points:
+  - Age
+  - Disability
+  - Gender reassignment
+  - Marriage and civil partnership
+  - Pregnancy and maternity
+  - Race (including ethnic or national origins, colour or nationality)
+  - Religion or belief (including lack of belief)
+  - Sex
+  - Sexual orientation
+  speaker_notes: 'List each characteristic clearly. Explain that the Equality Act
+    makes it unlawful to discriminate against anyone because of these characteristics
+    — in the workplace and in the delivery of services. Give a care-relevant example
+    for each, such as not offering the same activities to older and younger service
+    users, or failing to accommodate religious dietary needs.
+
+    '
+  suggested_visual: Nine icons in a grid, one per characteristic, with the Equality
+    Act 2010 title above
+- slide_number: 3
+  slide_title: The Human Rights Act 1998 — Key Articles for Social Care
+  purpose: Highlight the human rights most relevant to care delivery
+  key_points:
+  - 'Article 2 — Right to life: take reasonable steps to protect life'
+  - 'Article 3 — Freedom from torture and inhuman or degrading treatment: this must
+    never be breached'
+  - 'Article 5 — Right to liberty: restrict freedom only when lawful and necessary'
+  - 'Article 8 — Right to private and family life: respect privacy, relationships
+    and personal choices'
+  - 'Article 14 — Freedom from discrimination: rights apply equally to everyone'
+  speaker_notes: 'Focus on Articles 3, 5 and 8 as the most commonly relevant in care.
+    Article 3 is absolute — there is no excuse for degrading treatment, ever. Article
+    8 means respecting privacy during personal care, supporting contact with family,
+    and not imposing blanket restrictions.
+
+    '
+  suggested_visual: Five article boxes with icons — heart (life), shield (no torture),
+    key (liberty), house (private life), equals sign (no discrimination)
+- slide_number: 4
+  slide_title: Dignity and Respect in Practice
+  purpose: Translate principles into everyday care behaviours
+  key_points:
+  - Treat every person with warmth, kindness and compassion
+  - Address people in the way they prefer
+  - Respect personal preferences, lifestyle and care choices
+  - Ensure privacy during personal care and respect preferences about who provides
+    it
+  - Never leave someone in an undignified situation
+  - Support independence — do not do things for people that they can do themselves
+  speaker_notes: 'Dignity is not abstract — it is in the detail. Knocking before entering,
+    closing curtains during personal care, asking how someone wants to be addressed.
+    Reference SCIE''s definition: people feel their dignity is respected when care
+    is delivered with human warmth and empathy.
+
+    '
+  suggested_visual: Split image — left side shows respectful care interaction, right
+    side lists practical behaviours
+- slide_number: 5
+  slide_title: Choice and Control
+  purpose: Explain how to empower service users to make their own decisions
+  key_points:
+  - The Care Act 2014 places individual wellbeing and control at the centre of care
+  - Service users should be involved in all decisions affecting their care
+  - Support people to make choices — even small ones like what to eat, wear or do
+  - Where someone has capacity, they have the right to take risks, including unwise
+    ones
+  - Record choice, control and consent in daily care records
+  speaker_notes: 'Choice is not just about big decisions — it is about everyday moments.
+    What time to get up, what to have for breakfast, whether to go for a walk. Staff
+    should value the time spent supporting decisions as much as the time spent doing
+    tasks. If someone chooses not to follow a suggestion, respect it.
+
+    '
+  suggested_visual: Person icon with branching arrows showing different choices, with
+    a tick mark on each
+- slide_number: 6
+  slide_title: Reasonable Adjustments
+  purpose: Explain the duty to make adjustments so disabled people can access services
+    equally
+  key_points:
+  - The Equality Act 2010 requires reasonable adjustments to remove barriers for disabled
+    people
+  - 'Examples include: large print, easy read, hearing loops, interpreters, accessible
+    environments'
+  - Adjustments should be individual — recorded in the care plan and reviewed regularly
+  - 'Consider: how effective the adjustment will be, practicality, cost and available
+    resources'
+  - The Accessible Information Standard requires providers to meet communication needs
+  speaker_notes: 'Reasonable adjustments are not optional — they are a legal duty.
+    Walk through practical examples relevant to domiciliary care, such as allowing
+    extra time for visits, providing information in easy read, or arranging calls
+    at a time of day that suits the person. Emphasise that adjustments should be reviewed
+    regularly as needs change.
+
+    '
+  suggested_visual: Before/after comparison — barrier on left, adjustment on right,
+    with examples listed
+- slide_number: 7
+  slide_title: Person-Centred Care Planning
+  purpose: Show how care plans promote and protect individual rights
+  key_points:
+  - Care plans should celebrate uniqueness — reflecting the person's wishes, values,
+    culture and beliefs
+  - Identify personal, cultural, social and religious needs as part of the assessment
+  - Remove blanket rules — tailor care to the individual
+  - Support community links, hobbies, interests and relationships
+  - Review care plans regularly and involve the service user in every review
+  speaker_notes: 'A good care plan is a living document that reflects who the person
+    is, not just what tasks need doing. It should show knowledge of the person''s
+    history, preferences and aspirations. Use personal history documents to capture
+    what matters to the individual.
+
+    '
+  suggested_visual: Care plan document icon with a person silhouette and personalised
+    elements — culture, faith, hobbies, relationships
+- slide_number: 8
+  slide_title: Recognising and Challenging Discrimination
+  purpose: Help staff identify discriminatory behaviour and know how to respond
+  key_points:
+  - Discrimination can be direct (treating someone less favourably) or indirect (applying
+    a rule that disadvantages a group)
+  - It can come from staff, other service users, family members or visitors
+  - Bullying, harassment and discriminatory language are never acceptable
+  - Staff must challenge poor practice and report concerns promptly
+  - Training on unconscious bias helps ensure fair treatment
+  speaker_notes: 'Give practical examples — refusing to provide personal care respectfully
+    to someone because of their gender identity, or making assumptions about someone''s
+    abilities based on their age. Emphasise that staff have a duty to challenge discrimination
+    even if it is unintentional. Use the whistleblowing procedure if concerns are
+    not addressed.
+
+    '
+  suggested_visual: Red cross over discriminatory behaviour icons, with a green tick
+    over respectful alternatives
+- slide_number: 9
+  slide_title: Freedom of Thought, Religion and Expression
+  purpose: Cover Articles 9 and 10 of the Human Rights Act in a care context
+  key_points:
+  - Service users have the right to hold and practise their beliefs, thoughts and
+    religion
+  - Staff should support religious or spiritual practices including dietary needs,
+    dress and worship
+  - Service users have the right to express their opinions, preferences and identity
+    freely
+  - Staff should listen to, value and respect individual views
+  - Expression must be exercised respectfully without causing distress to others
+  speaker_notes: 'These rights are important in diverse care settings. A service user
+    who wants to attend a place of worship should be supported to do so. Similarly,
+    respecting someone''s right to express their identity — including gender identity
+    — is fundamental to person-centred care.
+
+    '
+  suggested_visual: Icons for different faiths and a speech bubble, unified under
+    an umbrella of "respect"
+- slide_number: 10
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Rights-respecting care is good care — and it is everyone's responsibility
+  - Know the nine protected characteristics and challenge discrimination wherever
+    you see it
+  - Uphold dignity in every interaction — knock, ask, listen, respect
+  - Make reasonable adjustments so everyone can access services equally
+  - Person-centred care plans are the practical expression of equality and rights
+  - If in doubt, ask — and always report concerns
+  speaker_notes: 'Close by reminding learners that equality, dignity and human rights
+    are not separate from care — they are the foundation of it. Encourage them to
+    reflect on their own practice and to challenge anything that does not meet these
+    standards.
+
+    '
+  suggested_visual: Checklist summary graphic with tick marks against each key point
+quiz_questions:
+- question: How many protected characteristics are listed in the Equality Act 2010?
+  options:
+    A: Six
+    B: Seven
+    C: Nine
+    D: Twelve
+  correct_answer: C
+  explanation: 'The Equality Act 2010 lists nine protected characteristics: age, disability,
+    gender reassignment, marriage and civil partnership, pregnancy and maternity,
+    race, religion or belief, sex, and sexual orientation.'
+- question: 'Article 3 of the Human Rights Act 1998 states that:'
+  options:
+    A: Everyone has the right to liberty
+    B: No one shall be subjected to torture or inhuman or degrading treatment
+    C: Everyone has the right to respect for private and family life
+    D: Everyone has the right to freedom of expression
+  correct_answer: B
+  explanation: Article 3 is absolute — it can never be breached under any circumstances.
+    It prohibits torture and inhuman or degrading treatment or punishment.
+- question: A service user asks to attend a church service on Sunday morning. What
+    should you do?
+  options:
+    A: Explain that staffing levels do not allow it
+    B: Support them to attend, making reasonable adjustments if needed
+    C: Suggest they watch a service on television instead
+    D: Check with their family first
+  correct_answer: B
+  explanation: Article 9 of the Human Rights Act protects freedom of thought, conscience
+    and religion. Staff should support service users to practise their faith, making
+    reasonable adjustments to enable this.
+- question: What is a reasonable adjustment?
+  options:
+    A: A change to the service user's care plan that the manager decides is needed
+    B: A change made to remove barriers so a disabled person can access services on
+      an equal basis
+    C: An adjustment to staffing levels during busy periods
+    D: A temporary change to working hours for staff with caring responsibilities
+  correct_answer: B
+  explanation: Under the Equality Act 2010, reasonable adjustments are changes made
+    to remove barriers for disabled people. Examples include providing information
+    in large print, using interpreters, or adjusting the timing of visits.
+- question: Which of the following best describes person-centred care?
+  options:
+    A: Following the same routine for every service user to ensure consistency
+    B: Tailoring care to the individual's needs, preferences, values and wishes
+    C: Letting the service user do everything themselves without support
+    D: Asking the family to decide what care the person should receive
+  correct_answer: B
+  explanation: Person-centred care means tailoring care to the individual. It involves
+    knowing the person, respecting their choices, and ensuring care plans reflect
+    their unique needs, preferences, values and wishes.
+- question: Which of these is one of the nine protected characteristics?
+  options:
+    A: Social class
+    B: Education level
+    C: Sexual orientation
+    D: Employment status
+  correct_answer: C
+  explanation: Sexual orientation is one of the protected characteristics under the
+    Equality Act 2010. Social class, education level and employment status are not
+    listed protected characteristics.
+- question: What does Article 8 of the Human Rights Act protect in a care setting?
+  options:
+    A: The right to private and family life
+    B: The right to own property without limits
+    C: The right to vote in local elections
+    D: The right to avoid all risk
+  correct_answer: A
+  explanation: Article 8 covers private and family life. In social care this includes
+    privacy during personal care, respect for relationships and support for personal
+    choices.
+- question: Which everyday action best promotes dignity during personal care?
+  options:
+    A: Discussing the person’s needs in the hallway so colleagues can hear
+    B: Closing curtains, asking permission and explaining what you are doing
+    C: Completing the task as quickly as possible without conversation
+    D: Ignoring the person’s preference about who provides care
+  correct_answer: B
+  explanation: Dignity is upheld through respectful behaviours such as asking consent,
+    preserving privacy and explaining care in a kind, calm way.
+- question: What is indirect discrimination?
+  options:
+    A: Treating someone less favourably because of a protected characteristic
+    B: Ignoring an allegation because it was not written down
+    C: Applying a rule to everyone that disadvantages a particular group
+    D: Making a reasonable adjustment for one person
+  correct_answer: C
+  explanation: Indirect discrimination happens when a seemingly neutral rule or practice
+    puts people with a protected characteristic at a disadvantage.
+- question: Why is choice and control important in adult social care?
+  options:
+    A: Because staff work more quickly when service users choose everything in advance
+    B: Because wellbeing includes being involved in decisions and having control over
+      daily life
+    C: Because families must always approve the person’s decisions
+    D: Because care plans are optional if the person makes choices
+  correct_answer: B
+  explanation: The Care Act puts individual wellbeing at the centre, and that includes
+    choice, control and involvement in decisions about care and support.
+- question: Which action best reflects support for independence?
+  options:
+    A: Doing every task for the person to save time
+    B: Encouraging the person to do what they can for themselves with support if needed
+    C: Stopping the person trying in case they make a mistake
+    D: Letting relatives decide what tasks the person should attempt
+  correct_answer: B
+  explanation: Promoting dignity includes supporting independence rather than taking
+    over tasks the person can still do with the right support.
+- question: What should a good person-centred care plan include?
+  options:
+    A: Only the tasks staff must complete on each visit
+    B: The manager’s preferred routine for the household
+    C: The person’s wishes, values, culture, beliefs, relationships and goals
+    D: Only medication times and appointment dates
+  correct_answer: C
+  explanation: The course explains that a strong care plan reflects the whole person,
+    not just tasks. It should capture what matters to them and how their rights will
+    be respected.
+- question: A service user prefers to be addressed by a chosen name. What should staff
+    do?
+  options:
+    A: Use their legal name only
+    B: Use the chosen name and record the preference in the care plan
+    C: Ask other service users what they think
+    D: Ignore the request if staff find it unfamiliar
+  correct_answer: B
+  explanation: Using the way a person wishes to be addressed is a simple but important
+    part of dignity, identity and respect.
+- question: What is the purpose of the Accessible Information Standard?
+  options:
+    A: To reduce printing costs in social care
+    B: To ensure people’s communication needs are identified and met
+    C: To standardise care plans into one format
+    D: To replace interpreters with written leaflets
+  correct_answer: B
+  explanation: The Accessible Information Standard supports disabled people and others
+    with communication needs by requiring providers to identify, record, share and
+    meet those needs.
+- question: If you hear a colleague make discriminatory remarks about a service user,
+    what should you do?
+  options:
+    A: Ignore it unless the family complains
+    B: Challenge it appropriately and report it in line with policy
+    C: Repeat it to others so they are aware
+    D: Wait until the next annual training session
+  correct_answer: B
+  explanation: Discriminatory language and behaviour must be challenged and reported.
+    Staff have a duty to promote equality and protect people from poor practice.
+- question: What does Article 14 of the Human Rights Act do?
+  options:
+    A: Creates the nine protected characteristics
+    B: Protects freedom of expression only
+    C: Requires rights to be enjoyed without discrimination
+    D: Allows services to limit privacy for convenience
+  correct_answer: C
+  explanation: Article 14 means the rights in the Human Rights Act must be applied
+    fairly and without discrimination.
+- question: Why should blanket rules be avoided in care planning?
+  options:
+    A: Because they are always cheaper
+    B: Because they can ignore individual rights, preferences and needs
+    C: Because care workers do not need any structure
+    D: Because only managers may set routines
+  correct_answer: B
+  explanation: Blanket rules often undermine person-centred care by treating everyone
+    the same rather than responding to individual wishes, risks and rights.
+- question: Which statement best reflects a rights-respecting approach to risk?
+  options:
+    A: Any risky choice should be stopped immediately
+    B: People with capacity may choose to take risks, including unwise ones
+    C: Risk decisions should be made only by family members
+    D: Rights do not apply once someone starts receiving care
+  correct_answer: B
+  explanation: Rights-respecting care recognises that adults with capacity can make
+    choices others may see as unwise. Staff should support informed choice rather
+    than remove control automatically.
+- question: How can staff support a person’s culture or beliefs in daily care?
+  options:
+    A: By applying the same routine to everyone for fairness
+    B: By asking about important preferences and reflecting them in care delivery
+    C: By leaving all cultural issues to family members
+    D: By only considering religion during holidays
+  correct_answer: B
+  explanation: Good care involves understanding and respecting the person’s cultural,
+    social and religious needs and making sure these are reflected in the care plan
+    and daily support.
+- question: Which statement best summarises equality, dignity and human rights in
+    care?
+  options:
+    A: They are optional extras if time allows
+    B: They are mainly the responsibility of senior managers
+    C: They are the foundation of good care and should guide every interaction
+    D: They apply only when a complaint is made
+  correct_answer: C
+  explanation: The course makes clear that equality, dignity and human rights are
+    not separate from care quality — they are central to it.
+compliance_notes:
+- Meets CQC Regulation 10 — Dignity and respect
+- Aligns with the Equality Act 2010 and Human Rights Act 1998
+- Supports CQC quality statements on treating people as individuals (QSC2), kindness
+  and dignity (QSC1), and independence, choice and control (QSC3)
+- References the Accessible Information Standard and the Mental Capacity Act 2005
+handoff_prompt: 'Create a professional e-learning slide deck for "Equality, Dignity
+  and Human Rights" aimed at adult social care staff.
+
+  The course has 10 slides covering: why these principles matter, the Equality Act
+  2010 protected characteristics, key Human Rights Act articles, dignity and respect
+  in practice, choice and control, reasonable adjustments, person-centred care planning,
+  recognising discrimination, freedom of thought and expression, and a summary. Use
+  inclusive, diverse imagery and clear icons. Keep text concise with bullet points.
+  Use a warm, professional colour scheme.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

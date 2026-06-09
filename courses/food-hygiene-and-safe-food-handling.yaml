@@ -1,0 +1,331 @@
+course_id: food-hygiene-and-safe-food-handling
+course_title: Food Hygiene and Safe Food Handling
+category: safety
+level: induction
+audience: Adult social care staff who store, prepare, cook or serve food as part of
+  care.
+duration_minutes: 45
+source_policies:
+- policy_code: KH08
+  title: Food Hygiene Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/support devices/hygiene/KH08-Food
+    Hygiene Policy and Procedure.md
+learning_objectives:
+- Explain the basics of food hygiene in home and care settings.
+- Store, prepare, cook and cool food safely.
+- Prevent cross-contamination, including around raw food and care tasks.
+- Recognise when food, equipment or the environment is unsafe and needs action.
+slides:
+- slide_number: 1
+  slide_title: Why food hygiene matters
+  purpose: Set the scene for safe food support in care.
+  key_points:
+  - Unsafe food handling can cause serious illness
+  - Food support should meet both safety and nutritional needs
+  - Good hygiene protects the person, staff and the home environment
+  speaker_notes: Food preparation in social care is often part of a wider support
+    task, but it still carries real safety risks. People using services may be older,
+    unwell or more vulnerable to food-borne illness. Safe handling is therefore a
+    basic care standard, not an optional extra.
+  suggested_visual: Kitchen and care icons linked by a safety shield.
+- slide_number: 2
+  slide_title: Personal hygiene before food handling
+  purpose: Teach the first barrier against contamination.
+  key_points:
+  - Wash hands properly before handling food and after care tasks
+  - Protect clothing and use clean PPE where needed
+  - Do not prepare food if you are unwell with vomiting or diarrhoea
+  speaker_notes: Personal hygiene is one of the strongest controls against food poisoning.
+    In care settings there is also a risk of cross-over between personal care tasks
+    and food tasks, so handwashing and changing protective items matter even more.
+    Clean habits prevent harmful bacteria spreading.
+  suggested_visual: Handwashing sequence with apron and glove reminders.
+- slide_number: 3
+  slide_title: Safe food storage
+  purpose: Explain how to keep food safe before use.
+  key_points:
+  - Store chilled and frozen foods promptly
+  - Keep raw meat sealed and below ready-to-eat foods
+  - Label defrosted or cooled food clearly and watch fridge or freezer performance
+  speaker_notes: Food storage starts as soon as shopping arrives. Chilled food should
+    go into the fridge promptly and frozen food into the freezer. If a fridge or freezer
+    is not maintaining a safe temperature, staff should report it and record the concern.
+  suggested_visual: Fridge shelf diagram showing raw food on the bottom shelf.
+- slide_number: 4
+  slide_title: Preparing food safely
+  purpose: Cover safe set-up before cooking or serving.
+  key_points:
+  - Use clean surfaces, utensils and cloths
+  - Wash fruit and vegetables and keep soil away from other foods
+  - Separate food preparation from care activities to reduce contamination
+  speaker_notes: Preparation areas should be clean and organised before food is handled.
+    Reusing dirty cloths or mixing care and kitchen tasks without cleaning raises
+    the risk of cross-contamination. A few simple routines prevent many avoidable
+    problems.
+  suggested_visual: Kitchen prep station with clean board, knife and wiped surface.
+- slide_number: 5
+  slide_title: Cooking and reheating
+  purpose: Show how heat controls harmful bacteria.
+  key_points:
+  - Cook food thoroughly and check it is piping hot throughout
+  - Follow instructions for microwaves and prepared foods
+  - Reheat safely and avoid casual reheating of high-risk items
+  speaker_notes: Thorough cooking and reheating kill many harmful bacteria. Staff
+    should take extra care with poultry, meat dishes, rice and other higher-risk foods.
+    Food must be hot enough to be safe but not so hot that it could burn the person’s
+    mouth.
+  suggested_visual: Thermometer and steaming plate beside common high-risk foods.
+- slide_number: 6
+  slide_title: Cooling, leftovers and defrosting
+  purpose: Manage the risk after cooking.
+  key_points:
+  - Cool food promptly in a clean place before refrigerating
+  - Do not leave food out for long periods
+  - Defrost safely, label clearly and follow use-by guidance
+  speaker_notes: Food can become unsafe during cooling just as easily as during cooking.
+    The policy advises cooling cooked food ideally within about 90 minutes before
+    refrigerating. Leftovers and defrosted foods need clear dates so nobody is guessing
+    later.
+  suggested_visual: Timeline graphic from cook to cool to label to refrigerate.
+- slide_number: 7
+  slide_title: Preventing cross-contamination
+  purpose: Reinforce one of the most common causes of food-borne illness.
+  key_points:
+  - Keep raw and cooked foods separate
+  - Clean surfaces and equipment after raw food use
+  - Do not leave dirty cloths or towels on food preparation surfaces
+  speaker_notes: Cross-contamination can happen through hands, knives, chopping boards,
+    cloths, packaging and drips in the fridge. In care work it can also happen when
+    staff move between personal care and food tasks without proper cleaning. Clean
+    separation is simple and effective.
+  suggested_visual: Split-screen do and do not graphic for raw and cooked foods.
+- slide_number: 8
+  slide_title: Allergies, individual needs and high-risk foods
+  purpose: Link food safety to person-centred care.
+  key_points:
+  - Check care plans for allergies, intolerances, diabetes, dysphagia or other needs
+  - Take extra care with high-risk foods such as cooked meats, dairy products and
+    cooked rice
+  - Serve food that is safe, suitable and enjoyable for the individual
+  speaker_notes: Food hygiene is not only about bacteria. People may have allergies,
+    swallowing risks or specific dietary needs that must be respected. Staff should
+    always use the care plan and ask when unsure rather than making assumptions.
+  suggested_visual: Plate graphic with allergy, texture and diabetes icons.
+- slide_number: 9
+  slide_title: Cleaning, checks and reporting concerns
+  purpose: Close with ongoing standards and escalation.
+  key_points:
+  - Clean up thoroughly after preparing food
+  - Report faulty fridges, unsafe food, pest concerns or repeated poor practice
+  - Record concerns and follow local guidance when food safety is in doubt
+  speaker_notes: A safe kitchen is maintained through daily habits, not occasional
+    deep cleans alone. Staff should feel confident to stop and report unsafe situations
+    rather than carrying on. Good reporting prevents food-related illness and improves
+    service quality.
+  suggested_visual: Checklist board for clean, check, report.
+quiz_questions:
+- question: Where should raw meat usually be stored in a fridge?
+  options:
+    A: On the top shelf above cooked food
+    B: In a sealed container on the bottom shelf
+    C: Anywhere if wrapped once
+    D: Next to fruit and salads
+  correct_answer: B
+  explanation: Raw meat should be sealed and stored low down to prevent drips contaminating
+    ready-to-eat food.
+- question: What is one of the most important first steps before handling food?
+  options:
+    A: Open all windows
+    B: Wash hands properly
+    C: Taste the food
+    D: Turn the fridge up
+  correct_answer: B
+  explanation: Clean hands are one of the main defences against contamination, especially
+    in care work where staff may move between different tasks.
+- question: How should cooked food be checked before serving?
+  options:
+    A: It should be piping hot throughout but safe to eat
+    B: It only needs to be warm on the outside
+    C: Temperature does not matter if it smells fine
+    D: It should always be cooled first
+  correct_answer: A
+  explanation: Food should be thoroughly cooked or reheated so that it is hot all
+    the way through, while still being suitable to serve safely.
+- question: Which action helps prevent cross-contamination?
+  options:
+    A: Using the same cloth for raw meat and salad
+    B: Leaving dirty tea towels on the worktop
+    C: Cleaning surfaces after raw food use and separating raw from cooked food
+    D: Stacking uncovered leftovers above raw chicken
+  correct_answer: C
+  explanation: Keeping raw and ready-to-eat foods separate and cleaning properly are
+    key food hygiene controls.
+- question: What should you do if the fridge does not seem to be keeping food cold
+    enough?
+  options:
+    A: Ignore it if the door still shuts
+    B: Use the food quickly and tell no one
+    C: Report the concern and record it according to local process
+    D: Move raw meat to the top shelf
+  correct_answer: C
+  explanation: Unsafe fridge temperatures can allow bacteria to multiply, so concerns
+    should be reported and documented promptly.
+- question: Why should staff avoid preparing food if they have vomiting or diarrhoea?
+  options:
+    A: Because the kitchen will smell unpleasant
+    B: Because they may spread infection through food and surfaces
+    C: Because only managers may prepare food
+    D: Because PPE makes it impossible
+  correct_answer: B
+  explanation: Symptoms such as vomiting and diarrhoea can indicate infectious illness
+    that can easily contaminate food.
+- question: What is the safest way to store ready-to-eat food near raw ingredients?
+  options:
+    A: Below raw meat if covered loosely
+    B: Separated from raw foods to avoid drips or contact
+    C: Touching sealed raw poultry packaging is fine
+    D: On the same chopping board for convenience
+  correct_answer: B
+  explanation: Ready-to-eat food must be protected from raw food contamination at
+    all stages.
+- question: Why should fruit and vegetables be washed before preparation?
+  options:
+    A: To cool them down
+    B: To remove dirt and reduce contamination from soil or handling
+    C: To make them sweeter
+    D: Because all vegetables are eaten raw
+  correct_answer: B
+  explanation: Washing helps remove visible dirt and some contaminants before preparation
+    or serving.
+- question: What is a good reason to keep food preparation separate from personal
+    care tasks?
+  options:
+    A: To reduce travel between rooms only
+    B: To lower the risk of transferring germs from care activities to food
+    C: To avoid talking to service users
+    D: To make food taste better
+  correct_answer: B
+  explanation: Care tasks can involve contact with bodily fluids or contaminated surfaces,
+    so separation and hand hygiene are essential.
+- question: What should happen to leftovers after a meal if they are to be kept?
+  options:
+    A: Leave them on the side until later
+    B: Cool them safely, label them clearly and refrigerate promptly
+    C: Mix them with fresh food the next day
+    D: Keep them uncovered in the fridge door
+  correct_answer: B
+  explanation: Leftovers need safe cooling, dating and storage so staff are not guessing
+    later whether they are safe to use.
+- question: Why is cooked rice treated as a higher-risk food if handled badly?
+  options:
+    A: Because rice never needs cooling
+    B: Because bacteria associated with rice can multiply if it is left at unsafe
+      temperatures
+    C: Because rice is always raw inside
+    D: Because people with diabetes cannot eat it
+  correct_answer: B
+  explanation: Cooked rice can become unsafe if left out too long or cooled poorly,
+    so storage guidance matters.
+- question: What is the safest way to defrost frozen food in a care setting?
+  options:
+    A: On a sunny windowsill
+    B: According to safe instructions, usually in the fridge or another approved method
+    C: Next to a radiator overnight
+    D: In a sink of standing water for the day
+  correct_answer: B
+  explanation: Defrosting should be controlled so the food does not sit for long at
+    unsafe temperatures.
+- question: Why should dirty cloths not be left on food preparation surfaces?
+  options:
+    A: They look untidy
+    B: They can spread bacteria onto clean areas and equipment
+    C: They help surfaces dry faster
+    D: They keep flies away
+  correct_answer: B
+  explanation: Reusable cloths can harbour bacteria and re-contaminate cleaned surfaces
+    if left lying around.
+- question: What should a care worker check before serving food to someone with known
+    allergies?
+  options:
+    A: Only whether the food smells fresh
+    B: The care plan, ingredients and any allergy risks
+    C: Whether another staff member likes the meal
+    D: Whether the portion is large enough
+  correct_answer: B
+  explanation: Allergy information and care planning must be checked carefully because
+    mistakes can be serious.
+- question: How does dysphagia relate to food safety?
+  options:
+    A: It only affects food temperature
+    B: Texture and consistency may need to be modified to reduce choking or aspiration
+      risk
+    C: It means the person should always be given dry food
+    D: It has nothing to do with serving food
+  correct_answer: B
+  explanation: Food safety in care includes making sure the meal is safe for the person’s
+    swallowing needs, not just microbiologically safe.
+- question: What is the best response if you notice signs of pests in a food storage
+    area?
+  options:
+    A: Ignore it if food is wrapped
+    B: Report it and follow local procedures to protect food safety
+    C: Use the food quickly before it is wasted
+    D: Move the food into a bedroom cupboard
+  correct_answer: B
+  explanation: Pest concerns must be escalated because they create contamination risks.
+- question: Why should chopping boards and utensils be cleaned after contact with
+    raw food?
+  options:
+    A: To keep them shiny only
+    B: To prevent bacteria transferring to ready-to-eat foods
+    C: Because all food has the same risk
+    D: To avoid using washing-up liquid later
+  correct_answer: B
+  explanation: Equipment used with raw food can carry harmful bacteria unless cleaned
+    effectively before reuse.
+- question: What is the best reason to label cooled or defrosted food clearly?
+  options:
+    A: So the label colour matches the kitchen
+    B: So staff know what it is and when it should be used by
+    C: So it can be left out longer
+    D: So it becomes lower risk automatically
+  correct_answer: B
+  explanation: Clear labelling helps safe stock rotation and avoids guesswork about
+    age and safety.
+- question: In a home-care setting, why is person-centred food support still linked
+    to hygiene?
+  options:
+    A: Because safe food must also match the person’s needs and care plan
+    B: Because hygiene only matters in commercial kitchens
+    C: Because enjoyment is more important than safety
+    D: Because the home setting has no food risks
+  correct_answer: A
+  explanation: Adult social care food support needs to be both safe and suitable for
+    the individual’s needs, preferences and risks.
+- question: What is the overall aim of safe food handling in adult social care?
+  options:
+    A: To make meals look restaurant quality
+    B: To prevent food-related harm while supporting the person’s nutritional and
+      care needs
+    C: To use as many cleaning products as possible
+    D: To avoid all leftovers
+  correct_answer: B
+  explanation: Safe food handling protects health whilst fitting the person’s care
+    plan, home environment and dietary needs.
+compliance_notes:
+- Adapt food hygiene practice to the person’s care plan, home setting and dietary
+  risks.
+- Follow local rules on food business registration, temperature checks and incident
+  reporting where relevant.
+- Refresh training regularly for staff who prepare or serve food.
+handoff_prompt: Create a bright, practical hygiene deck with strong kitchen visuals
+  and clear do-and-don’t examples. Emphasise hand hygiene, storage, cross-contamination
+  and safe cooking with minimal jargon. Use a home-care context rather than a commercial
+  kitchen feel. Keep the tone straightforward, safety-focused and easy for induction
+  learners to follow.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

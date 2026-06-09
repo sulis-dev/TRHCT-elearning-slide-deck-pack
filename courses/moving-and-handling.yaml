@@ -1,0 +1,474 @@
+course_id: moving-and-handling
+course_title: Safe Moving and Handling in Care Practice
+category: safety
+level: induction
+audience: Care workers assisting service users with mobility and manual handling tasks
+duration_minutes: 50
+source_policies:
+- policy_code: CC79
+  title: Moving and Handling Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC79-Moving and Handling Policy and Procedure.md
+learning_objectives:
+- Understand the legal and organisational responsibilities for moving and handling
+- Apply the TILEO assessment framework to identify risks
+- Perform basic manual handling techniques safely
+- Use moving and handling equipment correctly
+- Recognise when specialist advice is needed
+- Maintain own health and report injuries or concerns
+- Support service user independence whilst managing risk
+slides:
+- slide_number: 1
+  slide_title: Introduction to Safe Moving and Handling
+  purpose: Establish relevance and legal context
+  key_points:
+  - Manual handling is a major cause of musculoskeletal injury
+  - Care workers are at high risk of back, shoulder and neck injury
+  - Legal duty under Health and Safety at Work etc. Act 1974
+  - Employer must provide risk assessments and safe equipment
+  - Employee must follow safe systems and report concerns
+  - Service users have right to safe, respectful handling
+  speaker_notes: Begin by asking learners about any aches or pains they've experienced
+    in care work. This makes the topic personally relevant. Explain that the statistics
+    are sobering – many care workers leave the profession due to injuries. However,
+    with proper technique and equipment, injuries can be prevented. Emphasise that
+    safe handling also improves service user outcomes.
+  suggested_visual: Statistics graphic showing percentage of care workers with back
+    pain or injury, and impact on workforce retention
+- slide_number: 2
+  slide_title: The Risk Assessment Process
+  purpose: Explain how moving and handling risks are assessed
+  key_points:
+  - Risk assessment is carried out before care commences
+  - Updated when tasks change or service user needs change
+  - Five-step process: identify hazards, assess risk, control measures, implement,
+      review
+  - Uses TILEO framework – Task, Individual, Load, Environment, Other
+  - Written Care Plan documents moving and handling requirements
+  - Service user involved in assessment where possible
+  speaker_notes: Explain that risk assessment is not a one-time thing. A service user
+    may become weaker over time, requiring new equipment or more staff. Changes in
+    medication or mental health can also affect handling needs. Emphasise that the
+    care plan is a living document. Workers should read it before each shift to understand
+    specific requirements for each service user.
+  suggested_visual: TILEO framework diagram with 5 boxes, showing factors to consider
+    under each heading
+- slide_number: 3
+  slide_title: TILEO Assessment – Task
+  purpose: First element of risk assessment framework
+  key_points:
+  - Does the task involve twisting or stooping?
+  - Is there strenuous pushing or pulling?
+  - Is lifting excessive or at distance from the body?
+  - Is there high frequency without adequate rest?
+  - Poor positioning of the load increases injury risk
+  - Use of mechanical aids can reduce risk
+  speaker_notes: 'Give practical examples: helping a service user stand from a low
+    armchair (stooping risk), transferring from bed to wheelchair (twisting risk if
+    not positioned carefully), or repositioning in bed (pushing/pulling). Explain
+    that even small adjustments to how a task is performed can reduce injury risk
+    – moving closer to the service user, bending knees instead of back.'
+  suggested_visual: Stick figures demonstrating risky postures (stooping, twisting
+    at distance from body) and safer alternatives
+- slide_number: 4
+  slide_title: TILEO Assessment – Individual, Load, Environment
+  purpose: Second and third elements of TILEO framework
+  key_points:
+  - Individual – your training, strength, health (pregnancy, injury, disability)
+  - Load – weight, size, instability, fragility, unpredictability of service user
+  - Environment – space constraints, floors, temperature, lighting, ventilation
+  - Combinations of risk factors compound injury risk
+  - Specialist advice needed if multiple high-risk factors
+  - Communication with healthcare professionals is essential
+  speaker_notes: Stress that this is not about judging anyone. A pregnant care worker
+    has different capacity than usual. A care worker with a back injury should not
+    lift heavily. A small care worker assisting a large service user needs different
+    equipment or more staff. Environmental risks are often overlooked – a cluttered
+    bedroom with loose rugs increases fall risk. Cold temperatures can affect grip
+    strength.
+  suggested_visual: Infographic showing examples under each heading – icons of a pregnant
+    worker, a larger person, a small cluttered room
+- slide_number: 5
+  slide_title: TILEO Assessment – Other Factors
+  purpose: Final element and holistic risk understanding
+  key_points:
+  - Is correct PPE available?
+  - Is equipment clean, well-maintained, serviced?
+  - Does the service user understand and cooperate?
+  - Are there behavioural considerations?
+  - Time of day – is the service user more agitated at certain times?
+  - Medical conditions – pain, stiffness, medication side effects
+  speaker_notes: Highlight that moving and handling is not just about technique –
+    it's about the whole picture. A service user who is confused may not follow instructions,
+    increasing risk. A service user in pain may resist movement. Equipment that is
+    not properly maintained is dangerous. A service user who is agitated at bedtime
+    may need extra staff. All these factors must be considered and documented in the
+    care plan.
+  suggested_visual: Checklist of 'other' factors to consider, with brief explanations
+    or examples
+- slide_number: 6
+  slide_title: Basic Manual Handling Principles
+  purpose: Foundation techniques for safe handling
+  key_points:
+  - Assess the load is light enough; if not, use equipment or more staff
+  - Clear the route of obstructions
+  - Position yourself close to the load
+  - Feet shoulder-width apart, one foot forward
+  - Bend knees, keep back straight (S-shape, not C-shape)
+  - Grip firmly, hold close to body
+  - Use leg muscles to lift, not back muscles
+  - Avoid twisting whilst holding a load
+  - Move smoothly and steadily
+  speaker_notes: Walk through each principle with physical demonstration if possible.
+    Emphasise the importance of positioning – many workers bend from the hips with
+    straight legs, which strains the back. Knees bent, back straight is the correct
+    position. Holding the load away from the body increases strain on the back. Even
+    small loads can cause injury if held incorrectly over time. Encourage learners
+    to practice and think about their own technique.
+  suggested_visual: Side-by-side comparison of incorrect (C-shaped back, straight
+    legs) and correct (S-shaped back, bent knees) lifting postures
+- slide_number: 7
+  slide_title: Moving and Handling Equipment
+  purpose: Types of equipment and appropriate use
+  key_points:
+  - Equipment reduces risk of injury to care worker and service user
+  - Hoists (mobile or ceiling-tracked) for transfers where service user cannot assist
+  - Walking frames, perching stools for stability and independence
+  - Slide sheets, transfer boards for lateral movements
+  - Wheelchair for service users with reduced mobility
+  - All equipment must be regularly maintained and checked
+  - Care workers must be trained in use of specific equipment
+  - Equipment should never replace service user independence where possible
+  speaker_notes: Stress that equipment is not about limiting service user independence
+    – it's about enabling safe independence. A hoist allows a service user to move
+    between bed and chair without injury risk to either party. A walking frame allows
+    a service user to walk safely when they might otherwise fall. All equipment has
+    a shelf life – hoists need annual servicing, slings need replacement. Care workers
+    should know how to do a visual safety check before use.
+  suggested_visual: Images of common equipment (mobile hoist with sling, walking frame,
+    perching stool, wheelchair, slide sheets) with brief descriptions
+- slide_number: 8
+  slide_title: Key Principles – Supporting Service User Independence
+  purpose: Balance safety with encouraging independence
+  key_points:
+  - Service users should do as much as they can independently
+  - Ask service user to assist their own movement
+  - This maintains strength and dignity
+  - Using a hoist for ease (when service user could assist) may be unlawful
+  - When assisting, allow time and encouragement
+  - Adapt the environment to support independence (grab rails, raised toilet seat)
+  - Regular review ensures changing needs are met
+  speaker_notes: Explain the person-centred approach. A service user may take longer
+    to stand independently than if staff lifted them, but that effort maintains muscle
+    strength and self-esteem. Occupational therapists can advise on adaptations that
+    promote independence. Explain that 'no lifting' policies don't mean service users
+    can't be helped – it means equipment or extra staff must be used so care workers
+    don't bear the weight unsafely.
+  suggested_visual: Images showing service user assisted by equipment (grab rails,
+    hoist) but actively participating in their own movement
+- slide_number: 9
+  slide_title: Managing Falls and Falling Service Users
+  purpose: Guidance on preventing and responding to falls
+  key_points:
+  - Care workers must not put themselves at injury risk when service user falls
+  - May need to release hold and allow controlled fall
+  - Move obstacles away to prevent further injury
+  - Service users at risk of falling have a Falls Management Care Plan
+  - Report all falls and near misses
+  - Risk assessment reviewed after a fall
+  - Services such as physiotherapy may be needed
+  speaker_notes: Reassure workers that it's not their failure if a service user falls
+    – it's a known risk for many people. However, workers should never try to catch
+    a falling person if it means they would be injured – this harms both of them.
+    Instead, try to guide the fall to be as safe as possible. All falls must be reported
+    and documented, and the risk assessment reviewed to prevent recurrence.
+  suggested_visual: Infographic showing safe response to a falling service user –
+    stepping back safely, checking for injury, documenting
+- slide_number: 10
+  slide_title: Team Handling and Communication
+  purpose: Safe practice when multiple care workers assist
+  key_points:
+  - When more than one person lifts, they must be coordinated
+  - Ideally, lifters should be similar height and build
+  - One person gives clear instructions – "Stand, move, lower on three"
+  - All personnel lower at the same time
+  - Adding more people does not double safe load weight
+  - Service user must understand the plan
+  - Practise coordination to work effectively together
+  speaker_notes: Explain that lack of coordination during team handling causes injury.
+    If one person is stronger or moves faster, uneven load distribution occurs. Clear
+    communication is essential – everyone must know exactly when to move. Emphasise
+    that team handling should be planned and practiced, not improvised during care.
+    Service users should be included in planning – they know how their body feels
+    and can give valuable feedback.
+  suggested_visual: Sequence of images showing coordinated team handling – workers
+    positioned around service user, speaking clearly, moving together
+- slide_number: 11
+  slide_title: Personal Health and Reporting Concerns
+  purpose: Care workers' responsibility to protect their own health
+  key_points:
+  - Report any pre-existing health conditions affecting capacity (pregnancy, injury)
+  - Report any new pain, aches or injuries immediately
+  - Special assessment required for pregnant workers and young workers
+  - Sickness absence patterns reviewed to identify injury trends
+  - No care worker should perform unsafe moving and handling
+  - Use line manager support if concerned about capability
+  - Regular training and competency checks maintain skills
+  speaker_notes: Emphasise that reporting health issues is not weakness – it's professional.
+    A care worker with a bad back who tries to hide it risks serious injury. A pregnant
+    care worker has different physical capacity. Managers need to know so they can
+    provide appropriate support (modified duties, extra staff, equipment). Encourage
+    a culture where workers feel safe reporting concerns without fear of losing hours
+    or support.
+  suggested_visual: Infographic encouraging workers to report health issues, with
+    examples and reassurance about support available
+- slide_number: 12
+  slide_title: Summary and Commitment to Safe Practice
+  purpose: Reinforce learning and encourage safe work habits
+  key_points:
+  - Safe moving and handling protects you, service users and colleagues
+  - Risk assessment and care planning are essential
+  - Equipment and teamwork reduce injury risk
+  - Report all concerns and incidents
+  - Continuous learning keeps skills current
+  - Your safety is as important as service user safety
+  - Take responsibility for safe practice
+  speaker_notes: Wrap up by encouraging learners to apply what they've learned. Remind
+    them that the policy and care plan are their guides – refer to them before each
+    task. Encourage them to speak up if they see unsafe practice. Create a culture
+    where safety is valued and respected. Thank them for their commitment to safe
+    care.
+  suggested_visual: Motivational summary with key icons (risk assessment checklist,
+    equipment, teamwork, reporting) and a positive message about safety culture
+quiz_questions:
+- question: When using the TILEO assessment, which factor relates to the care worker's
+    own health and training?
+  options:
+    A: Task
+    B: Individual
+    C: Load
+    D: Environment
+  correct_answer: B
+  explanation: The Individual part of TILEO looks at the worker’s own capability,
+    training, health and any factors such as pregnancy or injury.
+- question: How should a care worker respond if a service user begins to fall whilst
+    being assisted?
+  options:
+    A: Try to catch them to prevent the fall
+    B: Release their hold and try to guide the fall to be as safe as possible
+    C: Hold them firmly in place
+    D: Call for help immediately before moving
+  correct_answer: B
+  explanation: Trying to catch a falling adult can injure both people. The safer response
+    is to avoid putting yourself at serious risk and minimise harm as far as possible.
+- question: What is the key principle regarding service user independence in moving
+    and handling?
+  options:
+    A: Service users should be lifted by care workers to save time
+    B: Service users should do as much as they can independently, with equipment and
+      assistance as needed
+    C: Service users must move independently or remain in bed
+    D: Care workers should use hoists for all transfers for efficiency
+  correct_answer: B
+  explanation: Person-centred moving and handling supports safe independence rather
+    than taking over unnecessarily.
+- question: When multiple care workers assist with handling a service user, why is
+    clear communication essential?
+  options:
+    A: To ensure the service user understands what is happening
+    B: To coordinate movement so all workers move at the same time
+    C: To prevent injury from uneven load distribution
+    D: All of the above
+  correct_answer: D
+  explanation: Good communication supports teamwork, safer timing and better service
+    user understanding.
+- question: A care worker has been experiencing lower back pain for two weeks but
+    is worried about reporting it. What should they do?
+  options:
+    A: Continue working and hope it goes away
+    B: Only tell colleagues but not their manager
+    C: Report it to their manager immediately so support can be provided
+    D: Request to only care for service users who do not need moving and handling
+  correct_answer: C
+  explanation: Reporting pain early helps prevent further injury and allows safer
+    planning, support or adjusted duties.
+- question: What does the T in TILEO stand for?
+  options:
+    A: Technique
+    B: Task
+    C: Timing
+    D: Transfer
+  correct_answer: B
+  explanation: Task refers to the nature of the moving and handling activity, including
+    twisting, stooping, frequency and distance from the body.
+- question: Which example best fits the Environment part of TILEO?
+  options:
+    A: The service user’s weight and unpredictability
+    B: Whether the bedroom is cramped with poor lighting and loose rugs
+    C: The worker’s pregnancy
+    D: Whether the task involves pulling
+  correct_answer: B
+  explanation: Environment covers space, floors, lighting, temperature and other surroundings
+    that affect safety.
+- question: Why should a care worker keep a load close to the body when handling it?
+  options:
+    A: It makes the load look lighter
+    B: It reduces strain on the back and improves control
+    C: It allows twisting more easily
+    D: It replaces the need to bend the knees
+  correct_answer: B
+  explanation: Holding a load close reduces leverage on the spine and helps maintain
+    better balance and posture.
+- question: Which posture is usually safest when lifting a light object from low level?
+  options:
+    A: Straight legs with a rounded back
+    B: Feet apart, knees bent and back in a neutral position
+    C: Twisting whilst lifting to save time
+    D: Reaching as far forward as possible
+  correct_answer: B
+  explanation: A stable base, bent knees and a neutral back reduce strain compared
+    with rounded, reaching postures.
+- question: What should a care worker do before using a hoist or sling?
+  options:
+    A: Use it if it looks roughly familiar
+    B: Check the care plan, inspect the equipment and ensure they are trained
+    C: Ask the service user to direct the transfer alone
+    D: Use any sling as long as it fits under the person
+  correct_answer: B
+  explanation: Specific equipment must be used according to care planning, safety
+    checks and staff competence.
+- question: Why is a service user described as an unpredictable load?
+  options:
+    A: Because they are an object to be moved
+    B: Because pain, confusion, weakness or sudden movement can change the risk during
+      the task
+    C: Because their weight changes hourly
+    D: Because they should not be spoken to during transfers
+  correct_answer: B
+  explanation: Unlike inanimate objects, people may move unexpectedly or be affected
+    by pain, anxiety or cognition.
+- question: What is the best response if the care plan says two carers and a hoist
+    are required, but only one trained worker is present?
+  options:
+    A: Proceed carefully to avoid delaying care
+    B: Use manual lifting just this once
+    C: Do not carry out the unsafe transfer and escalate for support
+    D: Ask a family member to help without guidance
+  correct_answer: C
+  explanation: Care plans and safe systems must be followed. If the required staff
+    or equipment are not available, the task should be escalated rather than improvised
+    unsafely.
+- question: Why does adding more people to a lift not simply make it safe?
+  options:
+    A: Because extra people always get in the way
+    B: Because coordination, space and uneven load sharing can still create risk
+    C: Because only one person should ever assist
+    D: Because equipment cannot be used by teams
+  correct_answer: B
+  explanation: More people can help in planned team handling, but they do not automatically
+    remove risk and may increase it if the task is poorly coordinated.
+- question: Which of the following is a sign that specialist advice may be needed?
+  options:
+    A: The service user’s needs have changed and current equipment no longer seems
+      suitable
+    B: The worker prefers a different shift pattern
+    C: The care visit finished early
+    D: The room has a chair in it
+  correct_answer: A
+  explanation: Changes in mobility, pain, behaviour or the suitability of equipment
+    should trigger reassessment and possibly advice from therapists or other professionals.
+- question: What is one reason cluttered floors are dangerous during moving and handling?
+  options:
+    A: They make rooms feel smaller only
+    B: They increase trip risk and reduce safe positioning space
+    C: They help keep equipment nearby
+    D: They matter only for service users, not staff
+  correct_answer: B
+  explanation: Clutter can cause trips, block equipment and stop carers getting into
+    a safe position.
+- question: How should instructions be given during a coordinated transfer?
+  options:
+    A: Quietly and differently by each worker
+    B: Clearly by one identified lead person
+    C: Only after the transfer has started
+    D: Only to other staff, not the service user
+  correct_answer: B
+  explanation: A single lead voice improves timing and reduces confusion for both
+    staff and the service user.
+- question: What is the most appropriate aim when supporting a person to stand from
+    a chair?
+  options:
+    A: To lift all of their weight as quickly as possible
+    B: To encourage them to use their own ability while providing safe support as
+      planned
+    C: To avoid any communication so they focus
+    D: To pull them by their arms
+  correct_answer: B
+  explanation: Standing support should promote the person’s own movement and follow
+    the agreed safer method.
+- question: Which item is commonly used to reduce friction when repositioning someone
+    in bed?
+  options:
+    A: Slide sheets
+    B: Tea towels
+    C: Pillowcases
+    D: Aprons
+  correct_answer: A
+  explanation: Slide sheets are designed to reduce friction and help reposition people
+    more safely when used correctly.
+- question: Why must incidents and near misses involving moving and handling be reported?
+  options:
+    A: So they can be hidden from inspection
+    B: So risks can be reviewed and future injuries prevented
+    C: Only because paperwork is required
+    D: Only if a service user complains
+  correct_answer: B
+  explanation: Reporting helps the organisation review risk, update care plans and
+    learn from unsafe situations.
+- question: What is the overall purpose of safe moving and handling practice?
+  options:
+    A: To finish care visits faster
+    B: To protect service users and workers whilst supporting dignity and independence
+    C: To avoid using equipment
+    D: To keep service users passive
+  correct_answer: B
+  explanation: Good moving and handling balances safety, respect and independence
+    for everyone involved.
+compliance_notes:
+- Complies with Health and Safety at Work etc. Act 1974 and Manual Handling Operations
+  Regulations 1992
+- Meets HSE guidance on manual handling in health and social care
+- Aligns with CQC Regulation 12 (safe care and treatment)
+- Supports staff wellbeing and injury prevention priorities
+handoff_prompt: 'Create an engaging e-learning module on safe moving and handling
+  in care settings. Include:
+
+  - Video demonstrations of correct lifting posture (S-shaped back, bent knees) and
+  incorrect posture (C-shaped back)
+
+  - Interactive TILEO risk assessment tool showing how different combinations of factors
+  increase risk
+
+  - Animations of common moving and handling tasks in home settings (helping someone
+  stand, transferring from bed to chair)
+
+  - 3D models or photographs of common equipment (mobile hoists, walking frames, slide
+  sheets) with usage guides
+
+  - Scenario-based learning showing team handling communication and coordination
+
+  - Emphasise person-centred approaches and service user independence
+
+  - Include visuals of environmental risks (clutter, poor lighting, loose rugs)
+
+  - Use clear language avoiding jargon, with British spellings and terminology
+
+  - Embed the five quiz questions with branching logic for remedial pathways
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

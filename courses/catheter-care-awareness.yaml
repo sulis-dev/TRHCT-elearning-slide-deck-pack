@@ -1,0 +1,332 @@
+course_id: catheter-care-awareness
+course_title: Catheter Care Awareness
+category: clinical
+level: refresher
+audience: Adult social care staff who support people living with urinary catheters.
+duration_minutes: 50
+source_policies:
+- policy_code: CC108
+  title: Catheter Care Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC108-Catheter Care Policy and Procedure.md
+learning_objectives:
+- Describe the purpose of urinary catheters and the limits of the social care role.
+- Use infection prevention measures during routine catheter support.
+- Carry out basic drainage bag support safely and maintain urine flow.
+- Recognise signs of blockage, bypassing and infection that need escalation.
+slides:
+- slide_number: 1
+  slide_title: Catheter care in social care
+  purpose: Set out why catheter care matters and define the support role.
+  key_points:
+  - Good catheter care reduces discomfort, infection and avoidable complications
+  - Care workers support day-to-day care, observation and reporting
+  - Insertion and routine changing remain nursing responsibilities
+  speaker_notes: Many people using care services live with long-term catheters. The
+    social care role is often about safe support, dignity, infection prevention and
+    noticing change early. Workers must stay within competence and escalate anything
+    outside their role.
+  suggested_visual: Person-centred catheter care diagram with support, observe and
+    escalate labels.
+- slide_number: 2
+  slide_title: Understanding the device
+  purpose: Give learners basic catheter knowledge.
+  key_points:
+  - A catheter drains urine from the bladder through a closed system
+  - Some people use leg bags, night bags or catheter valves
+  - Each person’s care plan should include equipment, review dates and specialist
+    contacts
+  speaker_notes: The equipment in use can vary, so staff should follow the individual
+    care plan rather than assumptions. Knowing whether a person has a valve, leg bag
+    or night drainage bag affects the support you provide. Clear care plans help keep
+    care safe and consistent.
+  suggested_visual: Labelled diagram of catheter, tubing, leg bag and night bag.
+- slide_number: 3
+  slide_title: Infection prevention basics
+  purpose: Teach the habits that reduce catheter-associated infection.
+  key_points:
+  - Hand hygiene and clean gloves are essential for routine support
+  - Keep the drainage system closed unless there is a clear clinical reason to open
+    it
+  - Clean around the meatus gently and wipe away from the body opening
+  speaker_notes: Catheter-associated urinary tract infection is a common risk. Small
+    lapses in hygiene can introduce bacteria into the system. Staff should follow
+    local infection control guidance and use a clean, consistent technique every time.
+  suggested_visual: Clean technique checklist with handwashing and closed-system icons.
+- slide_number: 4
+  slide_title: Positioning the drainage system
+  purpose: Explain how to maintain urine flow and avoid backflow.
+  key_points:
+  - Keep the bag below the level of the bladder
+  - Avoid kinks, pulling and overfilling
+  - Use a stand or secure straps so the tubing and bag are supported
+  speaker_notes: Gravity matters. If the bag is too high, urine may not drain properly
+    and the risk of complications rises. Drainage bags should not be allowed to fill
+    beyond about three quarters and the catheter should never be pulled by the bag’s
+    weight.
+  suggested_visual: Do and do not comparison showing correct bag height and tubing
+    position.
+- slide_number: 5
+  slide_title: Routine bag care and emptying
+  purpose: Cover the practical steps staff may be asked to do.
+  key_points:
+  - Gain consent, protect privacy and use the agreed procedure
+  - Empty bags using a clean method and avoid touching outlets unnecessarily
+  - Follow instructions on single-use or multi-use night bags and label start dates
+    where needed
+  speaker_notes: Procedures should be carried out gently and respectfully. Staff need
+    to know whether the equipment is single use or can be used for several days, and
+    follow manufacturer guidance plus the care plan. Clear records help maintain a
+    safe routine.
+  suggested_visual: Step-by-step sequence for emptying a drainage bag into a toilet
+    or receptacle.
+- slide_number: 6
+  slide_title: Fluids, comfort and daily observation
+  purpose: Link routine care to complication prevention.
+  key_points:
+  - Monitor fluid intake where the care plan requires it
+  - Observe urine amount, colour, clarity and odour
+  - Check comfort, skin condition, catheter securement and personal hygiene
+  speaker_notes: Changes in urine output or appearance can be an early warning sign.
+    Staff should also notice discomfort, leakage, redness, discharge or poor securement.
+    Good daily observation often prevents small issues becoming urgent problems.
+  suggested_visual: Observation panel with fluid glass, urine colour chart and comfort
+    icons.
+- slide_number: 7
+  slide_title: Recognising blockage and bypassing
+  purpose: Prepare staff for common practical problems.
+  key_points:
+  - No urine drainage may be caused by kinks, low fluids, constipation or blockage
+  - Leakage around the catheter may suggest bypassing or poor drainage
+  - Check simple causes first, then escalate promptly if the problem continues
+  speaker_notes: The policy highlights practical checks such as bag position, kinked
+    tubing, constipation and signs of obstruction like clots or debris. Staff must
+    not attempt procedures beyond their training. If drainage does not resume or the
+    person is in pain, urgent clinical advice is needed.
+  suggested_visual: Troubleshooting flowchart for no drainage and leakage.
+- slide_number: 8
+  slide_title: When to escalate urgently
+  purpose: Show learners the warning signs that need prompt action.
+  key_points:
+  - Report pain, fever, confusion, visible blood, no drainage or suspected infection
+  - Note discharge around the catheter site or worsening skin condition
+  - Use local escalation routes to nurses, GP, 111 or emergency services as appropriate
+  speaker_notes: 'People with catheters may become unwell quickly if infection or
+    obstruction develops. Staff should trust concerning observations and escalate
+    clearly with facts: what has changed, when, and what checks have already been
+    done. Timely escalation protects the person and the service.'
+  suggested_visual: Red flag alert card with escalation contacts pathway.
+- slide_number: 9
+  slide_title: Documentation, dignity and person-centred care
+  purpose: Close with the standards that underpin routine practice.
+  key_points:
+  - Record support given, observations, concerns and advice received
+  - Respect privacy, explain each step and involve the person in their own care
+  - Follow the care plan and stay within your role and competence
+  speaker_notes: Catheter care can feel sensitive and personal, so communication and
+    dignity matter. Good records make it easier for other staff and clinicians to
+    see patterns, such as repeated blockage or poor intake. Safe catheter care is
+    practical, respectful and evidence-based.
+  suggested_visual: Care record page beside a dignity icon and conversation bubble.
+quiz_questions:
+- question: Where should a urinary drainage bag usually be positioned?
+  options:
+    A: Above the bladder for faster drainage
+    B: Level with the bladder
+    C: Below the bladder
+    D: Any position is fine if the straps are tight
+  correct_answer: C
+  explanation: Keeping the bag below bladder level supports drainage and helps prevent
+    backflow.
+- question: Which task is usually outside a care worker’s role unless specifically
+    trained and delegated?
+  options:
+    A: Observing urine colour and amount
+    B: Supporting privacy during bag emptying
+    C: Routine catheter insertion or changing
+    D: Checking for kinked tubing
+  correct_answer: C
+  explanation: The policy states that insertion and catheter changing are nursing
+    responsibilities, not routine care worker tasks.
+- question: What is one key way to reduce catheter-associated infection?
+  options:
+    A: Open the drainage system often to air it
+    B: Use hand hygiene and keep the system closed
+    C: Place the bag on the bed for comfort
+    D: Ignore minor discharge around the catheter
+  correct_answer: B
+  explanation: Hand hygiene and maintaining a closed drainage system are core infection
+    prevention measures.
+- question: If there is no urine draining, what should you check first?
+  options:
+    A: Whether the person has eaten breakfast
+    B: Bag position, kinks, fluid intake and simple causes
+    C: Whether the leg bag colour matches the care plan
+    D: Whether the person can walk unaided
+  correct_answer: B
+  explanation: The policy highlights practical first checks such as bag position,
+    kinked tubing, low fluid intake and constipation.
+- question: Which change should be escalated promptly?
+  options:
+    A: A secure bag with normal pale urine
+    B: Clear urine draining well overnight
+    C: Pain, fever, no drainage or visible blood
+    D: A labelled multi-use night bag in date
+  correct_answer: C
+  explanation: These can be signs of infection, blockage or other complications and
+    need prompt clinical advice.
+- question: Why does good catheter care matter in adult social care?
+  options:
+    A: Because it reduces discomfort, infection and avoidable complications
+    B: Because it removes the need for care plans
+    C: Because every catheter issue can be solved by emptying the bag
+    D: Because social care staff are expected to insert catheters
+  correct_answer: A
+  explanation: Routine support, observation and prompt reporting help prevent complications
+    and support comfort and dignity for people living with catheters.
+- question: What should a catheter care plan include?
+  options:
+    A: Only the name of the GP
+    B: Equipment used, review dates and specialist contacts
+    C: Only the brand of leg bag
+    D: No details, so staff can work flexibly
+  correct_answer: B
+  explanation: The individual care plan should give staff clear guidance on the equipment
+    in use, when review is due and who to contact if problems arise.
+- question: When cleaning around the catheter site during routine care, what direction
+    is recommended?
+  options:
+    A: Wipe towards the body opening repeatedly
+    B: Wipe gently away from the body opening
+    C: Scrub firmly in circles
+    D: Clean only once a week
+  correct_answer: B
+  explanation: Gentle cleaning away from the meatus helps reduce the chance of introducing
+    bacteria into the urinary tract.
+- question: Why should the drainage system usually stay closed?
+  options:
+    A: Because opening it unnecessarily can increase infection risk
+    B: Because the bag will overflow if it is opened
+    C: Because it makes the catheter permanent
+    D: Because the urine needs air to drain
+  correct_answer: A
+  explanation: A closed drainage system reduces opportunities for bacteria to enter,
+    which is an important part of preventing catheter-associated urinary tract infection.
+- question: What is the safest response if a drainage bag is becoming overfull?
+  options:
+    A: Leave it until the end of the shift
+    B: Empty it using the agreed clean technique before it overfills
+    C: Place it on the bed to stop pulling
+    D: Disconnect the tubing and start again
+  correct_answer: B
+  explanation: Overfilling increases the risk of backflow, pulling and poor drainage.
+    Bags should be emptied in line with the care plan and clean technique.
+- question: Which observation should be included in daily catheter support where required?
+  options:
+    A: Only the person’s favourite drink
+    B: Urine amount, colour, clarity, odour and the person’s comfort
+    C: Only whether the bag matches the bedroom décor
+    D: Nothing if the catheter was inserted months ago
+  correct_answer: B
+  explanation: Routine observation helps staff spot changes early, including possible
+    infection, dehydration, poor drainage or discomfort.
+- question: What might leakage around the catheter suggest?
+  options:
+    A: That the catheter is definitely working perfectly
+    B: Bypassing or poor drainage that needs assessment
+    C: That the person should drink less without review
+    D: That cleaning is not needed
+  correct_answer: B
+  explanation: Leakage can be a sign of bypassing, blockage or another drainage problem.
+    It should not be ignored.
+- question: Which simple cause can contribute to poor drainage and should be considered?
+  options:
+    A: Constipation
+    B: A tidy bedside table
+    C: Warm socks
+    D: A labelled care folder
+  correct_answer: A
+  explanation: Constipation can affect drainage, so it is one of the practical checks
+    highlighted alongside bag position, kinks and fluid intake.
+- question: What is the best approach when emptying a catheter bag?
+  options:
+    A: Gain consent, protect privacy and avoid touching the outlet unnecessarily
+    B: Open the whole system to speed things up
+    C: Ask the person to manage without explanation even if they need support
+    D: Empty it only when the person complains
+  correct_answer: A
+  explanation: Routine bag emptying should be respectful, clean and person-centred,
+    with attention to consent, dignity and infection prevention.
+- question: Why is securement of the tubing and bag important?
+  options:
+    A: It reduces pulling, discomfort and accidental trauma
+    B: It increases the speed of urine production
+    C: It replaces the need to check bag height
+    D: It means the person cannot move
+  correct_answer: A
+  explanation: Supporting the tubing and bag helps prevent tugging, skin damage and
+    disruption of urine flow.
+- question: Which of these may indicate possible infection or deterioration?
+  options:
+    A: Fever, confusion or discharge around the catheter site
+    B: Clear pale urine with no pain
+    C: A secure leg bag strap
+    D: Good drainage overnight
+  correct_answer: A
+  explanation: Fever, confusion and discharge can all be signs that the person is
+    becoming unwell and should be escalated promptly.
+- question: How should concerns be escalated when catheter complications are suspected?
+  options:
+    A: Using local routes such as the nurse, GP, 111 or emergency services depending
+      on urgency
+    B: By waiting for the next scheduled review
+    C: By posting a note in the kitchen only
+    D: By asking another resident for advice
+  correct_answer: A
+  explanation: Clear escalation using the agreed clinical route helps the person get
+    timely assessment and treatment based on the seriousness of the concern.
+- question: Why are documentation and trend recording important in catheter care?
+  options:
+    A: They help clinicians see repeated issues such as blockage, bypassing or poor
+      intake
+    B: They are only needed if the person goes to hospital
+    C: They can replace observation
+    D: They are mainly for stock control
+  correct_answer: A
+  explanation: Accurate records show patterns over time and support better decision-making
+    if problems keep happening.
+- question: What should guide staff if the person uses a catheter valve, leg bag or
+    night bag?
+  options:
+    A: Assumptions based on what most people use
+    B: The individual care plan and agreed instructions for that equipment
+    C: The preference of the last worker on shift
+    D: A generic internet video
+  correct_answer: B
+  explanation: Catheter systems differ, so staff should follow the person’s specific
+    care plan and instructions rather than guessing.
+- question: What is the best description of the social care role in catheter care?
+  options:
+    A: Support day-to-day care, observe changes, maintain dignity and escalate concerns
+    B: Carry out all clinical procedures independently
+    C: Ignore the catheter unless the person mentions it
+    D: Change the catheter whenever drainage slows
+  correct_answer: A
+  explanation: In adult social care, the role centres on safe routine support, observation,
+    dignity and reporting changes early while staying within competence.
+compliance_notes:
+- Keep local catheter care plans specific about equipment, review dates and escalation
+  contacts.
+- Match practice to infection prevention policies and delegated healthcare guidance.
+- Record trends such as repeated blockage, bypassing or poor intake for clinical review.
+handoff_prompt: Build a clean, respectful training deck with clear diagrams of catheter
+  equipment and bag positioning. Show practical do-and-don’t visuals for infection
+  prevention, emptying bags and troubleshooting no drainage. Keep the language accessible
+  for care workers while preserving clinical accuracy. Use a calm tone that supports
+  dignity, privacy and confidence.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

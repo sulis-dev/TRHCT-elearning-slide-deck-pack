@@ -1,0 +1,452 @@
+course_id: infection-prevention-and-control
+course_title: Infection Prevention and Control in Care Settings
+category: safety
+level: induction
+audience: Adult social care workers providing personal care and support
+duration_minutes: 45
+source_policies:
+- policy_code: CC34
+  title: Infection Control Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC34-Infection Control Policy and Procedure.md
+learning_objectives:
+- Understand how infections spread and the chain of infection
+- Apply standard infection control precautions in daily care practice
+- Perform hand hygiene correctly using appropriate products
+- Use personal protective equipment safely and effectively
+- Clean and decontaminate care equipment according to risk level
+- Recognise signs of infection and report concerns promptly
+slides:
+- slide_number: 1
+  slide_title: Welcome to Infection Prevention and Control
+  purpose: Course introduction and relevance to care work
+  key_points:
+  - Infections are common but can be serious
+  - Care workers play a vital role in preventing spread
+  - Good practice protects service users, staff and visitors
+  - Understanding the chain of infection is essential
+  speaker_notes: Start by emphasizing that infection prevention is everyone's responsibility.
+    Explain that even small actions like hand hygiene can make a huge difference to
+    service user safety and outcomes. This course will equip care workers with practical
+    knowledge to work safely.
+  suggested_visual: Healthcare worker applying hand sanitiser with a backdrop of care
+    settings
+- slide_number: 2
+  slide_title: Understanding Infection
+  purpose: Define infections and their impact on service users
+  key_points:
+  - Infections caused by germs – bacteria, viruses, fungi, parasites
+  - Can range from mild to life-threatening
+  - May worsen existing medical conditions
+  - Some germs are antibiotic-resistant (MDROs)
+  - Preventing infection improves service user outcomes
+  speaker_notes: Explain that germs are everywhere but most do not cause infection.
+    Focus on the fact that infections in care settings can be serious, especially
+    for vulnerable service users. Introduce the concept of multi-drug resistant organisms
+    briefly – explain these are germs that antibiotics cannot kill easily.
+  suggested_visual: Microscopic view of bacteria and viruses, simple icons representing
+    different microorganisms
+- slide_number: 3
+  slide_title: The Chain of Infection
+  purpose: Help care workers understand how infections spread
+  key_points:
+  - Pathogen – the germ that causes disease
+  - Reservoir – where the germ lives and multiplies
+  - Portal of exit – how germs leave the body
+  - Means of transmission – how germs spread
+  - Portal of entry – how germs enter the body
+  - Susceptible host – person at risk of infection
+  speaker_notes: Walk through each link of the chain. Use relatable examples – e.g.
+    sneezing (portal of exit), shaking hands (transmission), touching eyes or mouth
+    (portal of entry). Explain that breaking any one link stops the infection spreading.
+    This is the foundation for all prevention measures.
+  suggested_visual: Circular diagram showing the 6 links of the chain of infection,
+    each with clear labels and examples
+- slide_number: 4
+  slide_title: Breaking the Chain – Practical Actions
+  purpose: Translate chain of infection understanding into preventive actions
+  key_points:
+  - Complete antibiotics to prevent resistance
+  - Clean and decontaminate equipment and environments
+  - Use barriers such as tissues when coughing or sneezing
+  - Hand hygiene removes germs from hands
+  - Vaccinations protect vulnerable people
+  - Isolate service users if they have confirmed infections
+  speaker_notes: Emphasise that each action targets a different link. For example,
+    hand hygiene targets the 'means of transmission' link. Ask learners to think about
+    which actions they use most in their daily work. Reinforce that simple measures
+    are often the most effective.
+  suggested_visual: 6-panel infographic showing action matching each link of the chain
+- slide_number: 5
+  slide_title: Standard Infection Control Precautions – Part 1
+  purpose: Introduce SICPs, the foundation of good practice
+  key_points:
+  - Used at all times with all service users
+  - Reduce risk of infections spreading
+  - 10 key measures form the national standard
+  - Start with service user assessment
+  - Hand hygiene is number one priority
+  - Include respiratory and cough hygiene
+  speaker_notes: Explain that SICPs are not just for confirmed infections – they're
+    routine practice. Mention that service user assessment includes checking for infection
+    risks before care begins. This allows staff to plan appropriate precautions. These
+    are 'standard' because they apply to everyone, every time.
+  suggested_visual: Checklist of 10 SICPs with simple icons for each measure
+- slide_number: 6
+  slide_title: Hand Hygiene – When and How
+  purpose: Provide detailed hand hygiene guidance
+  key_points:
+  - Five key moments for hand hygiene during care
+  - Before and after touching service users
+  - Before and after handling food
+  - After contact with body fluids
+  - After using the toilet or handling waste
+  - Hand washing with soap and water is best when hands are visibly dirty
+  - Alcohol-based handrub can be used on clean hands
+  speaker_notes: Go through the five moments – before touching, before clean procedures,
+    after body fluid exposure, after touching, after touching service user's environment.
+    Explain that these moments happen multiple times during a shift. Mention that
+    correct technique (15-20 seconds of rubbing all surfaces) is vital – rushing defeats
+    the purpose.
+  suggested_visual: Step-by-step photographs or illustrations of correct hand-washing
+    technique and the five moments
+- slide_number: 7
+  slide_title: Personal Protective Equipment (PPE)
+  purpose: Guide appropriate use of gloves, aprons and face masks
+  key_points:
+  - PPE protects both care worker and service user
+  - Disposable gloves for personal care and when handling body fluids
+  - Aprons protect uniforms from contamination
+  - Face masks and eye protection if splashing risk
+  - Must be changed between service users and after each task
+  - Correct donning and doffing technique is essential
+  - PPE is not a substitute for hand hygiene
+  speaker_notes: Emphasise that PPE should be risk-assessed – it's not a 'one size
+    fits all'. A care worker helping a service user with personal hygiene needs gloves;
+    a care worker assisting with mobility may not. Stress that hand hygiene before
+    and after PPE is still required. Mention that overuse of PPE has environmental
+    impact, so use should be thoughtful.
+  suggested_visual: Images of correct PPE use, showing gloved hands, apron, face mask,
+    and step-by-step donning/doffing
+- slide_number: 8
+  slide_title: Cleaning and Decontaminating Equipment
+  purpose: Explain how to safely clean care equipment
+  key_points:
+  - Cleaning removes visible dirt and some microorganisms
+  - Use detergent and warm water for most equipment
+  - Disinfection is stronger – needed for items touching mucous membranes
+  - Bleach dilution varies by contamination type
+  - Equipment must be dry before storage
+  - Always follow manufacturer's instructions
+  - Separate cloths for toileting equipment
+  speaker_notes: 'Explain the three levels of decontamination – cleaning (for low-risk
+    items), disinfection (medium-risk), and sterilisation (high-risk, done professionally).
+    Give practical examples: a raised toilet seat needs cleaning; a commode needs
+    disinfection. Stress manufacturer''s instructions because some materials can be
+    damaged by bleach or incorrect methods.'
+  suggested_visual: Images of common care equipment (hoists, shower chairs, commodes)
+    with cleaning methods labelled
+- slide_number: 9
+  slide_title: Respiratory and Cough Hygiene
+  purpose: Prevent spread of respiratory infections
+  key_points:
+  - Cover nose and mouth when sneezing or coughing
+  - Dispose of tissues immediately
+  - Clean hands after coughing or sneezing
+  - Keep environment well-ventilated
+  - Service users should have tissues in reach
+  - Cough into elbow if tissue not available
+  - Inform service users of importance
+  speaker_notes: Explain that respiratory germs travel on droplets – covering the
+    nose and mouth stops them spreading. Mention that some service users may need
+    prompting or assistance. In community settings, ventilation may be limited, so
+    open windows when possible. Link back to the chain of infection – this breaks
+    the 'portal of exit' and 'means of transmission' links.
+  suggested_visual: Before-and-after showing correct and incorrect cough/sneeze technique
+- slide_number: 10
+  slide_title: Environmental Cleaning
+  purpose: Guide cleaning of service user environments
+  key_points:
+  - Staff responsibility to leave environment tidy after care
+  - High-touch areas are priority – door handles, light switches
+  - Use detergent wipes or general-purpose cleaner
+  - Separate cloths for kitchen and toilets
+  - When service user has infection, disinfect after cleaning
+  - Bleach solution must be made fresh and disposed after 24 hours
+  - Proper PPE when cleaning
+  speaker_notes: Remind care workers that they're guests in the service user's home.
+    Leaving it clean is respectful and reduces infection risk. High-touch areas are
+    important because hands touch them frequently – germs accumulate there. In community
+    settings, service users provide cleaning materials, so check what's available
+    and use what's requested by the service user.
+  suggested_visual: Diagram of a room highlighting high-touch areas (door handles,
+    light switches, taps, armrests)
+- slide_number: 11
+  slide_title: Recognising and Reporting Infections
+  purpose: Help care workers identify signs of infection
+  key_points:
+  - Watch for fever, temperature, respiratory symptoms
+  - Unexplained rash or skin changes
+  - Diarrhoea or vomiting
+  - Confusion or uncharacteristic behaviour
+  - Report concerns to manager promptly
+  - Don't diagnose – describe what you observe
+  - Early reporting allows early treatment
+  speaker_notes: Emphasise observation skills. Care workers see service users regularly
+    and notice changes. These observations are valuable. Explain that confusion or
+    a fall in an older person could indicate infection (urinary tract infection, for
+    example). Encourage workers to trust their instincts – if something seems wrong,
+    report it. Document what was observed, not assumptions.
+  suggested_visual: Infographic showing common signs of infection (fever, rash, respiratory
+    symptoms, diarrhoea, behavioural changes)
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce learning and highlight critical points
+  key_points:
+  - Infection prevention is everyone's responsibility
+  - Hand hygiene is the single most important action
+  - Standard precautions apply to all service users, all the time
+  - Assessment, cleaning, and reporting are essential
+  - Small actions make a big difference to service user safety
+  - Ongoing learning keeps knowledge current
+  speaker_notes: Recap the chain of infection and how breaking it prevents spread.
+    Highlight that care workers are the frontline – their actions directly affect
+    service user outcomes. Encourage questions and discussion. Remind learners that
+    policies are living documents and should refer to their workplace guidance for
+    any updates or specific procedures.
+  suggested_visual: Motivational summary slide with key icons representing hand hygiene,
+    PPE, cleaning, and reporting
+quiz_questions:
+- question: Why is hand hygiene considered the most important infection control measure?
+  options:
+    A: It removes germs from hands, breaking the transmission link in the chain of
+      infection
+    B: It is cheaper than using PPE
+    C: It is mentioned in all policies
+    D: It makes hands feel cleaner
+  correct_answer: A
+  explanation: Hand hygiene removes microorganisms from the hands, which are a common
+    route of transmission. Breaking that link helps prevent infection spreading between
+    people and surfaces.
+- question: When should alcohol-based handrub NOT be used?
+  options:
+    A: When hands are visibly dirty or soiled
+    B: When caring for a service user with diarrhoea
+    C: When a service user has C. difficile
+    D: All of the above
+  correct_answer: D
+  explanation: Alcohol handrub is not suitable when hands are visibly soiled and is
+    not relied on for diarrhoeal illness or C. difficile, where soap and water are
+    needed.
+- question: What is the correct approach to decontaminating a commode that has been
+    used by a service user with confirmed infection?
+  options:
+    A: Wash with soap and water only
+    B: Clean with detergent, then disinfect with bleach solution as directed in policy
+    C: Wipe with a damp cloth and leave to dry
+    D: Disinfect without cleaning first
+  correct_answer: B
+  explanation: Visible dirt must be removed first because cleaning allows disinfectant
+    to work properly. The policy then guides the correct disinfectant and dilution.
+- question: What does 'bare below the elbows' mean in infection control practice?
+  options:
+    A: Care workers must wear short sleeves and remove hand and wrist jewellery
+    B: Care workers must wear wrist bands
+    C: Care workers can keep loose sleeves over their wrists
+    D: Care workers must be willing to help with any task
+  correct_answer: A
+  explanation: Bare below the elbows supports effective hand and wrist hygiene by
+    keeping forearms exposed and free from jewellery that traps germs.
+- question: A care worker notices a service user has developed a new rash and is running
+    a temperature. What should they do?
+  options:
+    A: Continue care as normal and mention it at the next review
+    B: Apply hand sanitiser more frequently and avoid other service users
+    C: Report it promptly and document clear observations
+    D: Assume it is minor and reassure the service user
+  correct_answer: C
+  explanation: New signs of infection should be reported promptly so the concern can
+    be assessed. Care workers should record what they observed rather than trying
+    to diagnose.
+- question: Which of the following is one link in the chain of infection?
+  options:
+    A: Hydration
+    B: Portal of entry
+    C: Manual handling
+    D: Care planning
+  correct_answer: B
+  explanation: The chain of infection includes pathogen, reservoir, portal of exit,
+    means of transmission, portal of entry and susceptible host.
+- question: What is the main purpose of standard infection control precautions?
+  options:
+    A: To be used only when a service user has a confirmed infection
+    B: To reduce infection risk with all service users at all times
+    C: To replace assessment and care planning
+    D: To avoid using PPE
+  correct_answer: B
+  explanation: Standard precautions are routine measures used with everyone because
+    infection risks are not always obvious.
+- question: When are the five moments of hand hygiene most relevant?
+  options:
+    A: Only at the beginning and end of a shift
+    B: During key points of direct care and contact with the service user or their
+      environment
+    C: Only before putting on gloves
+    D: Only after personal care tasks
+  correct_answer: B
+  explanation: The five moments focus on critical points of care, such as before touching
+    a service user and after body fluid exposure risk.
+- question: What should a care worker do before putting on disposable gloves for personal
+    care?
+  options:
+    A: Wash or decontaminate their hands
+    B: Put on an apron only
+    C: Check whether the gloves look clean
+    D: Ask the service user to wash their own hands
+  correct_answer: A
+  explanation: Gloves are not a substitute for hand hygiene. Clean hands are still
+    needed before and after glove use.
+- question: When should PPE be changed?
+  options:
+    A: At the end of the working week
+    B: Between service users and after each task if contaminated or no longer needed
+    C: Only when visibly torn
+    D: Only after cleaning tasks
+  correct_answer: B
+  explanation: Single-use PPE should be changed between tasks and people to prevent
+    cross-contamination.
+- question: Which item would usually count as a high-touch surface in a service user’s
+    environment?
+  options:
+    A: Curtain hem
+    B: Ceiling light fitting
+    C: Door handle
+    D: Skirting board behind furniture
+  correct_answer: C
+  explanation: Door handles are touched often by different people, so they are a priority
+    for routine cleaning.
+- question: Why must separate cloths be used for toilet areas and food or general
+    areas?
+  options:
+    A: To save time during cleaning
+    B: To prevent germs spreading from heavily contaminated areas to cleaner areas
+    C: To reduce the need for disinfectant
+    D: To avoid reporting cleaning tasks
+  correct_answer: B
+  explanation: Using separate cloths reduces the risk of transferring microorganisms
+    from toilets to other surfaces.
+- question: What is the best action if a service user coughs or sneezes into their
+    hands?
+  options:
+    A: Ignore it if they seem well
+    B: Encourage tissues or coughing into the elbow and support hand hygiene afterwards
+    C: Offer food and drink straight away
+    D: Spray air freshener
+  correct_answer: B
+  explanation: Respiratory hygiene includes covering coughs and sneezes and cleaning
+    hands afterwards to reduce droplet spread.
+- question: Why is ventilation helpful when managing respiratory infection risks in
+    a home?
+  options:
+    A: It replaces the need for hand hygiene
+    B: It helps reduce the build-up of respiratory droplets in the air
+    C: It guarantees infection cannot spread
+    D: It is only needed in hospitals
+  correct_answer: B
+  explanation: Fresh air can help reduce the concentration of airborne particles,
+    especially when combined with other precautions.
+- question: What is the difference between cleaning and disinfection?
+  options:
+    A: Cleaning kills all germs and disinfection removes dirt
+    B: Cleaning removes dirt and some microorganisms, while disinfection reduces microorganisms
+      further
+    C: They mean exactly the same thing
+    D: Disinfection is only used on floors
+  correct_answer: B
+  explanation: Cleaning is the first stage that removes visible soil. Disinfection
+    is an extra step used where risk is higher.
+- question: What should a care worker do if manufacturer instructions for a piece
+    of equipment differ from usual cleaning practice?
+  options:
+    A: Ignore the instructions and clean it as normal
+    B: Follow the manufacturer instructions and local policy
+    C: Stop cleaning the equipment completely
+    D: Use the strongest bleach available
+  correct_answer: B
+  explanation: Equipment materials and design vary, so manufacturer guidance helps
+    ensure safe and effective decontamination.
+- question: Which symptom may be an early sign of infection in an older service user?
+  options:
+    A: Sudden confusion or unusual behaviour
+    B: Improved appetite
+    C: Sleeping less because they feel well
+    D: Lower care needs
+  correct_answer: A
+  explanation: Older adults may show infection through confusion or altered behaviour
+    before obvious symptoms such as fever.
+- question: Why should care workers avoid diagnosing an infection themselves?
+  options:
+    A: Because all infections are minor
+    B: Because their role is to observe, report and follow policy rather than make
+      clinical diagnoses
+    C: Because only family members can diagnose
+    D: Because symptoms never matter
+  correct_answer: B
+  explanation: Care workers play a key observational role. Clinical diagnosis and
+    treatment decisions sit with qualified professionals.
+- question: How can vaccination support infection prevention in care settings?
+  options:
+    A: It removes the need to clean equipment
+    B: It reduces susceptibility to some infections and helps protect vulnerable people
+    C: It means PPE is unnecessary
+    D: It only benefits staff, not service users
+  correct_answer: B
+  explanation: Vaccination can reduce the likelihood or severity of certain infections
+    and helps protect both individuals and the wider care environment.
+- question: What is the overall goal of breaking the chain of infection?
+  options:
+    A: To stop germs spreading and causing illness
+    B: To reduce paperwork
+    C: To make care visits shorter
+    D: To avoid using cleaning products
+  correct_answer: A
+  explanation: Infection prevention measures are aimed at interrupting one or more
+    links in the chain so infection cannot spread easily.
+compliance_notes:
+- Meets HSE manual handling standards and CQC Regulation 12 (safe care and treatment)
+- Aligns with Health and Social Care Act 2008 Code of Practice on Prevention and Control
+  of Infections
+- Complies with UK Health Security Agency guidance on infection prevention in adult
+  social care
+- Addresses Mental Capacity Act 2005 in relation to consent and capacity issues
+handoff_prompt: 'Create a visually engaging e-learning course module on infection
+  prevention and control for adult social care workers. The module should include:
+
+  - Clear, accessible animations showing hand-washing technique and the chain of infection
+
+  - Relatable scenarios depicting care workers in community settings (service user
+  homes)
+
+  - Interactive infographics for the five moments of hand hygiene and the ten standard
+  precautions
+
+  - Before-and-after images showing correct and incorrect PPE use, environmental cleaning,
+  and cough/sneeze technique
+
+  - Colour-coded sections for different cleaning and disinfection levels (low, medium,
+  high risk)
+
+  - Use healthcare green and clean whites to reinforce hygiene messaging
+
+  - Include British terminology (e.g. antibiotics, decontamination, faeces)
+
+  - Embed the five quiz questions with immediate feedback and links back to relevant
+  slides for remedial learning
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

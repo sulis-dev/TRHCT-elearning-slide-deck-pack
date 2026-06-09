@@ -1,0 +1,328 @@
+course_id: fire-safety
+course_title: Fire Safety in Care Settings and Service Users' Homes
+category: safety
+level: induction
+audience: Adult social care workers delivering care in offices, community settings
+  and people’s homes.
+duration_minutes: 45
+source_policies:
+- policy_code: MR04
+  title: Fire Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/building
+    services/MR04-Fire Safety Policy and Procedure.md
+- policy_code: MR08
+  title: Fire Safety in Service Users' Homes Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/building
+    services/MR08-Fire Safety in Service Users' Homes Policy and Procedure.md
+learning_objectives:
+- Recognise common fire risks in care environments and people’s homes.
+- Understand prevention, safe response and evacuation principles.
+- Know how to raise the alarm and call the fire service.
+- Support service users safely during an emergency.
+- Report fire risks and concerns promptly.
+slides:
+- slide_number: 1
+  slide_title: Why Fire Safety Matters in Social Care
+  purpose: Introduce the topic and its relevance.
+  key_points:
+  - Fire can spread quickly and cause fatal harm
+  - Many service users have mobility, sensory or cognitive vulnerabilities
+  - Prevention is everyone’s responsibility
+  - Home care staff may spot risks others miss
+  speaker_notes: Set the context by explaining why adult social care workers are in
+    a key position to prevent harm from fire. In domiciliary care, staff often see
+    real-world hazards such as overloaded sockets, smoking risks and blocked exits.
+  suggested_visual: Split image of office fire alarm and domestic living room hazard
+    scene
+- slide_number: 2
+  slide_title: Common Fire Hazards
+  purpose: Help learners identify typical risks.
+  key_points:
+  - Smoking materials and naked flames
+  - Faulty or overloaded electrical equipment
+  - Unsafe heaters or cooking practices
+  - Oxygen use or flammable products near heat
+  - Clutter blocking exits
+  speaker_notes: Use familiar examples from real care environments. Encourage learners
+    to think beyond dramatic hazards and notice ordinary unsafe habits which increase
+    fire risk over time.
+  suggested_visual: Hazard spot-the-risk illustration in a living room or kitchen
+- slide_number: 3
+  slide_title: Fire Prevention in Daily Practice
+  purpose: Turn hazard awareness into action.
+  key_points:
+  - Keep exits clear
+  - Report damaged electrics or unsafe equipment
+  - Follow safe smoking guidance
+  - Store flammable items appropriately
+  - Support good housekeeping
+  speaker_notes: Prevention is the best protection. Explain that care staff may not
+    own the environment, but they are responsible for reporting hazards and taking
+    sensible precautions within their role.
+  suggested_visual: Checklist graphic with prevention actions
+- slide_number: 4
+  slide_title: Raising the Alarm and Calling for Help
+  purpose: Explain what to do when fire or smoke is discovered.
+  key_points:
+  - Raise the alarm immediately
+  - Call 999 without delay
+  - Give accurate location details
+  - Do not assume someone else has called
+  speaker_notes: Keep this direct. If fire or smoke is discovered, fast action matters.
+    Learners should know that delay causes harm and that clear communication with
+    emergency services is essential.
+  suggested_visual: Alarm button, phone and emergency location card
+- slide_number: 5
+  slide_title: Evacuation Principles
+  purpose: Explain safe evacuation priorities.
+  key_points:
+  - Leave by the nearest safe exit
+  - Do not stop to collect belongings
+  - Never use lifts where prohibited
+  - Close doors if safe to reduce spread
+  - Go to the assembly point or safe place
+  speaker_notes: 'Explain that the exact evacuation method depends on the setting,
+    but the principles stay the same: act fast, move safely and reduce spread where
+    possible. Avoid overwhelming learners with building-specific detail.'
+  suggested_visual: Simple evacuation route diagram with arrows
+- slide_number: 6
+  slide_title: Supporting Service Users During a Fire Emergency
+  purpose: Focus on vulnerable people and person-centred support.
+  key_points:
+  - Consider mobility, cognition, hearing and vision needs
+  - Use calm, simple communication
+  - Follow any personal emergency evacuation information
+  - Never place yourself or others in avoidable danger
+  speaker_notes: Some people may freeze, become distressed or not understand instructions.
+    Explain how to adapt support while staying within safe limits. Stress that staff
+    should not take unsafe risks if the situation escalates.
+  suggested_visual: Care worker assisting a service user using calm hand gestures
+- slide_number: 7
+  slide_title: Fire Safety in Service Users' Homes
+  purpose: Cover home-based care realities.
+  key_points:
+  - Watch for overloaded sockets, portable heaters and unsafe smoking
+  - Check smoke alarms are present and seem in working order where appropriate
+  - Report concerns and escalate through the correct route
+  - Respect the person while still addressing serious risk
+  speaker_notes: Domiciliary care often involves balancing autonomy with safety. Encourage
+    respectful conversations about risk while making clear that significant hazards
+    must still be reported and managed.
+  suggested_visual: Domestic hazard map with labelled concerns
+- slide_number: 8
+  slide_title: After the Incident
+  purpose: Explain follow-up responsibilities.
+  key_points:
+  - Account for people if relevant to the setting
+  - Seek medical assessment if needed
+  - Record the incident and actions taken
+  - Report hazards, near misses and lessons learned
+  speaker_notes: Fire safety does not end when the flames are out. Good reporting
+    supports investigation, learning and prevention of repeat events.
+  suggested_visual: Incident review board with report and lessons learned icons
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Reinforce the core expectations.
+  key_points:
+  - Spot hazards early
+  - Raise the alarm fast
+  - Evacuate safely
+  - Support vulnerable people without taking reckless risks
+  speaker_notes: Finish by anchoring the four behaviours that matter most. Encourage
+    learners to treat every fire risk report as important, even when nothing has happened
+    yet.
+  suggested_visual: Four-part summary graphic with flame shield icons
+quiz_questions:
+- question: Which is a common fire risk in a service user’s home?
+  options:
+    A: Clear exits
+    B: Overloaded plug sockets
+    C: A working smoke alarm
+    D: A labelled assembly point
+  correct_answer: B
+  explanation: Overloaded sockets are a common domestic fire hazard.
+- question: What should you do first if you discover a fire?
+  options:
+    A: Finish your current task
+    B: Raise the alarm and call for help
+    C: Open all windows
+    D: Search the whole building alone
+  correct_answer: B
+  explanation: Fast alarm raising and emergency contact are immediate priorities.
+- question: What should you do during evacuation?
+  options:
+    A: Collect personal belongings first
+    B: Use the nearest safe exit
+    C: Go back for paperwork
+    D: Ignore the service user’s needs
+  correct_answer: B
+  explanation: Evacuation should use the nearest safe exit without unnecessary delay.
+- question: Why is fire safety especially important in social care?
+  options:
+    A: Because only managers are responsible
+    B: Because many service users are vulnerable in an emergency
+    C: Because all fires are small
+    D: Because homes cannot have fire risks
+  correct_answer: B
+  explanation: Mobility, cognition and health needs can make escape harder and increase
+    risk.
+- question: What should happen after a fire incident or near miss?
+  options:
+    A: Nothing if no one was injured
+    B: It should be recorded and reviewed
+    C: The details should be guessed later
+    D: Staff should keep it private
+  correct_answer: B
+  explanation: Reporting and review help improve safety and prevent recurrence.
+- question: Which everyday item can become a fire hazard if used unsafely?
+  options:
+    A: A portable heater placed near curtains
+    B: A closed fire door
+    C: A tested smoke alarm
+    D: A clear hallway
+  correct_answer: A
+  explanation: Portable heaters too close to soft furnishings can easily start a fire.
+- question: Why should you avoid assuming someone else has called 999?
+  options:
+    A: Because duplicate calls are not allowed
+    B: Because delays in contacting the fire service can increase danger
+    C: Because only managers may call
+    D: Because alarms automatically contact every fire service
+  correct_answer: B
+  explanation: Prompt emergency contact is vital and assumptions can waste critical
+    time.
+- question: What is the safest reason to close a door behind you during evacuation,
+    if it is safe to do so?
+  options:
+    A: To protect furniture
+    B: To stop staff re-entering
+    C: To help slow the spread of fire and smoke
+    D: To keep the room tidy
+  correct_answer: C
+  explanation: Closing doors can help contain fire and smoke, buying time for escape.
+- question: How should you support a service user with hearing loss during a fire
+    emergency?
+  options:
+    A: Give calm, clear visual cues and simple instructions
+    B: Shout from another room
+    C: Leave them to follow others
+    D: Give several instructions at once
+  correct_answer: A
+  explanation: People with sensory needs may need adapted, calm communication to understand
+    what is happening.
+- question: What should home care staff do if they notice a smoke alarm appears missing
+    or not working in a service user’s home?
+  options:
+    A: Ignore it because it is a private home
+    B: Remove other alarms as well
+    C: Report and escalate the concern through the correct route
+    D: Promise to repair it personally without permission
+  correct_answer: C
+  explanation: Significant domestic fire risks should be reported and managed through
+    the proper process.
+- question: Which practice best supports safe smoking in a care context?
+  options:
+    A: Smoking near oxygen equipment
+    B: Leaving lit cigarettes unattended
+    C: Following agreed smoking controls and monitoring obvious risks
+    D: Emptying ashtrays into a paper bin while embers are hot
+  correct_answer: C
+  explanation: Smoking must be managed carefully because it is a major fire risk.
+- question: Why is good housekeeping part of fire prevention?
+  options:
+    A: It helps keep exits clear and reduces fuel for a fire
+    B: It replaces the need for alarms
+    C: It means staff do not need training
+    D: It only matters in offices
+  correct_answer: A
+  explanation: Clutter can block escape routes and increase how quickly a fire spreads.
+- question: What information is most useful when calling 999 about a fire?
+  options:
+    A: Your opinion about who caused it
+    B: Accurate location details and what is happening
+    C: The week’s rota
+    D: Whether paperwork has been completed
+  correct_answer: B
+  explanation: Emergency services need clear location and incident details to respond
+    quickly.
+- question: Why should staff avoid taking reckless risks to rescue property or continue
+    care tasks?
+  options:
+    A: Because property is always replaceable but life safety comes first
+    B: Because reports are more important than people
+    C: Because staff must always stay seated
+    D: Because assembly points are optional
+  correct_answer: A
+  explanation: Fire response must prioritise life safety over belongings or routine
+    tasks.
+- question: Which domestic situation should raise concern about electrical fire risk?
+  options:
+    A: One appliance per socket used properly
+    B: Daisy-chained extension leads powering several heaters
+    C: Electrical items switched off when not in use
+    D: A recently checked appliance
+  correct_answer: B
+  explanation: Overloaded extensions and multiple high-powered items increase electrical
+    fire risk.
+- question: What is the best approach if a service user becomes distressed and confused
+    during evacuation?
+  options:
+    A: Argue until they comply
+    B: Use calm, simple reassurance while guiding them to safety
+    C: Leave them without explanation
+    D: Delay evacuation until they fully understand every detail
+  correct_answer: B
+  explanation: Calm, person-centred reassurance can support safer evacuation for vulnerable
+    people.
+- question: Why should fire hazards in a service user’s home still be discussed respectfully?
+  options:
+    A: Because autonomy and dignity matter even when risks need addressing
+    B: Because staff should never mention risk
+    C: Because hazards only matter to visitors
+    D: Because respect removes the need to report concerns
+  correct_answer: A
+  explanation: Home care requires balancing respect for the person with clear action
+    on serious risks.
+- question: Which action best supports learning after a fire near miss?
+  options:
+    A: Keeping the event informal and unrecorded
+    B: Reviewing what happened and sharing lessons through the proper process
+    C: Avoiding discussion to protect feelings
+    D: Only telling one colleague verbally
+  correct_answer: B
+  explanation: Near misses provide valuable learning that can prevent a future fire.
+- question: What is the main reason to keep exits and escape routes clear?
+  options:
+    A: To make cleaning easier
+    B: To improve decoration
+    C: To allow fast, safe evacuation
+    D: To create storage space nearby
+  correct_answer: C
+  explanation: Blocked exits can delay escape and increase danger during a fire.
+- question: Which statement best reflects a care worker’s role in fire safety?
+  options:
+    A: Fire safety is only for maintenance staff
+    B: Care workers help prevent, report and respond to fire risks within their role
+    C: Fire safety only matters after an incident
+    D: Domestic fire risks are outside care practice
+  correct_answer: B
+  explanation: Care workers play an important role in spotting hazards, taking sensible
+    precautions and escalating concerns.
+compliance_notes:
+- Fire risks and concerns must be reported promptly through the correct channels.
+- Staff should know local alarm, evacuation and emergency call procedures.
+- Home care staff should escalate significant domestic fire risks that affect safe
+  care delivery.
+handoff_prompt: 'Build this deck around practical fire safety for both care premises
+  and service users’ homes. Use domestic visuals, hazard-spotting scenes, evacuation
+  diagrams and calm emergency-response layouts. Keep the tone direct and safety-focused,
+  with clear red-flag callouts for when to raise the alarm, call 999 and escalate
+  risks. Make accessibility and vulnerability visible throughout.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

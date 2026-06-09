@@ -1,0 +1,336 @@
+course_id: positive-behaviour-support
+course_title: Positive Behaviour Support
+category: specialist
+level: refresher
+audience: Adult social care staff supporting people whose behaviour may be stressed,
+  distressed or challenging.
+duration_minutes: 65
+source_policies:
+- policy_code: CC141
+  title: Positive Behaviour Support including Challenging Behaviour Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC141-Positive Behaviour Support including Challenging Behaviour Policy
+    and Procedure.md
+learning_objectives:
+- Explain the values and aims of Positive Behaviour Support (PBS).
+- Identify how unmet need, communication and environment can affect behaviour.
+- Use functional assessment thinking to recognise triggers, patterns and protective
+  factors.
+- Apply proactive, least restrictive support and record incidents for learning.
+slides:
+- slide_number: 1
+  slide_title: What PBS is for
+  purpose: Introduce PBS as a person-centred framework.
+  key_points:
+  - PBS aims to improve quality of life and reduce behaviours of concern
+  - It focuses on understanding the person, not blaming the person
+  - Good support is proactive, respectful and individualised
+  speaker_notes: Positive Behaviour Support is not just a behaviour management technique.
+    It is a way of understanding why someone may be distressed or reacting, and then
+    changing support so life works better for them. The goal is better outcomes, not
+    just fewer incidents.
+  suggested_visual: Person at the centre with circles for needs, environment, communication
+    and wellbeing.
+- slide_number: 2
+  slide_title: Looking beyond the behaviour
+  purpose: Shift attention from surface behaviour to underlying need.
+  key_points:
+  - Behaviour may communicate pain, fear, frustration, confusion or unmet need
+  - Physical health, trauma, routine changes and sensory overload can all matter
+  - Staff should stay curious and compassionate when behaviour happens
+  speaker_notes: Behaviours that challenge often make more sense when you understand
+    what is happening around and within the person. Pain, communication barriers or
+    sudden changes in routine can all increase distress. PBS asks staff to look for
+    meaning instead of reacting only to the outward behaviour.
+  suggested_visual: Iceberg diagram with visible behaviour above and causes below
+    the surface.
+- slide_number: 3
+  slide_title: Communication is central
+  purpose: Show the strong link between communication and behaviour.
+  key_points:
+  - Communication difficulties can increase frustration and risk
+  - Support must match the person’s level of understanding
+  - Use preferred methods such as words, gestures, objects, visuals or routines
+  speaker_notes: The policy highlights communication as a major factor in prevention.
+    If a person cannot understand what is happening, express discomfort or make choices,
+    distress can rise quickly. Consistent, tailored communication helps the person
+    feel safer and more in control.
+  suggested_visual: 'Toolkit of communication options: speech, picture card, gesture
+    and timetable.'
+- slide_number: 4
+  slide_title: Functional assessment and patterns
+  purpose: Teach learners how to think about triggers and maintaining factors.
+  key_points:
+  - Describe the behaviour clearly and objectively
+  - Look at triggers, what happens during the incident and what follows
+  - Consider health, history, environment, skills and reinforcers
+  speaker_notes: Functional assessment is about finding patterns. Staff should notice
+    what tends to happen before a behaviour, what the person may be trying to communicate
+    or achieve, and what responses may unintentionally keep the cycle going. This
+    makes support plans more accurate and useful.
+  suggested_visual: 'ABC sequence: antecedent, behaviour, consequence with example
+    notes.'
+- slide_number: 5
+  slide_title: Proactive support strategies
+  purpose: Focus on prevention before crisis.
+  key_points:
+  - Improve quality of life, choice, engagement and predictable routines
+  - Adjust the environment to reduce triggers and sensory stress
+  - Teach or support safer ways to communicate needs and preferences
+  speaker_notes: PBS is strongest when it improves daily life. Small changes to routine,
+    staffing, activity, communication or the physical environment can prevent repeated
+    distress. Proactive support should be written into the care plan so that all staff
+    respond consistently.
+  suggested_visual: Prevention plan board with routine, choices, sensory supports
+    and meaningful activity.
+- slide_number: 6
+  slide_title: Reactive support and de-escalation
+  purpose: Prepare staff for moments when distress is rising.
+  key_points:
+  - Spot early warning signs and respond calmly
+  - Use agreed de-escalation strategies and reduce demands where safe
+  - Keep everyone safe while preserving dignity and respect
+  speaker_notes: Reactive strategies should be planned in advance, not invented in
+    the moment. Staff need to know the person’s early signs of distress and the approaches
+    that usually help, such as space, reassurance, quieter communication or moving
+    away from triggers. The aim is to calm the situation with the least restriction
+    possible.
+  suggested_visual: Escalation curve with early signs and matching de-escalation actions.
+- slide_number: 7
+  slide_title: Least restrictive practice
+  purpose: Reinforce legal and ethical boundaries.
+  key_points:
+  - Restrictive interventions should be reduced wherever possible
+  - Any restriction must be lawful, proportionate and clearly justified
+  - Staff should keep looking for alternatives and review what can be reduced
+  speaker_notes: The policy aligns with reducing the need for restraint and other
+    restrictive interventions. Restrictions can affect dignity, trust and quality
+    of life, so they must never be routine or used for staff convenience. Services
+    should actively seek safer, less restrictive alternatives.
+  suggested_visual: Balance graphic showing safety, rights, dignity and least restriction.
+- slide_number: 8
+  slide_title: Recording incidents and learning
+  purpose: Explain how records improve support rather than just evidence events.
+  key_points:
+  - Record facts, triggers, actions taken and outcomes
+  - Use records to review plans and identify themes
+  - Share learning in supervision, handover and team discussion
+  speaker_notes: Incident records should help answer what the person may have needed
+    and what support worked. Patterns across time often reveal environmental triggers,
+    health issues or communication gaps. Good records turn difficult events into learning
+    and better planning.
+  suggested_visual: Incident form feeding into review meeting and updated support
+    plan.
+- slide_number: 9
+  slide_title: Teamwork, training and consistency
+  purpose: Close on the service culture needed for good PBS.
+  key_points:
+  - All relevant staff need training, support and access to the PBS plan
+  - Consistency across staff reduces mixed messages and distress
+  - Family, advocates and professionals should be involved where appropriate
+  speaker_notes: PBS works best when everyone around the person understands the same
+    plan and values. Staff need support, reflection and practice, not just a document
+    on file. Joined-up working helps the person experience safer, more predictable
+    and more respectful care.
+  suggested_visual: Team circle including staff, family, advocate and specialist professionals.
+quiz_questions:
+- question: What is the main aim of Positive Behaviour Support?
+  options:
+    A: To punish unwanted behaviour quickly
+    B: To improve quality of life and reduce behaviours of concern
+    C: To remove all choice from the environment
+    D: To rely on restraint when incidents happen
+  correct_answer: B
+  explanation: PBS is a person-centred framework that aims to improve quality of life
+    while reducing the likelihood and impact of distressed or challenging behaviour.
+- question: Why is communication so important in PBS?
+  options:
+    A: Because behaviour is never linked to communication
+    B: Because communication difficulties can increase frustration and distress
+    C: Because staff should speak more loudly
+    D: Because only written plans matter
+  correct_answer: B
+  explanation: The policy highlights a strong link between communication difficulties
+    and behaviours that may present risk or concern.
+- question: Which approach is most in line with functional assessment?
+  options:
+    A: Describe the person as difficult and stop there
+    B: Look at triggers, the behaviour itself and what happens afterwards
+    C: Focus only on staff opinions
+    D: Ignore physical health factors
+  correct_answer: B
+  explanation: Functional assessment explores patterns across triggers, behaviour
+    and consequences, alongside health, communication and environment.
+- question: What does least restrictive practice mean?
+  options:
+    A: Using the smallest lawful and proportionate restriction possible, and reviewing
+      alternatives
+    B: Using the strongest restriction first
+    C: Avoiding care plans
+    D: Letting every incident continue without response
+  correct_answer: A
+  explanation: Least restrictive practice means keeping people safe while minimising
+    restrictions on rights, dignity and autonomy.
+- question: Why should incidents be recorded carefully?
+  options:
+    A: Only to defend the service
+    B: To support learning, review patterns and improve plans
+    C: Because detail is not important
+    D: Only if injury occurs
+  correct_answer: B
+  explanation: Accurate records help teams identify triggers, review support strategies
+    and improve future care.
+- question: What is the core idea behind looking beyond the behaviour?
+  options:
+    A: The visible behaviour may communicate pain, fear, frustration or unmet need
+    B: Behaviour should always be ignored
+    C: Only the consequence matters
+    D: The person is choosing to be difficult for no reason
+  correct_answer: A
+  explanation: PBS encourages staff to stay curious about what the behaviour may mean,
+    rather than reacting only to what they can see on the surface.
+- question: Which factor could increase a person’s distress and risk of behaviour
+    that challenges?
+  options:
+    A: Untreated pain or sensory overload
+    B: Consistent communication support
+    C: Predictable routines that suit the person
+    D: Opportunities for meaningful choice
+  correct_answer: A
+  explanation: Health issues, trauma, sensory stress and sudden changes in routine
+    can all contribute to distress and should be considered when planning support.
+- question: What is a good example of matching communication to the person?
+  options:
+    A: Using gestures, visuals or objects of reference if these help the person understand
+    B: Giving long verbal explanations regardless of need
+    C: Changing the approach every shift without handover
+    D: Talking about the person rather than to them
+  correct_answer: A
+  explanation: PBS relies on communication that fits the person’s understanding and
+    preferences, helping them feel safer and more able to express needs.
+- question: In an ABC approach, what does the A stand for?
+  options:
+    A: Antecedent
+    B: Assessment only
+    C: Aggression
+    D: Authority
+  correct_answer: A
+  explanation: Antecedent means what happened before the behaviour. Looking at antecedents
+    helps teams spot triggers and patterns.
+- question: Why are proactive strategies so important in PBS?
+  options:
+    A: Because they aim to improve daily life and prevent distress before crisis develops
+    B: Because they remove the need for recording
+    C: Because they only matter after an incident
+    D: Because they rely on punishment
+  correct_answer: A
+  explanation: PBS works best when support improves quality of life, reduces triggers
+    and helps the person communicate or cope more successfully day to day.
+- question: Which is an example of a proactive support strategy?
+  options:
+    A: Making routines more predictable and offering meaningful choices
+    B: Waiting for behaviour to escalate before planning
+    C: Withdrawing all activities
+    D: Using restraint to enforce compliance
+  correct_answer: A
+  explanation: Predictable routines, communication support, environmental adjustments
+    and choice can reduce distress and make behaviour of concern less likely.
+- question: What should staff do when they notice early warning signs of distress?
+  options:
+    A: Respond calmly using agreed de-escalation strategies
+    B: Raise demands to test the person’s reaction
+    C: Ignore the signs until behaviour peaks
+    D: Immediately use the most restrictive intervention available
+  correct_answer: A
+  explanation: Early intervention can often prevent escalation. Planned, calm de-escalation
+    that matches the person’s known needs is central to safe PBS practice.
+- question: Why should restrictive interventions never become routine?
+  options:
+    A: Because they can affect dignity, rights and quality of life and must be justified
+    B: Because they are always the most effective option
+    C: Because services do not need safety plans
+    D: Because records are optional when restriction is used
+  correct_answer: A
+  explanation: Restrictions can have serious impacts. PBS expects services to look
+    for lawful, proportionate alternatives and keep reviewing how restriction can
+    be reduced.
+- question: Which statement about behaviour recording is best?
+  options:
+    A: Record objective facts, triggers, actions taken and outcomes
+    B: Write personal judgements about the person’s attitude
+    C: Only record incidents if the police are called
+    D: Keep records vague so nobody is upset
+  correct_answer: A
+  explanation: Objective records help the team understand patterns, assess what support
+    worked and improve the PBS plan.
+- question: Why is teamwork important in PBS?
+  options:
+    A: Because mixed messages and inconsistent support can increase distress
+    B: Because only one worker should know the plan
+    C: Because family views should never be included
+    D: Because consistency does not matter if staff mean well
+  correct_answer: A
+  explanation: Consistent support across staff, family and professionals helps the
+    person experience care as predictable, safer and more respectful.
+- question: How can environment affect behaviour in PBS?
+  options:
+    A: Noise, crowding or sudden change can raise stress for some people
+    B: Environment is irrelevant once medication is prescribed
+    C: Only outdoor settings matter
+    D: The environment matters only to staff
+  correct_answer: A
+  explanation: Sensory overload, lack of predictability or uncomfortable surroundings
+    can contribute to distress. Adjusting the environment is often a useful support
+    strategy.
+- question: What does a person-centred PBS plan usually aim to teach or support?
+  options:
+    A: Safer ways for the person to communicate needs and preferences
+    B: Ways to hide all emotion
+    C: How to comply without question
+    D: How to avoid all social contact permanently
+  correct_answer: A
+  explanation: PBS is not just about reducing behaviour. It also supports skill-building
+    and communication so the person has better ways to get needs met.
+- question: Which response is most consistent with trauma-aware PBS?
+  options:
+    A: Stay calm, respectful and curious about what may be driving the distress
+    B: Assume the person is being manipulative
+    C: Use shame to stop the behaviour
+    D: Avoid reviewing past patterns or experiences
+  correct_answer: A
+  explanation: Trauma-aware practice recognises that previous experiences may influence
+    current reactions. Calm, respectful support helps the person feel safer.
+- question: Why should health factors be considered in functional assessment?
+  options:
+    A: Because pain, illness or discomfort can be major triggers
+    B: Because health and behaviour are unrelated
+    C: Because health matters only after restraint
+    D: Because only psychologists should ask about health
+  correct_answer: A
+  explanation: Physical health issues can strongly affect behaviour. If pain or illness
+    is missed, the support plan may not address the real cause of distress.
+- question: What outcome shows PBS is working well?
+  options:
+    A: Better quality of life, more effective support and fewer situations reaching
+      crisis
+    B: More restrictions used more quickly
+    C: Less communication with the person
+    D: A plan that is written once and never reviewed
+  correct_answer: A
+  explanation: Successful PBS improves day-to-day life and reduces distress through
+    understanding, proactive support and consistent teamwork.
+compliance_notes:
+- Link PBS training to local MCA, safeguarding and restrictive practice frameworks.
+- Keep PBS plans current, accessible and consistent across shifts.
+- Review incident data for themes, quality-of-life outcomes and reduction of restriction.
+handoff_prompt: Design this as a warm, person-centred deck rather than a security-style
+  behaviour course. Use visuals that emphasise curiosity, communication, quality of
+  life and proactive support. Include a simple ABC pattern graphic, an escalation
+  curve and a least-restrictive decision visual. Keep the tone respectful, trauma-aware
+  and suitable for adult social care staff.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

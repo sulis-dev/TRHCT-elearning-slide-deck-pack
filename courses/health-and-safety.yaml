@@ -1,0 +1,320 @@
+course_id: health-and-safety
+course_title: Health and Safety Essentials for Adult Social Care
+category: safety
+level: induction
+audience: All adult social care staff needing a core understanding of workplace health
+  and safety responsibilities.
+duration_minutes: 50
+source_policies:
+- policy_code: HR02
+  title: Health and Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/risk
+    assessment/HR02-Health and Safety Policy and Procedure.md
+- policy_code: HS27
+  title: Health and Safety Training Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS27-Health and Safety Training Policy and Procedure.md
+learning_objectives:
+- Understand the shared responsibilities for health and safety in care work.
+- Recognise the role of risk assessment, training and safe systems of work.
+- Identify common hazards in adult social care.
+- Know when to stop, report or escalate unsafe practice.
+- Support a culture of prevention and continuous learning.
+slides:
+- slide_number: 1
+  slide_title: Health and Safety in Care Work
+  purpose: Introduce the topic and why it matters.
+  key_points:
+  - Health and safety protects workers, service users and visitors
+  - Good safety supports quality care
+  - It includes physical, environmental and organisational risks
+  - Everyone has a role
+  speaker_notes: Explain that health and safety is not separate from good care. Safe
+    services are more reliable, more respectful and less stressful for everyone involved.
+  suggested_visual: Care worker, service user and home environment with safety icons
+- slide_number: 2
+  slide_title: Who Is Responsible?
+  purpose: Clarify shared accountability.
+  key_points:
+  - Employers must provide safe systems, training and oversight
+  - Staff must follow procedures and take reasonable care
+  - Managers must respond to risks and concerns
+  - Unsafe issues should not be ignored
+  speaker_notes: Emphasise that responsibility is shared. Workers are not expected
+    to solve everything alone, but they are expected to follow training, raise concerns
+    and act safely.
+  suggested_visual: Responsibility map linking employer, manager and staff roles
+- slide_number: 3
+  slide_title: Risk Assessment Basics
+  purpose: Explain how hazards are identified and controlled.
+  key_points:
+  - Spot the hazard
+  - Decide who could be harmed and how
+  - Put controls in place
+  - Review and update when things change
+  speaker_notes: Keep the explanation practical. Risk assessment is simply a structured
+    way of preventing harm before it happens. Give examples from moving and handling,
+    infection control, travel and home environments.
+  suggested_visual: Four-step risk assessment cycle
+- slide_number: 4
+  slide_title: Common Hazards in Adult Social Care
+  purpose: Make the topic relevant to everyday practice.
+  key_points:
+  - Slips, trips and falls
+  - Manual handling and equipment risks
+  - Infection and hazardous substances
+  - Fire, electrical and environmental hazards
+  - Stress, fatigue and lone working
+  speaker_notes: Social care contains a wide mix of hazards because staff work in
+    offices, vehicles and people’s homes. Encourage learners to recognise both obvious
+    and hidden risks.
+  suggested_visual: Icon grid of common care-sector hazards
+- slide_number: 5
+  slide_title: Training, Competence and Safe Practice
+  purpose: Link safety to skills and supervision.
+  key_points:
+  - Staff need induction, refresher and role-specific training
+  - Training should match the work being done
+  - Competence must be maintained, not assumed
+  - Ask for guidance when unsure
+  speaker_notes: Draw on the health and safety training policy here. Being trained
+    once is not enough if roles, equipment or best practice change. Learners should
+    feel able to ask for help before doing something unsafe.
+  suggested_visual: Training matrix or compliance dashboard concept
+- slide_number: 6
+  slide_title: Reporting Hazards and Concerns
+  purpose: Encourage early escalation of unsafe situations.
+  key_points:
+  - Report hazards before harm occurs
+  - Raise equipment, environment or staffing concerns promptly
+  - Record issues clearly and factually
+  - Follow up if the risk remains
+  speaker_notes: Prevention works best when concerns are raised early. Explain that
+    speaking up about safety is part of good care, not complaining.
+  suggested_visual: Hazard report form with warning symbols
+- slide_number: 7
+  slide_title: Safe Behaviour in Daily Work
+  purpose: Turn policy into everyday habits.
+  key_points:
+  - Follow procedures and use equipment correctly
+  - Keep areas tidy and access routes safe
+  - Use PPE where required
+  - Do not improvise beyond competence
+  speaker_notes: People often think of safety as big incidents, but daily habits matter
+    just as much. Small shortcuts can create large risks over time.
+  suggested_visual: Before-and-after scene showing safe vs unsafe practice
+- slide_number: 8
+  slide_title: Learning from Incidents and Near Misses
+  purpose: Reinforce continuous improvement.
+  key_points:
+  - Review what happened and why
+  - Update controls if needed
+  - Share learning appropriately
+  - Prevent repeat events
+  speaker_notes: A strong safety culture learns rather than simply blames. Encourage
+    learners to see reporting and review as part of better care.
+  suggested_visual: Continuous improvement loop with incident, review and action
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the standard expected.
+  key_points:
+  - Safety is everyone’s job
+  - Use risk assessment and training properly
+  - Report concerns early
+  - Never normalise unsafe practice
+  speaker_notes: 'Finish with a straightforward message: safe care depends on noticing
+    risk, following systems and speaking up when something is wrong.'
+  suggested_visual: Summary card with four bold takeaways
+quiz_questions:
+- question: Which statement best describes health and safety in social care?
+  options:
+    A: It is only the manager’s responsibility
+    B: It is separate from good care
+    C: It is a shared responsibility that supports safe care
+    D: It only matters in offices
+  correct_answer: C
+  explanation: Health and safety is a shared responsibility and is central to quality
+    care.
+- question: What is the purpose of a risk assessment?
+  options:
+    A: To assign blame after harm happens
+    B: To identify hazards and control risk
+    C: To avoid all work activity
+    D: To replace training
+  correct_answer: B
+  explanation: Risk assessments help prevent harm by identifying hazards and appropriate
+    controls.
+- question: Which is an example of a common social care hazard?
+  options:
+    A: Slips and trips
+    B: Perfectly maintained equipment
+    C: Adequate training
+    D: Clear evacuation routes
+  correct_answer: A
+  explanation: Slips and trips are a common and relevant hazard in care work.
+- question: What should staff do if they are unsure how to perform a task safely?
+  options:
+    A: Improvise and hope for the best
+    B: Ask for guidance and follow training
+    C: Ignore the task forever
+    D: Copy unsafe practice from others
+  correct_answer: B
+  explanation: Staff should seek support and work within competence.
+- question: Why are near misses important?
+  options:
+    A: They show where harm could have happened
+    B: They can always be ignored
+    C: They only matter in hospitals
+    D: They reduce the need for training
+  correct_answer: A
+  explanation: Near misses provide warning signs and learning opportunities before
+    serious harm occurs.
+- question: Who should take reasonable care for health and safety in daily work?
+  options:
+    A: Only senior managers
+    B: Only external inspectors
+    C: All staff within their role
+    D: Only maintenance workers
+  correct_answer: C
+  explanation: Health and safety responsibilities are shared across employers, managers
+    and staff.
+- question: What should happen when work equipment is damaged or appears unsafe?
+  options:
+    A: Keep using it until it completely fails
+    B: Report it promptly and follow local procedure
+    C: Hide it from colleagues
+    D: Take it home to repair without authorisation
+  correct_answer: B
+  explanation: Unsafe equipment should be reported and managed before it causes harm.
+- question: Which step comes after identifying a hazard in a risk assessment?
+  options:
+    A: Ignore who could be harmed
+    B: Decide who could be harmed and how
+    C: Assume the risk will disappear
+    D: Close the record permanently
+  correct_answer: B
+  explanation: Risk assessment considers both the hazard and who may be affected by
+    it.
+- question: Why does health and safety training need refreshing over time?
+  options:
+    A: Because competence can change as roles, equipment and practice change
+    B: Because first-day induction lasts forever
+    C: Because refresher training is optional decoration
+    D: Because policies never change
+  correct_answer: A
+  explanation: Ongoing training helps staff stay competent and aligned with current
+    practice.
+- question: Which daily habit best supports safe practice?
+  options:
+    A: Leaving walkways cluttered during busy periods
+    B: Using PPE where required and keeping areas tidy
+    C: Skipping checks to save time
+    D: Improvising with unfamiliar equipment
+  correct_answer: B
+  explanation: Routine safe habits reduce risk and support consistent care.
+- question: Why should unsafe practice never be normalised?
+  options:
+    A: Because shortcuts can build risk and eventually cause harm
+    B: Because only inspectors notice it
+    C: Because unsafe practice is efficient
+    D: Because policies are only for office staff
+  correct_answer: A
+  explanation: Repeated shortcuts often lead to incidents, especially in busy care
+    environments.
+- question: What is the safest response if a risk remains after you have reported
+    it?
+  options:
+    A: Assume someone else has fixed it without checking
+    B: Follow up through the proper route if the risk is still present
+    C: Stay silent to avoid bothering anyone
+    D: Carry on regardless forever
+  correct_answer: B
+  explanation: Persistent risks should be followed up so they can be addressed properly.
+- question: Which of these hazards is most clearly linked to the care setting rather
+    than only office work?
+  options:
+    A: Manual handling of people or equipment
+    B: Choosing a screen saver
+    C: Filing coloured paper
+    D: Ordering stationery
+  correct_answer: A
+  explanation: Manual handling is a common health and safety issue across adult social
+    care settings.
+- question: What is the main purpose of reporting hazards before anyone is harmed?
+  options:
+    A: To prevent incidents rather than react after the event
+    B: To create blame records
+    C: To avoid all service delivery
+    D: To replace supervision
+  correct_answer: A
+  explanation: Early reporting allows action to be taken before injury or other harm
+    occurs.
+- question: Which statement best matches working within competence?
+  options:
+    A: Doing any task as long as someone is busy
+    B: Only carrying out tasks you are trained, authorised and able to do safely
+    C: Learning by trial and error with service users
+    D: Ignoring updated guidance if you have done it before
+  correct_answer: B
+  explanation: Staff should work within their training and seek help when something
+    falls outside it.
+- question: How does good health and safety support service users as well as staff?
+  options:
+    A: It helps create more reliable, respectful and safer care environments
+    B: It only protects buildings
+    C: It reduces the need for communication
+    D: It applies only after accidents
+  correct_answer: A
+  explanation: Safe systems and environments support quality care for everyone involved.
+- question: What should happen after an incident review identifies new risks?
+  options:
+    A: Nothing, because the incident is over
+    B: Controls and practice should be updated where needed
+    C: Records should be deleted
+    D: Only external agencies can respond
+  correct_answer: B
+  explanation: Learning from incidents should lead to changes that reduce repeat harm.
+- question: Which choice best reflects the role of managers in health and safety?
+  options:
+    A: Responding to risks and concerns raised by staff
+    B: Expecting staff to solve everything alone
+    C: Avoiding oversight to build confidence
+    D: Using training only after an accident
+  correct_answer: A
+  explanation: Managers have a responsibility to act on health and safety concerns
+    and maintain oversight.
+- question: Why is stress and fatigue included in health and safety discussions?
+  options:
+    A: Because they can affect wellbeing, judgement and safe practice
+    B: Because they are personal issues only
+    C: Because they never affect care quality
+    D: Because they remove the need for breaks
+  correct_answer: A
+  explanation: Health and safety includes organisational and human factors that can
+    increase risk.
+- question: Which statement best captures a positive health and safety culture?
+  options:
+    A: People ignore concerns unless harm has happened
+    B: Staff use training, speak up early and support continuous learning
+    C: Only one person is responsible for safety
+    D: Procedures matter less than speed
+  correct_answer: B
+  explanation: A strong safety culture depends on prevention, reporting and learning
+    across the organisation.
+compliance_notes:
+- Health and safety depends on suitable risk assessment, training and supervision.
+- Staff should work within competence and follow safe systems of work.
+- Hazards, incidents and unsafe practice should be reported promptly.
+handoff_prompt: 'Create a foundational health and safety deck for adult social care
+  workers using clear, practical visuals rather than heavy legal content. Use icon-led
+  hazard categories, a simple risk-assessment cycle, and realistic care-environment
+  scenes. Make the tone steady and no-nonsense, with strong emphasis on reporting,
+  competence and everyday safe habits.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

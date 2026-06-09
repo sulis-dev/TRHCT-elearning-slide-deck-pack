@@ -1,0 +1,485 @@
+course_id: mental-capacity-consent
+course_title: Mental Capacity and Consent
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 45
+source_policies:
+- policy_code: CR88
+  title: Mental Capacity Act (MCA) 2005 Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR88-Mental Capacity Act (MCA) 2005 Policy and Procedure.md
+- policy_code: CR22
+  title: Consent to Care, Support and Treatment Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR22-Consent to Care, Support and Treatment Policy and Procedure.md
+learning_objectives:
+- State the five statutory principles of the Mental Capacity Act 2005
+- Explain what is meant by decision-specific and time-specific capacity
+- Describe the two-stage test for assessing capacity
+- Identify what constitutes valid, informed consent
+- Know when and how to make a best interests decision
+- Understand the roles of Lasting Powers of Attorney, IMCAs and the Court of Protection
+slides:
+- slide_number: 1
+  slide_title: Why Mental Capacity and Consent Matter
+  purpose: Set the context and explain why every care worker needs to understand these
+    topics
+  key_points:
+  - The Mental Capacity Act 2005 provides a legal framework for people who may lack
+    capacity to make decisions
+  - Consent is a legal requirement before any care, support or treatment is given
+  - Getting this right protects both the service user and the staff member
+  - CQC Regulation 11 requires providers to act in line with the MCA when obtaining
+    consent
+  speaker_notes: 'Open by making clear that mental capacity and consent are not just
+    theoretical — they affect every interaction with every service user. If you help
+    someone wash, dress or take medication, you need their consent. If they lack capacity
+    to give it, you need to follow the MCA.
+
+    '
+  suggested_visual: Scales of justice icon balanced with a handshake icon, representing
+    law and consent
+- slide_number: 2
+  slide_title: The Five Principles of the MCA
+  purpose: Present the statutory principles that underpin all capacity-related decisions
+  key_points:
+  - 'Principle 1: Presume capacity — every adult has the right to make their own decisions
+    unless proved otherwise'
+  - 'Principle 2: Support decision-making — give all practicable help before concluding
+    someone cannot decide'
+  - 'Principle 3: Unwise decisions are allowed — an unwise choice does not mean someone
+    lacks capacity'
+  - 'Principle 4: Best interests — anything done for someone who lacks capacity must
+    be in their best interests'
+  - 'Principle 5: Least restrictive option — choose the option that interferes least
+    with the person''s rights and freedoms'
+  speaker_notes: 'These five principles are the foundation of the MCA and must guide
+    every decision. Principles 1–3 apply before you decide someone lacks capacity.
+    Principles 4–5 apply after. Stress that an unwise decision is not the same as
+    an incapable decision — people have the right to make choices others might disagree
+    with.
+
+    '
+  suggested_visual: Five numbered pillars or stepping stones, each labelled with a
+    principle keyword
+- slide_number: 3
+  slide_title: What Is Mental Capacity?
+  purpose: Define capacity and explain that it is decision-specific and time-specific
+  key_points:
+  - Capacity means being able to make a specific decision at the time it needs to
+    be made
+  - It is never a blanket judgement — a person may have capacity for some decisions
+    but not others
+  - Capacity can fluctuate — someone may lack capacity today but regain it tomorrow
+  - You cannot assume someone lacks capacity because of their age, appearance, condition
+    or behaviour
+  speaker_notes: 'This is a crucial point that many staff get wrong. A diagnosis of
+    dementia, for example, does not automatically mean a person lacks capacity for
+    all decisions. Always assess capacity in relation to the specific decision at
+    the specific time. If the decision can wait until the person regains capacity,
+    it should.
+
+    '
+  suggested_visual: Timeline graphic showing capacity fluctuating over time, with
+    decision points marked
+- slide_number: 4
+  slide_title: The Two-Stage Test
+  purpose: Explain how to assess whether someone lacks capacity
+  key_points:
+  - 'Stage 1: Is the person unable to make this specific decision at this time, even
+    with support?'
+  - 'Stage 2: Is there an impairment of, or disturbance in, the functioning of the
+    person''s mind or brain?'
+  - The person lacks capacity only if the answer to both stages is yes
+  - Stage 1 uses four steps — can the person understand, retain, use or weigh, and
+    communicate the decision?
+  speaker_notes: 'Walk through each stage carefully. Emphasise that all four steps
+    in Stage 1 must be considered — if the person cannot do even one of them, they
+    fail Stage 1. Stage 2 requires that the inability is because of an impairment
+    or disturbance — not because of external pressure, lack of information, or disagreement
+    with the options.
+
+    '
+  suggested_visual: Two-tier flowchart — Stage 1 with four sub-boxes, leading to Stage
+    2
+- slide_number: 5
+  slide_title: What Is Valid Consent?
+  purpose: Define the three elements of valid consent and how to obtain it
+  key_points:
+  - 'Valid consent must be: voluntary, informed, and given by someone with capacity'
+  - Informed means the person has been given enough information to understand the
+    decision, including risks
+  - Consent can be verbal, written or implied (e.g. rolling up a sleeve for a wash)
+  - Consent is ongoing — it can be withdrawn at any time and must be checked at each
+    interaction
+  speaker_notes: 'Stress that a signature on a form is not enough by itself — if the
+    person was rushed or not given proper information, the consent is not valid. Equally,
+    if someone gives clear verbal consent, the absence of a written signature does
+    not invalidate it. Staff must check consent before every episode of care, not
+    just once at the start of a care package.
+
+    '
+  suggested_visual: Three-legged stool diagram labelled Voluntary, Informed, Capacity
+- slide_number: 6
+  slide_title: Supporting People to Make Decisions
+  purpose: Practical guidance on helping service users exercise their right to decide
+  key_points:
+  - Present information in the right way — use easy read, pictures, interpreters if
+    needed
+  - Choose the right time and place — avoid asking complex questions when the person
+    is tired or distressed
+  - Allow time to think — let the person discuss with family or friends if they want
+  - Never pressure or coerce — and never withhold relevant information
+  speaker_notes: 'This is Principle 2 in action. Before you can conclude someone lacks
+    capacity, you must have done everything practicable to help them decide. Give
+    specific examples: using large print, choosing a quiet room, asking at a time
+    of day when the person is most alert.
+
+    '
+  suggested_visual: Supportive hands icon around a lightbulb, with practical tips
+    listed around the edge
+- slide_number: 7
+  slide_title: Best Interests Decisions
+  purpose: Explain how to make decisions for someone who lacks capacity
+  key_points:
+  - Use the mandatory best interests checklist from the MCA
+  - Give great weight to the person's past and present wishes and feelings
+  - Consult family, friends, carers and any attorney or deputy
+  - Consider the person's beliefs, values and any other relevant factors
+  - Choose the least restrictive option that meets the need
+  - Record the decision and the reasoning clearly
+  speaker_notes: 'Best interests is not what you think is best — it is a structured
+    process that puts the person at the centre. The checklist is mandatory, not optional.
+    If family members disagree, try to resolve the dispute through discussion, mediation,
+    or as a last resort the Court of Protection.
+
+    '
+  suggested_visual: Checklist graphic with each factor ticked, person icon at the
+    centre
+- slide_number: 8
+  slide_title: Lasting Powers of Attorney and Deputies
+  purpose: Explain who can legally make decisions on behalf of someone who lacks capacity
+  key_points:
+  - LPA for Health and Welfare — can only be used when the person lacks capacity for
+    the specific decision
+  - LPA for Property and Finance — can be used while the person still has capacity,
+    with their permission
+  - LPAs must be registered with the Office of the Public Guardian before they can
+    be used
+  - Court-appointed deputies can make welfare, healthcare and financial decisions
+    as authorised by the Court
+  - Family and friends have no automatic legal right to make decisions on behalf of
+    an adult
+  speaker_notes: 'This is a common area of confusion. Families often assume they can
+    decide, but without an LPA or deputyship they have no legal authority. Staff should
+    check whether an LPA is in place, whether it is registered, and what decisions
+    it covers. If an attorney is not acting in the person''s best interests, report
+    to the OPG.
+
+    '
+  suggested_visual: Diagram showing the person at the centre with lines to LPA (Health),
+    LPA (Finance), Court Deputy, and IMCA
+- slide_number: 9
+  slide_title: Advance Decisions and Advance Statements
+  purpose: Explain how people can plan ahead for loss of capacity
+  key_points:
+  - An Advance Decision to Refuse Treatment (ADRT) is legally binding if valid and
+    applicable
+  - An ADRT refusing life-sustaining treatment must be in writing, signed and witnessed
+  - Advance statements of wishes are not legally binding but must be considered in
+    best interests decisions
+  - A person with capacity can make, change or cancel an advance decision at any time
+  speaker_notes: 'Encourage staff to support service users to think about advance
+    planning. An advance statement might say something as simple as "I would like
+    staff to know I love dogs and would like PAT dogs incorporated in my care." An
+    ADRT is more formal and can only refuse specific medical treatments — it cannot
+    refuse basic care like warmth, comfort and being offered food and drink by mouth.
+
+    '
+  suggested_visual: Document icon with a pen, split into two sections — legally binding
+    ADRT vs advisory advance statement
+- slide_number: 10
+  slide_title: When Consent Is Refused or Withdrawn
+  purpose: Guide staff on what to do when a service user says no
+  key_points:
+  - A competent adult has the right to refuse any care or treatment
+  - Document the refusal clearly in the care notes and report to the manager
+  - If refusal is repeated and may harm the person, escalate as a potential safeguarding
+    concern
+  - Never pressure or coerce — each visit is independent and consent can change
+  - If the person lacks capacity to refuse, apply the MCA best interests process
+  speaker_notes: 'Refusing care can feel uncomfortable for staff, but it is a fundamental
+    right. The important thing is to document, report and monitor. If someone regularly
+    refuses personal care and their health is deteriorating, this may become a self-neglect
+    concern that needs escalation.
+
+    '
+  suggested_visual: Stop-hand icon transitioning to a notepad and upward arrow (document
+    and escalate)
+- slide_number: 11
+  slide_title: Deprivation of Liberty Safeguards (DoLS)
+  purpose: Introduce DoLS and when they apply
+  key_points:
+  - DoLS protect people who lack capacity and whose care amounts to a deprivation
+    of liberty
+  - The 'acid test' — is the person under continuous supervision and control, and
+    not free to leave?
+  - In care homes, DoLS are authorised by the supervisory body (local authority)
+  - In the community (domiciliary care, supported living), authorisation must come
+    from the Court of Protection
+  - Depriving someone of liberty without authorisation is unlawful
+  speaker_notes: 'Keep this high-level for an induction course. Staff need to know
+    what DoLS are, when they might apply, and who to alert. Emphasise that restricting
+    someone''s liberty without proper authorisation is a serious matter — even if
+    it is done with the best intentions.
+
+    '
+  suggested_visual: Lock and key icon with a legal document, showing the authorisation
+    pathway
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Always presume capacity unless there is evidence to the contrary
+  - Capacity is decision-specific and time-specific — never make blanket judgements
+  - Valid consent requires capacity, information and freedom from pressure
+  - If someone lacks capacity, follow the best interests checklist and choose the
+    least restrictive option
+  - Know who has legal authority to act — check for LPAs, deputies and advance decisions
+  - Record everything clearly and seek advice if unsure
+  speaker_notes: 'Recap the five principles one more time. Encourage learners to think
+    of capacity and consent as part of everyday care, not a separate process. Signpost
+    to the organisation''s MCA and Consent policies for further detail, and remind
+    them that training is refreshed regularly.
+
+    '
+  suggested_visual: Five-principle summary bar with a final tick mark, plus a "need
+    help?" signpost icon
+quiz_questions:
+- question: Which of the following is the first principle of the Mental Capacity Act
+    2005?
+  options:
+    A: Best interests — anything done must be in the person's best interests
+    B: Least restrictive option — always choose the option that restricts rights least
+    C: Presumption of capacity — every adult must be assumed to have capacity unless
+      proved otherwise
+    D: Unwise decisions — a person who makes an unwise choice lacks capacity
+  correct_answer: C
+  explanation: Principle 1 is the presumption of capacity. You must assume a person
+    can make their own decisions unless there is evidence to the contrary. Making
+    an unwise decision does not prove lack of capacity.
+- question: 'A capacity assessment must be:'
+  options:
+    A: Completed once when the person first starts receiving care
+    B: Decision-specific and time-specific
+    C: Carried out only by a doctor or social worker
+    D: Based primarily on the person's diagnosis
+  correct_answer: B
+  explanation: Capacity assessments are always about a specific decision at a specific
+    time. They are not one-off, are not limited to certain professionals, and must
+    never be based solely on diagnosis.
+- question: 'For consent to be valid, it must be:'
+  options:
+    A: Written and signed by the service user
+    B: Voluntary, informed, and given by someone with capacity
+    C: Approved by the service user's next of kin
+    D: Given at least 24 hours before care begins
+  correct_answer: B
+  explanation: 'Valid consent has three elements: it must be voluntary (free from
+    pressure), informed (the person understands what they are agreeing to), and given
+    by someone who has the mental capacity to decide.'
+- question: A service user with dementia refuses to take their medication. What should
+    you do?
+  options:
+    A: Give the medication anyway because it is prescribed
+    B: Assess their capacity to make this specific decision, respect their choice
+      if they have capacity, and follow the best interests process if they do not
+    C: Ask a family member to give permission instead
+    D: Record it but take no further action
+  correct_answer: B
+  explanation: Dementia does not automatically mean a person lacks capacity. You must
+    assess capacity for this specific decision. If they have capacity, their refusal
+    must be respected. If they lack capacity, follow the best interests process.
+- question: Who can legally make decisions on behalf of an adult who lacks capacity?
+  options:
+    A: Their closest family member automatically
+    B: Any member of staff who knows the person well
+    C: A person with a registered Lasting Power of Attorney, a court-appointed deputy,
+      or the Court of Protection
+    D: The service user's GP
+  correct_answer: C
+  explanation: Family members have no automatic legal right to decide for an adult.
+    Only someone with a registered LPA, a court-appointed deputy, or the Court of
+    Protection itself can make legally binding decisions on behalf of someone who
+    lacks capacity.
+- question: Which Mental Capacity Act principle says you must give all practicable
+    help before deciding someone cannot decide?
+  options:
+    A: Support decision-making
+    B: Best interests
+    C: Least restrictive option
+    D: Unwise decisions are allowed
+  correct_answer: A
+  explanation: Principle 2 requires staff to take all practicable steps to help a
+    person make their own decision before concluding that they lack capacity.
+- question: Which of the following does NOT by itself prove a person lacks capacity?
+  options:
+    A: They have a diagnosis of dementia
+    B: They cannot understand relevant information even with support
+    C: They cannot communicate their decision by any means
+    D: They cannot use or weigh the information to make the decision
+  correct_answer: A
+  explanation: A diagnosis alone never proves lack of capacity. Capacity must always
+    be assessed for the specific decision at the time it needs to be made.
+- question: In the functional part of the capacity assessment, staff must consider
+    whether the person can do which four things?
+  options:
+    A: Speak, hear, walk and write
+    B: Understand, retain, use or weigh, and communicate the information
+    C: Read, sign, repeat and obey instructions
+    D: Remember names, dates, medicines and addresses
+  correct_answer: B
+  explanation: The MCA test looks at whether the person can understand, retain, use
+    or weigh relevant information, and communicate their decision.
+- question: What is the best example of implied consent in care?
+  options:
+    A: A daughter signs a general consent form
+    B: A manager tells staff to proceed with personal care
+    C: A service user rolls up their sleeve after agreeing to a blood pressure check
+    D: A GP assumes the person will cooperate
+  correct_answer: C
+  explanation: Implied consent can be shown through actions that clearly indicate
+    agreement, such as presenting an arm for care after the activity has been explained.
+- question: What should you do if a person is tired, distressed or confused when an
+    important decision is needed?
+  options:
+    A: Assume they lack capacity and decide for them
+    B: Delay the decision if possible and try again at a better time
+    C: Ask their family to override their view immediately
+    D: Carry on quickly before they change their mind
+  correct_answer: B
+  explanation: Because capacity can fluctuate and is time-specific, decisions should
+    be delayed where possible until the person is better able to take part.
+- question: What is a best interests decision?
+  options:
+    A: Whatever staff think is safest
+    B: A structured decision made for someone who lacks capacity, considering their
+      wishes, values and the least restrictive option
+    C: Any decision agreed by the family
+    D: A decision made only by a doctor
+  correct_answer: B
+  explanation: Best interests decisions must follow the MCA checklist and consider
+    the person’s wishes, beliefs, values, views of relevant others and less restrictive
+    alternatives.
+- question: When can a Health and Welfare Lasting Power of Attorney be used?
+  options:
+    A: At any time once the form is signed
+    B: Only for financial decisions
+    C: Only when the person lacks capacity for the specific decision and the LPA is
+      registered
+    D: Only in hospital settings
+  correct_answer: C
+  explanation: A Health and Welfare LPA can only be used when the person lacks capacity
+    for that decision, and it must be properly registered before use.
+- question: Which statement about family members is correct under the MCA?
+  options:
+    A: They automatically become decision-makers if the person loses capacity
+    B: They may be consulted, but they do not automatically have legal authority
+    C: They can always override a registered attorney
+    D: They can make any health decision if they visit regularly
+  correct_answer: B
+  explanation: Family and friends are important to consult, but they have no automatic
+    legal right to make decisions unless they hold a valid legal authority such as
+    an LPA or deputyship.
+- question: What is an Advance Decision to Refuse Treatment (ADRT)?
+  options:
+    A: A care plan review written by staff
+    B: A legally binding refusal of specified medical treatment if it is valid and
+      applicable
+    C: A general request for staff to avoid hospital admission
+    D: A family agreement about future care
+  correct_answer: B
+  explanation: An ADRT allows a person with capacity to refuse specific treatment
+    in advance. If valid and applicable, it is legally binding.
+- question: Which statement about advance statements is true?
+  options:
+    A: They are legally binding in the same way as an ADRT
+    B: They can only be written by solicitors
+    C: They are not legally binding but must be considered in best interests decisions
+    D: They apply only to property and finances
+  correct_answer: C
+  explanation: Advance statements express a person’s wishes, values and preferences.
+    They are not legally binding, but they should inform later best interests decisions.
+- question: What is the least restrictive principle asking staff to do?
+  options:
+    A: Choose the option that most quickly resolves the issue
+    B: Choose the option that interferes least with the person’s rights and freedoms
+    C: Choose the cheapest care option available
+    D: Choose whatever the family prefers
+  correct_answer: B
+  explanation: Principle 5 requires staff to meet the need in a way that restricts
+    the person’s rights and freedom as little as possible.
+- question: What should staff do if a person with capacity refuses personal care?
+  options:
+    A: Respect the refusal, record it and report or monitor as required
+    B: Carry out the care because it is in the care plan
+    C: Ask another staff member to try without explanation
+    D: Ignore the refusal if the task is routine
+  correct_answer: A
+  explanation: A person with capacity has the right to refuse care. Staff should respect
+    that choice, document it properly and escalate if repeated refusals create wider
+    risks such as self-neglect.
+- question: Which statement best describes the DoLS acid test?
+  options:
+    A: Whether the person is under continuous supervision and control and not free
+      to leave
+    B: Whether the person lives in a residential setting
+    C: Whether the person has signed a consent form
+    D: Whether two staff members are needed for moving and handling
+  correct_answer: A
+  explanation: The acid test asks whether the person is under continuous supervision
+    and control and not free to leave. If so, a deprivation of liberty may be taking
+    place.
+- question: If you are unsure whether someone has capacity for a decision, what is
+    the safest approach?
+  options:
+    A: Assume they do not and ask family to decide
+    B: Ignore the issue unless a doctor attends
+    C: Presume capacity, give support, and assess properly if there is doubt
+    D: Refuse to provide care until a court order is obtained
+  correct_answer: C
+  explanation: The MCA starts from a presumption of capacity. Staff should support
+    decision-making and only move to formal assessment where there is a real reason
+    to doubt capacity.
+- question: Why is clear recording important in mental capacity and consent work?
+  options:
+    A: It replaces the need to speak to the person
+    B: It shows how decisions were made and helps demonstrate lawful, person-centred
+      practice
+    C: It means consent never needs to be checked again
+    D: It allows staff to overrule service users later
+  correct_answer: B
+  explanation: Good records show what information was given, how capacity was assessed,
+    what decision was made and why. This protects the person and the staff involved.
+compliance_notes:
+- Meets CQC Regulation 11 — Need for consent
+- Aligns with the Mental Capacity Act 2005 and its Code of Practice
+- Supports CQC quality statement QSE6 — Consent to care and treatment
+- References Deprivation of Liberty Safeguards and the Care Act 2014
+handoff_prompt: 'Create a professional e-learning slide deck for "Mental Capacity
+  and Consent" aimed at adult social care staff.
+
+  The course has 12 slides covering the five MCA principles, the two-stage capacity
+  test, valid consent, supporting decision-making, best interests, LPAs and deputies,
+  advance decisions, refusal of care, DoLS, and a summary. Use clear diagrams and
+  flowcharts rather than dense text. Keep slides concise with bullet points. Use a
+  calm, professional colour scheme. Include the suggested visuals noted in each slide.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

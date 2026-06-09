@@ -1,0 +1,2535 @@
+course_id: accident-and-incident-reporting
+course_title: Accident and Incident Reporting in Adult Social Care
+category: governance
+level: induction
+audience: Adult social care workers who need to identify, escalate, document and learn
+  from accidents, incidents and near misses.
+duration_minutes: 45
+source_policies:
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+- policy_code: HR02
+  title: Health and Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/risk
+    assessment/HR02-Health and Safety Policy and Procedure.md
+learning_objectives:
+- Distinguish between accidents, incidents and near misses.
+- Know what to do immediately after an event.
+- Record information accurately, factually and promptly.
+- Understand when escalation or external reporting may be required.
+- Support a learning culture that improves safety.
+slides:
+- slide_number: 1
+  slide_title: Why Reporting Matters
+  purpose: Introduce the purpose of reporting.
+  key_points:
+  - Reporting protects people and improves care
+  - It supports investigation and follow-up action
+  - It helps meet legal and regulatory duties
+  - Near misses matter too
+  speaker_notes: Start with the message that reporting is about safety and learning,
+    not just paperwork. Good reporting helps organisations respond well in the moment
+    and improve systems over time.
+  suggested_visual: Incident report linking to safety improvement outcomes
+- slide_number: 2
+  slide_title: Accident, Incident or Near Miss?
+  purpose: Define the main categories clearly.
+  key_points:
+  - Accident: unplanned event causing injury or harm
+  - Incident: event affecting safety, care or security
+  - Near miss: event that could have caused harm but did not
+  - All may require reporting
+  speaker_notes: Learners often use these terms loosely. Clarifying them helps staff
+    recognise what needs recording and escalation, especially where no injury occurred
+    but risk was present.
+  suggested_visual: Three-column comparison chart
+- slide_number: 3
+  slide_title: Immediate Priorities After an Event
+  purpose: Explain what happens first.
+  key_points:
+  - Make the area safe
+  - Give or seek urgent care if needed
+  - Escalate to the right person promptly
+  - Preserve key facts and evidence where appropriate
+  speaker_notes: Safety and immediate care come before paperwork. Once the situation
+    is stable, staff should follow the reporting route without delay.
+  suggested_visual: Step sequence from event to immediate response
+- slide_number: 4
+  slide_title: What Good Records Look Like
+  purpose: Teach accurate and defensible documentation.
+  key_points:
+  - Record facts, not assumptions
+  - Include time, place, people involved and what happened
+  - Document actions taken and who was informed
+  - Write as soon as possible while details are fresh
+  speaker_notes: Explain the difference between observation and opinion. Good reports
+    are clear, factual and useful to anyone reviewing the event later.
+  suggested_visual: Example incident form with factual fields highlighted
+- slide_number: 5
+  slide_title: Escalation and External Reporting
+  purpose: Introduce the idea of wider notification requirements.
+  key_points:
+  - Some events need urgent management escalation
+  - Some may need external notification under specific rules
+  - Follow local procedures for reportable events
+  - Ask if unsure, do not guess
+  speaker_notes: Keep this high-level and practical. Staff do not need to memorise
+    every regulation, but they do need to understand that some events carry additional
+    reporting duties.
+  suggested_visual: Escalation ladder with internal and external pathways
+- slide_number: 6
+  slide_title: Learning from Incidents
+  purpose: Connect reporting to improvement.
+  key_points:
+  - Review causes and contributory factors
+  - Update risk assessments or care arrangements if needed
+  - Share learning appropriately
+  - Reduce repeat harm
+  speaker_notes: Emphasise that learning culture means using events to improve systems,
+    not just completing forms. Good follow-up can prevent a more serious future incident.
+  suggested_visual: Cause-to-action improvement loop
+- slide_number: 7
+  slide_title: Confidentiality and Respect
+  purpose: Reinforce privacy and professionalism.
+  key_points:
+  - Share information on a need-to-know basis
+  - Keep records secure
+  - Be respectful in wording
+  - Avoid blame-filled or emotional language
+  speaker_notes: Incident reporting often involves sensitive information about staff
+    and service users. Clear, respectful language and secure handling are essential.
+  suggested_visual: Locked file and respectful communication icon set
+- slide_number: 8
+  slide_title: Common Reporting Mistakes to Avoid
+  purpose: Prevent poor practice.
+  key_points:
+  - Delayed reporting
+  - Missing key facts
+  - Writing opinions as facts
+  - Failing to escalate near misses
+  speaker_notes: This slide helps learners spot weak habits that undermine safety.
+    Stress that near misses can be just as important as accidents when it comes to
+    prevention.
+  suggested_visual: Red cross checklist of reporting mistakes
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the reporting standard expected.
+  key_points:
+  - Respond first, record promptly
+  - Be factual and clear
+  - Escalate concerns properly
+  - Learn from every event
+  speaker_notes: Close by framing reporting as part of professional, safe care. Encourage
+    staff to report early rather than second-guess whether something is important
+    enough.
+  suggested_visual: Summary graphic with notebook, alert and learning icons
+quiz_questions:
+- question: What is a near miss?
+  options:
+    A: An event that definitely caused serious injury
+    B: An event that could have caused harm but did not
+    C: A routine daily care task
+    D: An issue that should never be recorded
+  correct_answer: B
+  explanation: A near miss is a warning sign that harm could have happened and should
+    still be reported.
+- question: What should come before completing paperwork?
+  options:
+    A: Leaving the scene without telling anyone
+    B: Making the situation safe and responding to immediate needs
+    C: Asking social media for advice
+    D: Guessing who was at fault
+  correct_answer: B
+  explanation: Immediate safety and care needs are the first priority.
+- question: Which type of wording is best in an incident report?
+  options:
+    A: Factual and specific
+    B: Emotional and blaming
+    C: Vague and rushed
+    D: Based on rumours
+  correct_answer: A
+  explanation: Incident reports should be accurate, factual and clear.
+- question: Why should near misses be reported?
+  options:
+    A: They show where systems may need improvement
+    B: They are not important
+    C: They only matter if a manager is watching
+    D: They replace risk assessments
+  correct_answer: A
+  explanation: Near misses help identify risk and prevent future harm.
+- question: What should you do if you are unsure whether an incident needs escalation?
+  options:
+    A: Ignore it
+    B: Ask and follow procedure
+    C: Delete the record
+    D: Wait several days
+  correct_answer: B
+  explanation: When unsure, staff should seek guidance and follow the reporting route
+    rather than guessing.
+- question: Which description best matches an accident?
+  options:
+    A: An unplanned event causing injury or harm
+    B: A planned review meeting
+    C: A harmless rumour
+    D: Any event that only affects paperwork
+  correct_answer: A
+  explanation: An accident is an unplanned event that results in injury or harm.
+- question: What information should usually be included in a good incident record?
+  options:
+    A: Time, place, people involved, what happened and actions taken
+    B: Only the name of the person writing it
+    C: Opinions about personality
+    D: Anything remembered weeks later
+  correct_answer: A
+  explanation: Good records are factual, timely and detailed enough to support review.
+- question: Why is it important to write the report as soon as possible?
+  options:
+    A: Because fresh details are less likely to be forgotten
+    B: Because reports cannot be edited later
+    C: Because delay improves accuracy
+    D: Because only same-day reports are legal
+  correct_answer: A
+  explanation: Prompt recording helps keep the information accurate and complete.
+- question: What does “record facts, not assumptions” mean?
+  options:
+    A: Write only what you observed or were told clearly, without guessing motives
+    B: Leave out important detail
+    C: Choose the most likely cause even if unconfirmed
+    D: Use dramatic language to show concern
+  correct_answer: A
+  explanation: Reports should separate direct facts from opinions or speculation.
+- question: Why might some incidents need urgent management escalation?
+  options:
+    A: Because they may involve serious harm, ongoing risk or wider reporting duties
+    B: Because managers enjoy paperwork
+    C: Because all minor issues need external press statements
+    D: Because escalation replaces first aid
+  correct_answer: A
+  explanation: Serious or significant events may need immediate oversight and additional
+    action.
+- question: How should incident information be handled?
+  options:
+    A: Shared freely with anyone who is curious
+    B: Kept secure and shared on a need-to-know basis
+    C: Posted in group chats for discussion
+    D: Stored only in personal notebooks
+  correct_answer: B
+  explanation: Incident records often contain sensitive information and must be handled
+    professionally.
+- question: Which is a common reporting mistake?
+  options:
+    A: Promptly escalating a near miss
+    B: Writing opinions as if they were facts
+    C: Recording who was informed
+    D: Making the area safe first
+  correct_answer: B
+  explanation: Mixing opinion with fact weakens the quality and reliability of the
+    report.
+- question: What is the benefit of preserving key evidence where appropriate?
+  options:
+    A: It supports accurate review and investigation
+    B: It delays care unnecessarily
+    C: It removes the need to report
+    D: It is only useful for fictional scenarios
+  correct_answer: A
+  explanation: Relevant evidence can help establish what happened and what needs to
+    change.
+- question: Why should an incident report avoid blame-filled language?
+  options:
+    A: Because professional, respectful wording supports fair review
+    B: Because blame always improves learning
+    C: Because feelings matter more than facts
+    D: Because no one should ever be told about risk
+  correct_answer: A
+  explanation: Neutral language helps others understand the event without distorting
+    the facts.
+- question: What should happen after incident review identifies contributory factors?
+  options:
+    A: Risk assessments or care arrangements should be updated if needed
+    B: The original report should be destroyed
+    C: The event should never be discussed again
+    D: Only the person involved should know
+  correct_answer: A
+  explanation: Learning should lead to practical changes that reduce future risk.
+- question: Which event most clearly counts as a near miss?
+  options:
+    A: A service user slips but is caught before hitting the floor
+    B: A planned medication round
+    C: A staff member attends training
+    D: A scheduled fire drill
+  correct_answer: A
+  explanation: A near miss is an event where harm almost happened but was avoided.
+- question: Why is reporting part of a learning culture rather than just administration?
+  options:
+    A: Because it helps improve systems and prevent repeat harm
+    B: Because forms are the main purpose of care
+    C: Because it removes the need for judgement
+    D: Because every report proves someone is guilty
+  correct_answer: A
+  explanation: Good reporting turns events into learning and safer future practice.
+- question: What should you do if someone needs urgent medical help after an incident?
+  options:
+    A: Finish the form first
+    B: Seek emergency help and appropriate care without delay
+    C: Wait to see if the problem resolves tomorrow
+    D: Only tell a colleague at the end of the shift
+  correct_answer: B
+  explanation: Immediate clinical or emergency needs must always come before documentation.
+- question: Why should who was informed be included in the record?
+  options:
+    A: It shows what escalation took place and supports accountability
+    B: It is not relevant to incident management
+    C: It replaces the description of the event
+    D: It should only be remembered verbally
+  correct_answer: A
+  explanation: Documenting who was informed helps show the reporting pathway and follow-up
+    action.
+- question: Which statement best reflects good reporting practice in social care?
+  options:
+    A: Report promptly, be clear and factual, and escalate properly
+    B: Only report if someone insists
+    C: Wait until all facts are perfect before saying anything
+    D: Record events informally to save time
+  correct_answer: A
+  explanation: Strong reporting practice supports immediate safety, organisational
+    learning and accountability.
+compliance_notes:
+- Accidents, incidents and near misses should be reported promptly according to procedure.
+- Records should be factual, timely and secure.
+- Significant events may require internal escalation and additional external notification.
+handoff_prompt: 'Turn this into a clean, practical reporting deck for care staff with
+  strong visual structure. Use comparison charts for accident/incident/near miss,
+  flow diagrams for immediate response, and examples of good factual recording. Keep
+  the tone professional and confidence-building, showing that reporting is about safety,
+  learning and accountability rather than blame.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: data-protection-confidentiality
+course_title: Data Protection and Confidentiality
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 35
+source_policies:
+- policy_code: CR07
+  title: Data Protection and Confidentiality Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/data protection/policies/CR07
+    -Data Protection and Confidentiality Policy and Procedure.md
+learning_objectives:
+- Explain the core principles of confidentiality in social care
+- Identify what constitutes personal and sensitive personal information
+- Describe the Caldicott Principles and how they apply to information sharing
+- Know when information can be shared without consent
+- Apply practical data security measures in day-to-day work
+- Understand the consequences of a confidentiality breach
+slides:
+- slide_number: 1
+  slide_title: Why Data Protection and Confidentiality Matter
+  purpose: Set the context for why protecting information is essential in care
+  key_points:
+  - Service users share personal and sensitive information in trust
+  - Respecting confidentiality supports the right to private life under Article 8
+    of the Human Rights Act
+  - Breaches can harm service users, damage trust and lead to disciplinary action
+    or prosecution
+  - UK GDPR, the Data Protection Act 2018 and the common law duty of confidentiality
+    all apply
+  speaker_notes: 'Open by reminding learners that care workers have access to some
+    of the most private information about a person — their health, their relationships,
+    their finances. That access comes with responsibility. A breach is not just a
+    policy issue — it can cause real harm to real people.
+
+    '
+  suggested_visual: Padlock icon over a personal file, with legislative references
+    listed below
+- slide_number: 2
+  slide_title: What Is Personal and Sensitive Information?
+  purpose: Define the types of information that must be protected
+  key_points:
+  - Personal information identifies a person — name, address, phone number, date of
+    birth
+  - 'Sensitive personal information includes: health conditions, sexual orientation,
+    ethnicity, religion, political views, criminal history'
+  - Business-sensitive information includes commercial data that could damage the
+    organisation if disclosed
+  - All types require appropriate protection
+  speaker_notes: 'Help learners understand that almost everything they handle in a
+    care role is personal information. Care plans, medication records, daily notes,
+    rotas with names — all need protecting. Sensitive personal information has extra
+    protections under UK GDPR because misuse could cause significant harm.
+
+    '
+  suggested_visual: Two-tier classification diagram — personal information on top,
+    sensitive personal information highlighted below
+- slide_number: 3
+  slide_title: The Caldicott Principles
+  purpose: Introduce the eight principles that guide handling of confidential information
+  key_points:
+  - 'Principle 1: Justify the purpose for using confidential information'
+  - 'Principle 2: Do not use personal confidential data unless absolutely necessary'
+  - 'Principle 3: Use the minimum necessary data'
+  - 'Principle 4: Access on a strict need-to-know basis'
+  - 'Principle 5: Everyone with access must understand their responsibilities'
+  - 'Principle 6: Comply with the law'
+  - 'Principle 7: The duty to share can be as important as the duty to protect'
+  - 'Principle 8: Inform service users about how their information is used'
+  speaker_notes: 'The Caldicott Principles are the gold standard for handling health
+    and care information. Walk through each briefly. Highlight Principle 7 — sometimes
+    not sharing information is the bigger risk, especially in safeguarding situations.
+
+    '
+  suggested_visual: Eight numbered cards in a row, each with a principle keyword and
+    small icon
+- slide_number: 4
+  slide_title: When Can You Share Information?
+  purpose: Clarify the rules around information sharing — with and without consent
+  key_points:
+  - Always try to get consent before sharing information
+  - Share only what is needed, with those who need to know, for a lawful purpose
+  - 'You can share without consent when: there is a risk of serious harm, it is required
+    by law, or it is in the public interest'
+  - For people who lack capacity, share in their best interests following the MCA
+  - Record every decision to share or not to share, and the reasons for it
+  speaker_notes: 'This is where staff often feel uncertain. Reassure them that the
+    law supports information sharing when it is needed to protect people. Confidentiality
+    should never be used as a barrier to raising a safeguarding concern or sharing
+    information that is essential for safe care.
+
+    '
+  suggested_visual: Decision tree — Does the person consent? → Yes → Share appropriately
+    / No → Is there a risk of serious harm? → Yes → Share and record
+- slide_number: 5
+  slide_title: Confidentiality in Practice
+  purpose: Give practical guidance on maintaining confidentiality day to day
+  key_points:
+  - Do not discuss service users in public places or where you can be overheard
+  - Keep written records secure — in locked cabinets, not in unattended vehicles
+  - Lock computer screens when you leave your desk and never share passwords
+  - Do not discuss service users on social media or post photos or videos
+  - Return rotas and documents containing personal information for secure disposal
+  speaker_notes: 'Breaches are often unintentional — a conversation overheard in a
+    supermarket, a rota left on a car seat, a care plan left open on a desk. Run through
+    the practical dos and don''ts. Emphasise that social media is a particularly high-risk
+    area — staff must never post anything that could identify a service user.
+
+    '
+  suggested_visual: Split dos and don'ts layout — green ticks for good practice, red
+    crosses for common mistakes
+- slide_number: 6
+  slide_title: Electronic Data Security
+  purpose: Cover the key rules for handling digital information safely
+  key_points:
+  - Use strong, unique passwords and never share them
+  - Do not save personal information on personal devices or removable media
+  - Send person-identifiable information by email only if encrypted
+  - Use email disclaimers for external correspondence
+  - Follow the organisation's policies on remote working and taking information off-site
+  speaker_notes: 'Digital security is increasingly important as more care records
+    move online. Staff must follow the same principles digitally as they would with
+    paper records. If you receive a fax or email containing personal information in
+    error, notify the sender immediately and do not forward it.
+
+    '
+  suggested_visual: Laptop with a shield icon, surrounded by security tips
+- slide_number: 7
+  slide_title: What Happens If Confidentiality Is Breached?
+  purpose: Explain the consequences of a breach and how to report one
+  key_points:
+  - Report any actual or suspected breach to the manager immediately
+  - Significant breaches may need to be reported to the Information Commissioner's
+    Office (ICO)
+  - Staff may face disciplinary action — and deliberate or reckless breaches can lead
+    to prosecution
+  - The duty of confidentiality continues after the service user has died
+  - Lessons learned from breaches are used to improve practice
+  speaker_notes: 'Be clear about consequences without being threatening. The aim is
+    to prevent breaches, not punish staff. Emphasise that reporting a breach early
+    limits the damage. Covering up a breach is always worse than reporting it.
+
+    '
+  suggested_visual: 'Warning triangle icon leading to a three-step response chain:
+    Report → Investigate → Learn'
+- slide_number: 8
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Treat all personal information with respect — it belongs to the service user,
+    not to you
+  - Follow the Caldicott Principles — justify, minimise, secure
+  - Share information when it is needed for safe care or safeguarding — do not let
+    confidentiality become a barrier
+  - Keep records secure — paper and digital
+  - Report any breach immediately and learn from mistakes
+  speaker_notes: 'Recap the key points. Remind learners that confidentiality and data
+    protection are not about keeping secrets — they are about handling information
+    responsibly. Signpost to the organisation''s data protection policies and the
+    ICO website for further guidance.
+
+    '
+  suggested_visual: Padlock closing over a checklist of key takeaways
+quiz_questions:
+- question: Which of the following is an example of sensitive personal information?
+  options:
+    A: A service user's name and address
+    B: A service user's health condition and ethnic origin
+    C: The name of the service user's GP
+    D: The date a care plan was last reviewed
+  correct_answer: B
+  explanation: Sensitive personal information includes details about health, ethnicity,
+    religion, sexual orientation and other characteristics that require extra protection
+    under UK GDPR. Names and addresses are personal information but not classified
+    as sensitive.
+- question: 'Caldicott Principle 7 states that:'
+  options:
+    A: Personal data must never be shared outside the organisation
+    B: The duty to share information can be as important as the duty to protect confidentiality
+    C: All information sharing must be authorised by a Caldicott Guardian
+    D: Service users must always give written consent before information is shared
+  correct_answer: B
+  explanation: Principle 7 recognises that not sharing information can be just as
+    harmful as sharing it inappropriately. This is particularly important in safeguarding
+    situations where sharing information may be essential to protect someone from
+    harm.
+- question: You overhear a colleague discussing a service user's care in the supermarket.
+    What should you do?
+  options:
+    A: Join the conversation to correct any inaccuracies
+    B: Ignore it — it is not your responsibility
+    C: Raise it with the colleague privately and report the breach to your manager
+    D: Post about it on social media to raise awareness of poor practice
+  correct_answer: C
+  explanation: Discussing service user information in public places is a breach of
+    confidentiality. You should raise it with the colleague privately and report it
+    to your manager so it can be dealt with appropriately.
+- question: When can you share personal information without the service user's consent?
+  options:
+    A: Whenever a family member asks for an update
+    B: When there is a risk of serious harm, it is required by law, or it is in the
+      public interest
+    C: When it would save you time
+    D: When the service user is unlikely to find out
+  correct_answer: B
+  explanation: Information can be shared without consent when there is a risk of serious
+    harm, when the law requires it, or when it is in the public interest. It should
+    never be shared for convenience or without proper justification.
+- question: 'The duty of confidentiality ends when:'
+  options:
+    A: The service user moves to another provider
+    B: The service user dies
+    C: It does not end — the duty continues even after death
+    D: The service user's care package is reviewed
+  correct_answer: C
+  explanation: Although UK GDPR no longer applies to data about deceased individuals,
+    the common law duty of confidentiality continues after death. Information about
+    a deceased service user must still be treated with respect.
+- question: What is the best description of personal information?
+  options:
+    A: Information that can identify a person, directly or indirectly
+    B: Only information written in a care plan
+    C: Only information about health conditions
+    D: Information shared verbally but not written down
+  correct_answer: A
+  explanation: Personal information is any information that identifies, or could identify,
+    an individual. This can include names, addresses, dates of birth, phone numbers
+    and more.
+- question: Which Caldicott Principle says you should use the minimum necessary data?
+  options:
+    A: Principle 1
+    B: Principle 3
+    C: Principle 5
+    D: Principle 8
+  correct_answer: B
+  explanation: Principle 3 requires staff to use only the minimum confidential information
+    needed for the purpose.
+- question: What does need-to-know access mean in practice?
+  options:
+    A: Any staff member can open any record if they are curious
+    B: Information should only be available to people who need it for their role
+    C: All records should be shared in team group chats
+    D: Family members can view records whenever they visit
+  correct_answer: B
+  explanation: Need-to-know access means limiting confidential information to those
+    who require it to provide safe care or perform their job lawfully.
+- question: What should you do with paper records containing personal information
+    when they are not in use?
+  options:
+    A: Leave them in the car for the next visit
+    B: Keep them in a locked, secure place
+    C: Take them home for convenience
+    D: Put them in ordinary household recycling
+  correct_answer: B
+  explanation: Paper records must be kept secure, such as in locked cabinets or approved
+    secure storage, to prevent unauthorised access or loss.
+- question: Which action is most appropriate when you leave a computer workstation?
+  options:
+    A: Leave the screen open if you are only away for a minute
+    B: Ask a colleague to watch it
+    C: Lock the screen and keep your password private
+    D: Write your password on a sticky note by the monitor
+  correct_answer: C
+  explanation: Locking screens and protecting passwords are basic but essential digital
+    security measures to prevent unauthorised access.
+- question: Which statement about passwords is correct?
+  options:
+    A: It is acceptable to share them with trusted colleagues on the same shift
+    B: They should be strong, unique and never shared
+    C: They should be simple so they are easy to remember
+    D: They only matter for office staff
+  correct_answer: B
+  explanation: Staff must use strong, unique passwords and must not share them. Passwords
+    protect confidential care information and system access.
+- question: What is the safest rule about social media and service users?
+  options:
+    A: Post only if you do not mention the person’s surname
+    B: Post only in closed groups for care staff
+    C: Do not post photos, videos or identifying details about service users
+    D: Post if the service user is asleep and will not object
+  correct_answer: C
+  explanation: Social media is a high-risk area for confidentiality breaches. Staff
+    must never share identifiable information, images or videos about service users.
+- question: If you receive an email containing personal information by mistake, what
+    should you do?
+  options:
+    A: Forward it to colleagues for advice
+    B: Delete it and say nothing
+    C: Notify the sender promptly and follow organisational procedures
+    D: Save a copy on a personal device just in case
+  correct_answer: C
+  explanation: Mis-sent personal information must be dealt with quickly. The sender
+    should be informed and the incident handled in line with policy to reduce harm.
+- question: Why is recording the reason for information sharing important?
+  options:
+    A: It shows the decision was considered and supports accountability
+    B: It removes the need to ask for consent in future
+    C: It means any staff member can share the same information later
+    D: It avoids the need for secure storage
+  correct_answer: A
+  explanation: Recording why information was or was not shared creates a clear audit
+    trail and shows that confidentiality and safety were balanced properly.
+- question: Which legal framework is specifically named in the course as applying
+    to data handling in care?
+  options:
+    A: The Companies Act 2006 only
+    B: UK GDPR and the Data Protection Act 2018
+    C: The Equality Act 2010 only
+    D: The Health and Safety at Work Act only
+  correct_answer: B
+  explanation: The course references UK GDPR and the Data Protection Act 2018, alongside
+    the common law duty of confidentiality, as key legal frameworks.
+- question: What is the best reason to report a confidentiality breach immediately?
+  options:
+    A: It may limit harm and allow the organisation to take prompt action
+    B: It guarantees no further investigation will be needed
+    C: It automatically prevents disciplinary action
+    D: It means the ICO never needs to be informed
+  correct_answer: A
+  explanation: Early reporting helps contain the breach, assess risk, support affected
+    people and meet any regulatory reporting duties.
+- question: Which of the following is business-sensitive information?
+  options:
+    A: A service user’s allergy status
+    B: A member of staff’s shift preference
+    C: Commercial information that could damage the organisation if disclosed
+    D: A public CQC rating already published online
+  correct_answer: C
+  explanation: The course notes that business-sensitive information includes commercial
+    data that could harm the organisation if shared improperly.
+- question: What should staff remember about confidentiality and safeguarding?
+  options:
+    A: Confidentiality always prevents any safeguarding referral
+    B: Safeguarding information can never be shared verbally
+    C: Confidentiality should not be used as a barrier when sharing information is
+      needed to protect someone
+    D: Only the police may share safeguarding information
+  correct_answer: C
+  explanation: The duty to protect people can require information sharing. Staff should
+    not hide behind confidentiality when a person is at risk of abuse or serious harm.
+- question: Which of the following is the best example of poor confidentiality practice?
+  options:
+    A: Checking identity before giving information by telephone
+    B: Using encrypted email for identifiable information
+    C: Leaving a rota with service user names visible in an unattended car
+    D: Returning documents for secure disposal
+  correct_answer: C
+  explanation: Leaving documents in an unattended vehicle creates a clear risk of
+    unauthorised access or loss and is poor confidentiality practice.
+- question: Which statement best sums up good information governance in adult social
+    care?
+  options:
+    A: Keep every piece of information secret no matter what
+    B: Use, store and share information lawfully, securely and only for proper care
+      purposes
+    C: Let experienced staff decide the rules informally
+    D: Share widely to avoid missing anything
+  correct_answer: B
+  explanation: 'Good information governance means handling information responsibly:
+    using only what is needed, keeping it secure and sharing it appropriately for
+    lawful care and safeguarding purposes.'
+compliance_notes:
+- Meets CQC quality statement QSS5 — Safe environments (information governance)
+- Aligns with UK GDPR and the Data Protection Act 2018
+- References the Caldicott Principles (revised 2020) and the common law duty of confidentiality
+- Supports Article 8 of the Human Rights Act 1998 — Right to respect for private and
+  family life
+handoff_prompt: 'Create a professional e-learning slide deck for "Data Protection
+  and Confidentiality" aimed at adult social care staff.
+
+  The course has 8 slides covering: why data protection matters, personal and sensitive
+  information, the Caldicott Principles, information sharing rules, confidentiality
+  in practice, electronic data security, consequences of breaches, and a summary.
+  Use padlock/shield iconography and clear infographics. Keep text concise with bullet
+  points. Use a professional, trustworthy colour scheme (blues and greys).
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: equality-dignity-human-rights
+course_title: Equality, Dignity and Human Rights
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 40
+source_policies:
+- policy_code: CR29
+  title: Equality, Diversity and Human Rights Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR29-Equality, Diversity and Human Rights Policy and Procedure.md
+- policy_code: CR21
+  title: Dignity, Respect and Choice Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR21-Dignity, Respect and Choice Policy and Procedure.md
+learning_objectives:
+- Identify the nine protected characteristics under the Equality Act 2010
+- Explain how the Human Rights Act 1998 applies to adult social care
+- Describe how to deliver care that upholds dignity, respect and choice
+- Know the duty to make reasonable adjustments for people with disabilities
+- Recognise and challenge discrimination, bullying and harassment
+- Understand the importance of person-centred care planning in promoting rights
+slides:
+- slide_number: 1
+  slide_title: Why Equality, Dignity and Human Rights Matter in Care
+  purpose: Set the context and explain why these principles are central to good care
+  key_points:
+  - Good care is rights-respecting care — where there is poor care, rights are being
+    rejected
+  - People's human rights need the most protection when they are most dependent on
+    others
+  - The CQC assesses whether care respects dignity, equality and human rights
+  - Legislation including the Equality Act 2010, Human Rights Act 1998 and Mental
+    Capacity Act 2005 underpins these duties
+  speaker_notes: 'Open with the CQC''s statement that rights-respecting care is good
+    care. When rights are ignored, poor care follows. This is not about box-ticking
+    — it is about treating every person as a unique individual with the same fundamental
+    rights as everyone else.
+
+    '
+  suggested_visual: 'Shield icon with a person silhouette inside, surrounded by words:
+    Dignity, Equality, Rights, Choice'
+- slide_number: 2
+  slide_title: The Equality Act 2010 — Protected Characteristics
+  purpose: Introduce the nine characteristics that are protected by law
+  key_points:
+  - Age
+  - Disability
+  - Gender reassignment
+  - Marriage and civil partnership
+  - Pregnancy and maternity
+  - Race (including ethnic or national origins, colour or nationality)
+  - Religion or belief (including lack of belief)
+  - Sex
+  - Sexual orientation
+  speaker_notes: 'List each characteristic clearly. Explain that the Equality Act
+    makes it unlawful to discriminate against anyone because of these characteristics
+    — in the workplace and in the delivery of services. Give a care-relevant example
+    for each, such as not offering the same activities to older and younger service
+    users, or failing to accommodate religious dietary needs.
+
+    '
+  suggested_visual: Nine icons in a grid, one per characteristic, with the Equality
+    Act 2010 title above
+- slide_number: 3
+  slide_title: The Human Rights Act 1998 — Key Articles for Social Care
+  purpose: Highlight the human rights most relevant to care delivery
+  key_points:
+  - 'Article 2 — Right to life: take reasonable steps to protect life'
+  - 'Article 3 — Freedom from torture and inhuman or degrading treatment: this must
+    never be breached'
+  - 'Article 5 — Right to liberty: restrict freedom only when lawful and necessary'
+  - 'Article 8 — Right to private and family life: respect privacy, relationships
+    and personal choices'
+  - 'Article 14 — Freedom from discrimination: rights apply equally to everyone'
+  speaker_notes: 'Focus on Articles 3, 5 and 8 as the most commonly relevant in care.
+    Article 3 is absolute — there is no excuse for degrading treatment, ever. Article
+    8 means respecting privacy during personal care, supporting contact with family,
+    and not imposing blanket restrictions.
+
+    '
+  suggested_visual: Five article boxes with icons — heart (life), shield (no torture),
+    key (liberty), house (private life), equals sign (no discrimination)
+- slide_number: 4
+  slide_title: Dignity and Respect in Practice
+  purpose: Translate principles into everyday care behaviours
+  key_points:
+  - Treat every person with warmth, kindness and compassion
+  - Address people in the way they prefer
+  - Respect personal preferences, lifestyle and care choices
+  - Ensure privacy during personal care and respect preferences about who provides
+    it
+  - Never leave someone in an undignified situation
+  - Support independence — do not do things for people that they can do themselves
+  speaker_notes: 'Dignity is not abstract — it is in the detail. Knocking before entering,
+    closing curtains during personal care, asking how someone wants to be addressed.
+    Reference SCIE''s definition: people feel their dignity is respected when care
+    is delivered with human warmth and empathy.
+
+    '
+  suggested_visual: Split image — left side shows respectful care interaction, right
+    side lists practical behaviours
+- slide_number: 5
+  slide_title: Choice and Control
+  purpose: Explain how to empower service users to make their own decisions
+  key_points:
+  - The Care Act 2014 places individual wellbeing and control at the centre of care
+  - Service users should be involved in all decisions affecting their care
+  - Support people to make choices — even small ones like what to eat, wear or do
+  - Where someone has capacity, they have the right to take risks, including unwise
+    ones
+  - Record choice, control and consent in daily care records
+  speaker_notes: 'Choice is not just about big decisions — it is about everyday moments.
+    What time to get up, what to have for breakfast, whether to go for a walk. Staff
+    should value the time spent supporting decisions as much as the time spent doing
+    tasks. If someone chooses not to follow a suggestion, respect it.
+
+    '
+  suggested_visual: Person icon with branching arrows showing different choices, with
+    a tick mark on each
+- slide_number: 6
+  slide_title: Reasonable Adjustments
+  purpose: Explain the duty to make adjustments so disabled people can access services
+    equally
+  key_points:
+  - The Equality Act 2010 requires reasonable adjustments to remove barriers for disabled
+    people
+  - 'Examples include: large print, easy read, hearing loops, interpreters, accessible
+    environments'
+  - Adjustments should be individual — recorded in the care plan and reviewed regularly
+  - 'Consider: how effective the adjustment will be, practicality, cost and available
+    resources'
+  - The Accessible Information Standard requires providers to meet communication needs
+  speaker_notes: 'Reasonable adjustments are not optional — they are a legal duty.
+    Walk through practical examples relevant to domiciliary care, such as allowing
+    extra time for visits, providing information in easy read, or arranging calls
+    at a time of day that suits the person. Emphasise that adjustments should be reviewed
+    regularly as needs change.
+
+    '
+  suggested_visual: Before/after comparison — barrier on left, adjustment on right,
+    with examples listed
+- slide_number: 7
+  slide_title: Person-Centred Care Planning
+  purpose: Show how care plans promote and protect individual rights
+  key_points:
+  - Care plans should celebrate uniqueness — reflecting the person's wishes, values,
+    culture and beliefs
+  - Identify personal, cultural, social and religious needs as part of the assessment
+  - Remove blanket rules — tailor care to the individual
+  - Support community links, hobbies, interests and relationships
+  - Review care plans regularly and involve the service user in every review
+  speaker_notes: 'A good care plan is a living document that reflects who the person
+    is, not just what tasks need doing. It should show knowledge of the person''s
+    history, preferences and aspirations. Use personal history documents to capture
+    what matters to the individual.
+
+    '
+  suggested_visual: Care plan document icon with a person silhouette and personalised
+    elements — culture, faith, hobbies, relationships
+- slide_number: 8
+  slide_title: Recognising and Challenging Discrimination
+  purpose: Help staff identify discriminatory behaviour and know how to respond
+  key_points:
+  - Discrimination can be direct (treating someone less favourably) or indirect (applying
+    a rule that disadvantages a group)
+  - It can come from staff, other service users, family members or visitors
+  - Bullying, harassment and discriminatory language are never acceptable
+  - Staff must challenge poor practice and report concerns promptly
+  - Training on unconscious bias helps ensure fair treatment
+  speaker_notes: 'Give practical examples — refusing to provide personal care respectfully
+    to someone because of their gender identity, or making assumptions about someone''s
+    abilities based on their age. Emphasise that staff have a duty to challenge discrimination
+    even if it is unintentional. Use the whistleblowing procedure if concerns are
+    not addressed.
+
+    '
+  suggested_visual: Red cross over discriminatory behaviour icons, with a green tick
+    over respectful alternatives
+- slide_number: 9
+  slide_title: Freedom of Thought, Religion and Expression
+  purpose: Cover Articles 9 and 10 of the Human Rights Act in a care context
+  key_points:
+  - Service users have the right to hold and practise their beliefs, thoughts and
+    religion
+  - Staff should support religious or spiritual practices including dietary needs,
+    dress and worship
+  - Service users have the right to express their opinions, preferences and identity
+    freely
+  - Staff should listen to, value and respect individual views
+  - Expression must be exercised respectfully without causing distress to others
+  speaker_notes: 'These rights are important in diverse care settings. A service user
+    who wants to attend a place of worship should be supported to do so. Similarly,
+    respecting someone''s right to express their identity — including gender identity
+    — is fundamental to person-centred care.
+
+    '
+  suggested_visual: Icons for different faiths and a speech bubble, unified under
+    an umbrella of "respect"
+- slide_number: 10
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Rights-respecting care is good care — and it is everyone's responsibility
+  - Know the nine protected characteristics and challenge discrimination wherever
+    you see it
+  - Uphold dignity in every interaction — knock, ask, listen, respect
+  - Make reasonable adjustments so everyone can access services equally
+  - Person-centred care plans are the practical expression of equality and rights
+  - If in doubt, ask — and always report concerns
+  speaker_notes: 'Close by reminding learners that equality, dignity and human rights
+    are not separate from care — they are the foundation of it. Encourage them to
+    reflect on their own practice and to challenge anything that does not meet these
+    standards.
+
+    '
+  suggested_visual: Checklist summary graphic with tick marks against each key point
+quiz_questions:
+- question: How many protected characteristics are listed in the Equality Act 2010?
+  options:
+    A: Six
+    B: Seven
+    C: Nine
+    D: Twelve
+  correct_answer: C
+  explanation: 'The Equality Act 2010 lists nine protected characteristics: age, disability,
+    gender reassignment, marriage and civil partnership, pregnancy and maternity,
+    race, religion or belief, sex, and sexual orientation.'
+- question: 'Article 3 of the Human Rights Act 1998 states that:'
+  options:
+    A: Everyone has the right to liberty
+    B: No one shall be subjected to torture or inhuman or degrading treatment
+    C: Everyone has the right to respect for private and family life
+    D: Everyone has the right to freedom of expression
+  correct_answer: B
+  explanation: Article 3 is absolute — it can never be breached under any circumstances.
+    It prohibits torture and inhuman or degrading treatment or punishment.
+- question: A service user asks to attend a church service on Sunday morning. What
+    should you do?
+  options:
+    A: Explain that staffing levels do not allow it
+    B: Support them to attend, making reasonable adjustments if needed
+    C: Suggest they watch a service on television instead
+    D: Check with their family first
+  correct_answer: B
+  explanation: Article 9 of the Human Rights Act protects freedom of thought, conscience
+    and religion. Staff should support service users to practise their faith, making
+    reasonable adjustments to enable this.
+- question: What is a reasonable adjustment?
+  options:
+    A: A change to the service user's care plan that the manager decides is needed
+    B: A change made to remove barriers so a disabled person can access services on
+      an equal basis
+    C: An adjustment to staffing levels during busy periods
+    D: A temporary change to working hours for staff with caring responsibilities
+  correct_answer: B
+  explanation: Under the Equality Act 2010, reasonable adjustments are changes made
+    to remove barriers for disabled people. Examples include providing information
+    in large print, using interpreters, or adjusting the timing of visits.
+- question: Which of the following best describes person-centred care?
+  options:
+    A: Following the same routine for every service user to ensure consistency
+    B: Tailoring care to the individual's needs, preferences, values and wishes
+    C: Letting the service user do everything themselves without support
+    D: Asking the family to decide what care the person should receive
+  correct_answer: B
+  explanation: Person-centred care means tailoring care to the individual. It involves
+    knowing the person, respecting their choices, and ensuring care plans reflect
+    their unique needs, preferences, values and wishes.
+- question: Which of these is one of the nine protected characteristics?
+  options:
+    A: Social class
+    B: Education level
+    C: Sexual orientation
+    D: Employment status
+  correct_answer: C
+  explanation: Sexual orientation is one of the protected characteristics under the
+    Equality Act 2010. Social class, education level and employment status are not
+    listed protected characteristics.
+- question: What does Article 8 of the Human Rights Act protect in a care setting?
+  options:
+    A: The right to private and family life
+    B: The right to own property without limits
+    C: The right to vote in local elections
+    D: The right to avoid all risk
+  correct_answer: A
+  explanation: Article 8 covers private and family life. In social care this includes
+    privacy during personal care, respect for relationships and support for personal
+    choices.
+- question: Which everyday action best promotes dignity during personal care?
+  options:
+    A: Discussing the person’s needs in the hallway so colleagues can hear
+    B: Closing curtains, asking permission and explaining what you are doing
+    C: Completing the task as quickly as possible without conversation
+    D: Ignoring the person’s preference about who provides care
+  correct_answer: B
+  explanation: Dignity is upheld through respectful behaviours such as asking consent,
+    preserving privacy and explaining care in a kind, calm way.
+- question: What is indirect discrimination?
+  options:
+    A: Treating someone less favourably because of a protected characteristic
+    B: Ignoring an allegation because it was not written down
+    C: Applying a rule to everyone that disadvantages a particular group
+    D: Making a reasonable adjustment for one person
+  correct_answer: C
+  explanation: Indirect discrimination happens when a seemingly neutral rule or practice
+    puts people with a protected characteristic at a disadvantage.
+- question: Why is choice and control important in adult social care?
+  options:
+    A: Because staff work more quickly when service users choose everything in advance
+    B: Because wellbeing includes being involved in decisions and having control over
+      daily life
+    C: Because families must always approve the person’s decisions
+    D: Because care plans are optional if the person makes choices
+  correct_answer: B
+  explanation: The Care Act puts individual wellbeing at the centre, and that includes
+    choice, control and involvement in decisions about care and support.
+- question: Which action best reflects support for independence?
+  options:
+    A: Doing every task for the person to save time
+    B: Encouraging the person to do what they can for themselves with support if needed
+    C: Stopping the person trying in case they make a mistake
+    D: Letting relatives decide what tasks the person should attempt
+  correct_answer: B
+  explanation: Promoting dignity includes supporting independence rather than taking
+    over tasks the person can still do with the right support.
+- question: What should a good person-centred care plan include?
+  options:
+    A: Only the tasks staff must complete on each visit
+    B: The manager’s preferred routine for the household
+    C: The person’s wishes, values, culture, beliefs, relationships and goals
+    D: Only medication times and appointment dates
+  correct_answer: C
+  explanation: The course explains that a strong care plan reflects the whole person,
+    not just tasks. It should capture what matters to them and how their rights will
+    be respected.
+- question: A service user prefers to be addressed by a chosen name. What should staff
+    do?
+  options:
+    A: Use their legal name only
+    B: Use the chosen name and record the preference in the care plan
+    C: Ask other service users what they think
+    D: Ignore the request if staff find it unfamiliar
+  correct_answer: B
+  explanation: Using the way a person wishes to be addressed is a simple but important
+    part of dignity, identity and respect.
+- question: What is the purpose of the Accessible Information Standard?
+  options:
+    A: To reduce printing costs in social care
+    B: To ensure people’s communication needs are identified and met
+    C: To standardise care plans into one format
+    D: To replace interpreters with written leaflets
+  correct_answer: B
+  explanation: The Accessible Information Standard supports disabled people and others
+    with communication needs by requiring providers to identify, record, share and
+    meet those needs.
+- question: If you hear a colleague make discriminatory remarks about a service user,
+    what should you do?
+  options:
+    A: Ignore it unless the family complains
+    B: Challenge it appropriately and report it in line with policy
+    C: Repeat it to others so they are aware
+    D: Wait until the next annual training session
+  correct_answer: B
+  explanation: Discriminatory language and behaviour must be challenged and reported.
+    Staff have a duty to promote equality and protect people from poor practice.
+- question: What does Article 14 of the Human Rights Act do?
+  options:
+    A: Creates the nine protected characteristics
+    B: Protects freedom of expression only
+    C: Requires rights to be enjoyed without discrimination
+    D: Allows services to limit privacy for convenience
+  correct_answer: C
+  explanation: Article 14 means the rights in the Human Rights Act must be applied
+    fairly and without discrimination.
+- question: Why should blanket rules be avoided in care planning?
+  options:
+    A: Because they are always cheaper
+    B: Because they can ignore individual rights, preferences and needs
+    C: Because care workers do not need any structure
+    D: Because only managers may set routines
+  correct_answer: B
+  explanation: Blanket rules often undermine person-centred care by treating everyone
+    the same rather than responding to individual wishes, risks and rights.
+- question: Which statement best reflects a rights-respecting approach to risk?
+  options:
+    A: Any risky choice should be stopped immediately
+    B: People with capacity may choose to take risks, including unwise ones
+    C: Risk decisions should be made only by family members
+    D: Rights do not apply once someone starts receiving care
+  correct_answer: B
+  explanation: Rights-respecting care recognises that adults with capacity can make
+    choices others may see as unwise. Staff should support informed choice rather
+    than remove control automatically.
+- question: How can staff support a person’s culture or beliefs in daily care?
+  options:
+    A: By applying the same routine to everyone for fairness
+    B: By asking about important preferences and reflecting them in care delivery
+    C: By leaving all cultural issues to family members
+    D: By only considering religion during holidays
+  correct_answer: B
+  explanation: Good care involves understanding and respecting the person’s cultural,
+    social and religious needs and making sure these are reflected in the care plan
+    and daily support.
+- question: Which statement best summarises equality, dignity and human rights in
+    care?
+  options:
+    A: They are optional extras if time allows
+    B: They are mainly the responsibility of senior managers
+    C: They are the foundation of good care and should guide every interaction
+    D: They apply only when a complaint is made
+  correct_answer: C
+  explanation: The course makes clear that equality, dignity and human rights are
+    not separate from care quality — they are central to it.
+compliance_notes:
+- Meets CQC Regulation 10 — Dignity and respect
+- Aligns with the Equality Act 2010 and Human Rights Act 1998
+- Supports CQC quality statements on treating people as individuals (QSC2), kindness
+  and dignity (QSC1), and independence, choice and control (QSC3)
+- References the Accessible Information Standard and the Mental Capacity Act 2005
+handoff_prompt: 'Create a professional e-learning slide deck for "Equality, Dignity
+  and Human Rights" aimed at adult social care staff.
+
+  The course has 10 slides covering: why these principles matter, the Equality Act
+  2010 protected characteristics, key Human Rights Act articles, dignity and respect
+  in practice, choice and control, reasonable adjustments, person-centred care planning,
+  recognising discrimination, freedom of thought and expression, and a summary. Use
+  inclusive, diverse imagery and clear icons. Keep text concise with bullet points.
+  Use a warm, professional colour scheme.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: mental-capacity-consent
+course_title: Mental Capacity and Consent
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 45
+source_policies:
+- policy_code: CR88
+  title: Mental Capacity Act (MCA) 2005 Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR88-Mental Capacity Act (MCA) 2005 Policy and Procedure.md
+- policy_code: CR22
+  title: Consent to Care, Support and Treatment Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR22-Consent to Care, Support and Treatment Policy and Procedure.md
+learning_objectives:
+- State the five statutory principles of the Mental Capacity Act 2005
+- Explain what is meant by decision-specific and time-specific capacity
+- Describe the two-stage test for assessing capacity
+- Identify what constitutes valid, informed consent
+- Know when and how to make a best interests decision
+- Understand the roles of Lasting Powers of Attorney, IMCAs and the Court of Protection
+slides:
+- slide_number: 1
+  slide_title: Why Mental Capacity and Consent Matter
+  purpose: Set the context and explain why every care worker needs to understand these
+    topics
+  key_points:
+  - The Mental Capacity Act 2005 provides a legal framework for people who may lack
+    capacity to make decisions
+  - Consent is a legal requirement before any care, support or treatment is given
+  - Getting this right protects both the service user and the staff member
+  - CQC Regulation 11 requires providers to act in line with the MCA when obtaining
+    consent
+  speaker_notes: 'Open by making clear that mental capacity and consent are not just
+    theoretical — they affect every interaction with every service user. If you help
+    someone wash, dress or take medication, you need their consent. If they lack capacity
+    to give it, you need to follow the MCA.
+
+    '
+  suggested_visual: Scales of justice icon balanced with a handshake icon, representing
+    law and consent
+- slide_number: 2
+  slide_title: The Five Principles of the MCA
+  purpose: Present the statutory principles that underpin all capacity-related decisions
+  key_points:
+  - 'Principle 1: Presume capacity — every adult has the right to make their own decisions
+    unless proved otherwise'
+  - 'Principle 2: Support decision-making — give all practicable help before concluding
+    someone cannot decide'
+  - 'Principle 3: Unwise decisions are allowed — an unwise choice does not mean someone
+    lacks capacity'
+  - 'Principle 4: Best interests — anything done for someone who lacks capacity must
+    be in their best interests'
+  - 'Principle 5: Least restrictive option — choose the option that interferes least
+    with the person''s rights and freedoms'
+  speaker_notes: 'These five principles are the foundation of the MCA and must guide
+    every decision. Principles 1–3 apply before you decide someone lacks capacity.
+    Principles 4–5 apply after. Stress that an unwise decision is not the same as
+    an incapable decision — people have the right to make choices others might disagree
+    with.
+
+    '
+  suggested_visual: Five numbered pillars or stepping stones, each labelled with a
+    principle keyword
+- slide_number: 3
+  slide_title: What Is Mental Capacity?
+  purpose: Define capacity and explain that it is decision-specific and time-specific
+  key_points:
+  - Capacity means being able to make a specific decision at the time it needs to
+    be made
+  - It is never a blanket judgement — a person may have capacity for some decisions
+    but not others
+  - Capacity can fluctuate — someone may lack capacity today but regain it tomorrow
+  - You cannot assume someone lacks capacity because of their age, appearance, condition
+    or behaviour
+  speaker_notes: 'This is a crucial point that many staff get wrong. A diagnosis of
+    dementia, for example, does not automatically mean a person lacks capacity for
+    all decisions. Always assess capacity in relation to the specific decision at
+    the specific time. If the decision can wait until the person regains capacity,
+    it should.
+
+    '
+  suggested_visual: Timeline graphic showing capacity fluctuating over time, with
+    decision points marked
+- slide_number: 4
+  slide_title: The Two-Stage Test
+  purpose: Explain how to assess whether someone lacks capacity
+  key_points:
+  - 'Stage 1: Is the person unable to make this specific decision at this time, even
+    with support?'
+  - 'Stage 2: Is there an impairment of, or disturbance in, the functioning of the
+    person''s mind or brain?'
+  - The person lacks capacity only if the answer to both stages is yes
+  - Stage 1 uses four steps — can the person understand, retain, use or weigh, and
+    communicate the decision?
+  speaker_notes: 'Walk through each stage carefully. Emphasise that all four steps
+    in Stage 1 must be considered — if the person cannot do even one of them, they
+    fail Stage 1. Stage 2 requires that the inability is because of an impairment
+    or disturbance — not because of external pressure, lack of information, or disagreement
+    with the options.
+
+    '
+  suggested_visual: Two-tier flowchart — Stage 1 with four sub-boxes, leading to Stage
+    2
+- slide_number: 5
+  slide_title: What Is Valid Consent?
+  purpose: Define the three elements of valid consent and how to obtain it
+  key_points:
+  - 'Valid consent must be: voluntary, informed, and given by someone with capacity'
+  - Informed means the person has been given enough information to understand the
+    decision, including risks
+  - Consent can be verbal, written or implied (e.g. rolling up a sleeve for a wash)
+  - Consent is ongoing — it can be withdrawn at any time and must be checked at each
+    interaction
+  speaker_notes: 'Stress that a signature on a form is not enough by itself — if the
+    person was rushed or not given proper information, the consent is not valid. Equally,
+    if someone gives clear verbal consent, the absence of a written signature does
+    not invalidate it. Staff must check consent before every episode of care, not
+    just once at the start of a care package.
+
+    '
+  suggested_visual: Three-legged stool diagram labelled Voluntary, Informed, Capacity
+- slide_number: 6
+  slide_title: Supporting People to Make Decisions
+  purpose: Practical guidance on helping service users exercise their right to decide
+  key_points:
+  - Present information in the right way — use easy read, pictures, interpreters if
+    needed
+  - Choose the right time and place — avoid asking complex questions when the person
+    is tired or distressed
+  - Allow time to think — let the person discuss with family or friends if they want
+  - Never pressure or coerce — and never withhold relevant information
+  speaker_notes: 'This is Principle 2 in action. Before you can conclude someone lacks
+    capacity, you must have done everything practicable to help them decide. Give
+    specific examples: using large print, choosing a quiet room, asking at a time
+    of day when the person is most alert.
+
+    '
+  suggested_visual: Supportive hands icon around a lightbulb, with practical tips
+    listed around the edge
+- slide_number: 7
+  slide_title: Best Interests Decisions
+  purpose: Explain how to make decisions for someone who lacks capacity
+  key_points:
+  - Use the mandatory best interests checklist from the MCA
+  - Give great weight to the person's past and present wishes and feelings
+  - Consult family, friends, carers and any attorney or deputy
+  - Consider the person's beliefs, values and any other relevant factors
+  - Choose the least restrictive option that meets the need
+  - Record the decision and the reasoning clearly
+  speaker_notes: 'Best interests is not what you think is best — it is a structured
+    process that puts the person at the centre. The checklist is mandatory, not optional.
+    If family members disagree, try to resolve the dispute through discussion, mediation,
+    or as a last resort the Court of Protection.
+
+    '
+  suggested_visual: Checklist graphic with each factor ticked, person icon at the
+    centre
+- slide_number: 8
+  slide_title: Lasting Powers of Attorney and Deputies
+  purpose: Explain who can legally make decisions on behalf of someone who lacks capacity
+  key_points:
+  - LPA for Health and Welfare — can only be used when the person lacks capacity for
+    the specific decision
+  - LPA for Property and Finance — can be used while the person still has capacity,
+    with their permission
+  - LPAs must be registered with the Office of the Public Guardian before they can
+    be used
+  - Court-appointed deputies can make welfare, healthcare and financial decisions
+    as authorised by the Court
+  - Family and friends have no automatic legal right to make decisions on behalf of
+    an adult
+  speaker_notes: 'This is a common area of confusion. Families often assume they can
+    decide, but without an LPA or deputyship they have no legal authority. Staff should
+    check whether an LPA is in place, whether it is registered, and what decisions
+    it covers. If an attorney is not acting in the person''s best interests, report
+    to the OPG.
+
+    '
+  suggested_visual: Diagram showing the person at the centre with lines to LPA (Health),
+    LPA (Finance), Court Deputy, and IMCA
+- slide_number: 9
+  slide_title: Advance Decisions and Advance Statements
+  purpose: Explain how people can plan ahead for loss of capacity
+  key_points:
+  - An Advance Decision to Refuse Treatment (ADRT) is legally binding if valid and
+    applicable
+  - An ADRT refusing life-sustaining treatment must be in writing, signed and witnessed
+  - Advance statements of wishes are not legally binding but must be considered in
+    best interests decisions
+  - A person with capacity can make, change or cancel an advance decision at any time
+  speaker_notes: 'Encourage staff to support service users to think about advance
+    planning. An advance statement might say something as simple as "I would like
+    staff to know I love dogs and would like PAT dogs incorporated in my care." An
+    ADRT is more formal and can only refuse specific medical treatments — it cannot
+    refuse basic care like warmth, comfort and being offered food and drink by mouth.
+
+    '
+  suggested_visual: Document icon with a pen, split into two sections — legally binding
+    ADRT vs advisory advance statement
+- slide_number: 10
+  slide_title: When Consent Is Refused or Withdrawn
+  purpose: Guide staff on what to do when a service user says no
+  key_points:
+  - A competent adult has the right to refuse any care or treatment
+  - Document the refusal clearly in the care notes and report to the manager
+  - If refusal is repeated and may harm the person, escalate as a potential safeguarding
+    concern
+  - Never pressure or coerce — each visit is independent and consent can change
+  - If the person lacks capacity to refuse, apply the MCA best interests process
+  speaker_notes: 'Refusing care can feel uncomfortable for staff, but it is a fundamental
+    right. The important thing is to document, report and monitor. If someone regularly
+    refuses personal care and their health is deteriorating, this may become a self-neglect
+    concern that needs escalation.
+
+    '
+  suggested_visual: Stop-hand icon transitioning to a notepad and upward arrow (document
+    and escalate)
+- slide_number: 11
+  slide_title: Deprivation of Liberty Safeguards (DoLS)
+  purpose: Introduce DoLS and when they apply
+  key_points:
+  - DoLS protect people who lack capacity and whose care amounts to a deprivation
+    of liberty
+  - The 'acid test' — is the person under continuous supervision and control, and
+    not free to leave?
+  - In care homes, DoLS are authorised by the supervisory body (local authority)
+  - In the community (domiciliary care, supported living), authorisation must come
+    from the Court of Protection
+  - Depriving someone of liberty without authorisation is unlawful
+  speaker_notes: 'Keep this high-level for an induction course. Staff need to know
+    what DoLS are, when they might apply, and who to alert. Emphasise that restricting
+    someone''s liberty without proper authorisation is a serious matter — even if
+    it is done with the best intentions.
+
+    '
+  suggested_visual: Lock and key icon with a legal document, showing the authorisation
+    pathway
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Always presume capacity unless there is evidence to the contrary
+  - Capacity is decision-specific and time-specific — never make blanket judgements
+  - Valid consent requires capacity, information and freedom from pressure
+  - If someone lacks capacity, follow the best interests checklist and choose the
+    least restrictive option
+  - Know who has legal authority to act — check for LPAs, deputies and advance decisions
+  - Record everything clearly and seek advice if unsure
+  speaker_notes: 'Recap the five principles one more time. Encourage learners to think
+    of capacity and consent as part of everyday care, not a separate process. Signpost
+    to the organisation''s MCA and Consent policies for further detail, and remind
+    them that training is refreshed regularly.
+
+    '
+  suggested_visual: Five-principle summary bar with a final tick mark, plus a "need
+    help?" signpost icon
+quiz_questions:
+- question: Which of the following is the first principle of the Mental Capacity Act
+    2005?
+  options:
+    A: Best interests — anything done must be in the person's best interests
+    B: Least restrictive option — always choose the option that restricts rights least
+    C: Presumption of capacity — every adult must be assumed to have capacity unless
+      proved otherwise
+    D: Unwise decisions — a person who makes an unwise choice lacks capacity
+  correct_answer: C
+  explanation: Principle 1 is the presumption of capacity. You must assume a person
+    can make their own decisions unless there is evidence to the contrary. Making
+    an unwise decision does not prove lack of capacity.
+- question: 'A capacity assessment must be:'
+  options:
+    A: Completed once when the person first starts receiving care
+    B: Decision-specific and time-specific
+    C: Carried out only by a doctor or social worker
+    D: Based primarily on the person's diagnosis
+  correct_answer: B
+  explanation: Capacity assessments are always about a specific decision at a specific
+    time. They are not one-off, are not limited to certain professionals, and must
+    never be based solely on diagnosis.
+- question: 'For consent to be valid, it must be:'
+  options:
+    A: Written and signed by the service user
+    B: Voluntary, informed, and given by someone with capacity
+    C: Approved by the service user's next of kin
+    D: Given at least 24 hours before care begins
+  correct_answer: B
+  explanation: 'Valid consent has three elements: it must be voluntary (free from
+    pressure), informed (the person understands what they are agreeing to), and given
+    by someone who has the mental capacity to decide.'
+- question: A service user with dementia refuses to take their medication. What should
+    you do?
+  options:
+    A: Give the medication anyway because it is prescribed
+    B: Assess their capacity to make this specific decision, respect their choice
+      if they have capacity, and follow the best interests process if they do not
+    C: Ask a family member to give permission instead
+    D: Record it but take no further action
+  correct_answer: B
+  explanation: Dementia does not automatically mean a person lacks capacity. You must
+    assess capacity for this specific decision. If they have capacity, their refusal
+    must be respected. If they lack capacity, follow the best interests process.
+- question: Who can legally make decisions on behalf of an adult who lacks capacity?
+  options:
+    A: Their closest family member automatically
+    B: Any member of staff who knows the person well
+    C: A person with a registered Lasting Power of Attorney, a court-appointed deputy,
+      or the Court of Protection
+    D: The service user's GP
+  correct_answer: C
+  explanation: Family members have no automatic legal right to decide for an adult.
+    Only someone with a registered LPA, a court-appointed deputy, or the Court of
+    Protection itself can make legally binding decisions on behalf of someone who
+    lacks capacity.
+- question: Which Mental Capacity Act principle says you must give all practicable
+    help before deciding someone cannot decide?
+  options:
+    A: Support decision-making
+    B: Best interests
+    C: Least restrictive option
+    D: Unwise decisions are allowed
+  correct_answer: A
+  explanation: Principle 2 requires staff to take all practicable steps to help a
+    person make their own decision before concluding that they lack capacity.
+- question: Which of the following does NOT by itself prove a person lacks capacity?
+  options:
+    A: They have a diagnosis of dementia
+    B: They cannot understand relevant information even with support
+    C: They cannot communicate their decision by any means
+    D: They cannot use or weigh the information to make the decision
+  correct_answer: A
+  explanation: A diagnosis alone never proves lack of capacity. Capacity must always
+    be assessed for the specific decision at the time it needs to be made.
+- question: In the functional part of the capacity assessment, staff must consider
+    whether the person can do which four things?
+  options:
+    A: Speak, hear, walk and write
+    B: Understand, retain, use or weigh, and communicate the information
+    C: Read, sign, repeat and obey instructions
+    D: Remember names, dates, medicines and addresses
+  correct_answer: B
+  explanation: The MCA test looks at whether the person can understand, retain, use
+    or weigh relevant information, and communicate their decision.
+- question: What is the best example of implied consent in care?
+  options:
+    A: A daughter signs a general consent form
+    B: A manager tells staff to proceed with personal care
+    C: A service user rolls up their sleeve after agreeing to a blood pressure check
+    D: A GP assumes the person will cooperate
+  correct_answer: C
+  explanation: Implied consent can be shown through actions that clearly indicate
+    agreement, such as presenting an arm for care after the activity has been explained.
+- question: What should you do if a person is tired, distressed or confused when an
+    important decision is needed?
+  options:
+    A: Assume they lack capacity and decide for them
+    B: Delay the decision if possible and try again at a better time
+    C: Ask their family to override their view immediately
+    D: Carry on quickly before they change their mind
+  correct_answer: B
+  explanation: Because capacity can fluctuate and is time-specific, decisions should
+    be delayed where possible until the person is better able to take part.
+- question: What is a best interests decision?
+  options:
+    A: Whatever staff think is safest
+    B: A structured decision made for someone who lacks capacity, considering their
+      wishes, values and the least restrictive option
+    C: Any decision agreed by the family
+    D: A decision made only by a doctor
+  correct_answer: B
+  explanation: Best interests decisions must follow the MCA checklist and consider
+    the person’s wishes, beliefs, values, views of relevant others and less restrictive
+    alternatives.
+- question: When can a Health and Welfare Lasting Power of Attorney be used?
+  options:
+    A: At any time once the form is signed
+    B: Only for financial decisions
+    C: Only when the person lacks capacity for the specific decision and the LPA is
+      registered
+    D: Only in hospital settings
+  correct_answer: C
+  explanation: A Health and Welfare LPA can only be used when the person lacks capacity
+    for that decision, and it must be properly registered before use.
+- question: Which statement about family members is correct under the MCA?
+  options:
+    A: They automatically become decision-makers if the person loses capacity
+    B: They may be consulted, but they do not automatically have legal authority
+    C: They can always override a registered attorney
+    D: They can make any health decision if they visit regularly
+  correct_answer: B
+  explanation: Family and friends are important to consult, but they have no automatic
+    legal right to make decisions unless they hold a valid legal authority such as
+    an LPA or deputyship.
+- question: What is an Advance Decision to Refuse Treatment (ADRT)?
+  options:
+    A: A care plan review written by staff
+    B: A legally binding refusal of specified medical treatment if it is valid and
+      applicable
+    C: A general request for staff to avoid hospital admission
+    D: A family agreement about future care
+  correct_answer: B
+  explanation: An ADRT allows a person with capacity to refuse specific treatment
+    in advance. If valid and applicable, it is legally binding.
+- question: Which statement about advance statements is true?
+  options:
+    A: They are legally binding in the same way as an ADRT
+    B: They can only be written by solicitors
+    C: They are not legally binding but must be considered in best interests decisions
+    D: They apply only to property and finances
+  correct_answer: C
+  explanation: Advance statements express a person’s wishes, values and preferences.
+    They are not legally binding, but they should inform later best interests decisions.
+- question: What is the least restrictive principle asking staff to do?
+  options:
+    A: Choose the option that most quickly resolves the issue
+    B: Choose the option that interferes least with the person’s rights and freedoms
+    C: Choose the cheapest care option available
+    D: Choose whatever the family prefers
+  correct_answer: B
+  explanation: Principle 5 requires staff to meet the need in a way that restricts
+    the person’s rights and freedom as little as possible.
+- question: What should staff do if a person with capacity refuses personal care?
+  options:
+    A: Respect the refusal, record it and report or monitor as required
+    B: Carry out the care because it is in the care plan
+    C: Ask another staff member to try without explanation
+    D: Ignore the refusal if the task is routine
+  correct_answer: A
+  explanation: A person with capacity has the right to refuse care. Staff should respect
+    that choice, document it properly and escalate if repeated refusals create wider
+    risks such as self-neglect.
+- question: Which statement best describes the DoLS acid test?
+  options:
+    A: Whether the person is under continuous supervision and control and not free
+      to leave
+    B: Whether the person lives in a residential setting
+    C: Whether the person has signed a consent form
+    D: Whether two staff members are needed for moving and handling
+  correct_answer: A
+  explanation: The acid test asks whether the person is under continuous supervision
+    and control and not free to leave. If so, a deprivation of liberty may be taking
+    place.
+- question: If you are unsure whether someone has capacity for a decision, what is
+    the safest approach?
+  options:
+    A: Assume they do not and ask family to decide
+    B: Ignore the issue unless a doctor attends
+    C: Presume capacity, give support, and assess properly if there is doubt
+    D: Refuse to provide care until a court order is obtained
+  correct_answer: C
+  explanation: The MCA starts from a presumption of capacity. Staff should support
+    decision-making and only move to formal assessment where there is a real reason
+    to doubt capacity.
+- question: Why is clear recording important in mental capacity and consent work?
+  options:
+    A: It replaces the need to speak to the person
+    B: It shows how decisions were made and helps demonstrate lawful, person-centred
+      practice
+    C: It means consent never needs to be checked again
+    D: It allows staff to overrule service users later
+  correct_answer: B
+  explanation: Good records show what information was given, how capacity was assessed,
+    what decision was made and why. This protects the person and the staff involved.
+compliance_notes:
+- Meets CQC Regulation 11 — Need for consent
+- Aligns with the Mental Capacity Act 2005 and its Code of Practice
+- Supports CQC quality statement QSE6 — Consent to care and treatment
+- References Deprivation of Liberty Safeguards and the Care Act 2014
+handoff_prompt: 'Create a professional e-learning slide deck for "Mental Capacity
+  and Consent" aimed at adult social care staff.
+
+  The course has 12 slides covering the five MCA principles, the two-stage capacity
+  test, valid consent, supporting decision-making, best interests, LPAs and deputies,
+  advance decisions, refusal of care, DoLS, and a summary. Use clear diagrams and
+  flowcharts rather than dense text. Keep slides concise with bullet points. Use a
+  calm, professional colour scheme. Include the suggested visuals noted in each slide.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: safeguarding-adults
+course_title: Safeguarding Adults
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 45
+source_policies:
+- policy_code: CR74
+  title: Safeguarding Adults Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR74-Safeguarding Adults Policy and Procedure.md
+learning_objectives:
+- Explain what safeguarding means under the Care Act 2014 and who it applies to
+- Identify the main forms of abuse and neglect and their signs and indicators
+- Describe the six safeguarding principles from the Care Act 2014 statutory guidance
+- Know how to respond to a disclosure or suspicion of abuse
+- Understand the reporting process, including when and how to raise a safeguarding
+  concern
+- Recognise the importance of Making Safeguarding Personal
+slides:
+- slide_number: 1
+  slide_title: What Is Safeguarding?
+  purpose: Introduce the concept of safeguarding and set the legal context
+  key_points:
+  - Safeguarding means protecting adults from harm and neglect
+  - The Care Act 2014 sets out statutory safeguarding duties for local authorities
+  - Safeguarding applies to any adult who has care and support needs, is experiencing
+    or at risk of abuse or neglect, and cannot protect themselves because of those
+    needs
+  - Safeguarding is everybody's business — not just managers
+  speaker_notes: 'Open by explaining that safeguarding is not optional — it is a legal
+    duty grounded in the Care Act 2014. Make clear that the three-part test (care
+    and support needs, experiencing or at risk of abuse, unable to protect themselves)
+    determines who the duties apply to. Emphasise that every member of staff has a
+    role regardless of their job title.
+
+    '
+  suggested_visual: Shield icon protecting a person silhouette, with the Care Act
+    2014 referenced beneath
+- slide_number: 2
+  slide_title: The Six Safeguarding Principles
+  purpose: Present the guiding principles that underpin all safeguarding practice
+  key_points:
+  - Empowerment — support people to make their own decisions with informed consent
+  - Prevention — act before harm occurs
+  - Proportionality — use the least intrusive response appropriate to the risk
+  - Protection — support and represent those in greatest need
+  - Partnership — work with communities and other agencies
+  - Accountability — be transparent in delivering safeguarding
+  speaker_notes: 'Walk through each principle with a brief real-world example. Stress
+    that these six principles come directly from the Care Act 2014 statutory guidance
+    and should guide every safeguarding decision. For example, proportionality means
+    not imposing blanket restrictions when a targeted response would work.
+
+    '
+  suggested_visual: Six-segment wheel or hexagon diagram, one segment per principle,
+    each with a small icon
+- slide_number: 3
+  slide_title: Forms of Abuse — Part 1
+  purpose: Cover the first group of abuse types staff must recognise
+  key_points:
+  - Physical abuse — hitting, slapping, restraint, misuse of medication
+  - Domestic violence or abuse — controlling, coercive or threatening behaviour by
+    an intimate partner or family member
+  - Sexual abuse — any sexual act the person has not consented to or could not consent
+    to
+  - Psychological or emotional abuse — threats, humiliation, intimidation, isolation,
+    cyberbullying
+  speaker_notes: 'Explain each type briefly and give one or two signs or indicators
+    for each. Remind learners that indicators are not proof but should always prompt
+    further enquiry. Emphasise that abuse can happen to anyone regardless of age,
+    background or setting.
+
+    '
+  suggested_visual: Four-quadrant layout with icons for each abuse type and key indicators
+    listed
+- slide_number: 4
+  slide_title: Forms of Abuse — Part 2
+  purpose: Cover the remaining abuse types from the Care Act 2014 guidance
+  key_points:
+  - Financial or material abuse — theft, fraud, coercion around wills or property,
+    internet scamming
+  - Modern slavery — trafficking, forced labour, domestic servitude
+  - Discriminatory abuse — harassment or unfair treatment based on protected characteristics
+  - Organisational or institutional abuse — poor practice, rigid regimes, lack of
+    person-centred care
+  - Neglect and acts of omission — ignoring care needs, withholding medication or
+    nutrition
+  - Self-neglect — failure to care for personal hygiene, health or surroundings, including
+    hoarding
+  speaker_notes: 'Continue the overview from the previous slide. Highlight that organisational
+    abuse can be systemic — patterns of poor care rather than one-off incidents. Note
+    that self-neglect may not always prompt a section 42 enquiry but still needs assessment
+    on a case-by-case basis.
+
+    '
+  suggested_visual: Continuation grid with icons for each remaining abuse type
+- slide_number: 5
+  slide_title: Who Is at Higher Risk?
+  purpose: Help staff identify groups who may be more vulnerable
+  key_points:
+  - People with care and support needs such as older adults or people with disabilities
+  - People with communication difficulties who may not be able to alert others
+  - People with cognitive impairment who may not recognise they are being abused
+  - Anyone can perpetrate abuse — staff, family, friends, volunteers, other service
+    users
+  speaker_notes: 'Stress that vulnerability is situational, not a permanent label.
+    People become more at risk when they depend on others for basic needs. Anyone
+    in contact with the person can be a source of harm — including professionals and
+    family members.
+
+    '
+  suggested_visual: Concentric circles showing the person at the centre surrounded
+    by potential sources of risk
+- slide_number: 6
+  slide_title: Making Safeguarding Personal
+  purpose: Explain the person-led, outcomes-focused approach to safeguarding
+  key_points:
+  - Engage the person in a conversation about how best to respond to their situation
+  - Focus on the outcomes they want to achieve
+  - Enhance involvement, choice and control
+  - Being safe is only one of the things people want — staff should not impose safety
+    measures that ignore individual wellbeing
+  speaker_notes: 'Making Safeguarding Personal is a shift from process-driven to person-led
+    safeguarding. Ask what the person wants to happen, not just what you think should
+    happen. Desired outcomes must be realistic but should not be unduly restricted
+    by the organisation.
+
+    '
+  suggested_visual: Speech bubble from a person icon saying "What do you want to happen?"
+    with an outcomes arrow
+- slide_number: 7
+  slide_title: Responding to a Disclosure
+  purpose: Give staff a clear step-by-step guide for when someone discloses abuse
+  key_points:
+  - Stay calm and do not show shock or disbelief
+  - Listen without interrupting — let the person tell you in their own words
+  - Do not press for detail or ask leading questions
+  - Reassure them they are right to share and explain you must pass it on
+  - Ensure immediate safety — call 999 if there is danger to life or a crime in progress
+  - Preserve evidence where possible
+  speaker_notes: 'Role-play or scenario-based learning works well here. Walk through
+    the "straight away" and "then" steps. Stress that staff must never promise to
+    keep a disclosure secret, and must never contact the person alleged to have caused
+    harm.
+
+    '
+  suggested_visual: 'Numbered step-by-step flowchart: Listen → Reassure → Record →
+    Report'
+- slide_number: 8
+  slide_title: Recording and Reporting
+  purpose: Explain documentation duties and the reporting chain
+  key_points:
+  - Record what the person actually said using their own words and phrases
+  - Note the setting, who was present, and use body maps for visible injuries
+  - Sign and date the record, noting time and location
+  - Report to the safeguarding lead or registered manager without delay
+  - If the concern involves the manager, escalate to a deputy, the local authority,
+    or the CQC
+  speaker_notes: 'Good records are essential — they may be needed in legal proceedings.
+    Write factually, avoid opinions, and use black ink so copies can be made. Staff
+    must report even if they are unsure — it is better to report and be wrong than
+    to stay silent and leave someone at risk.
+
+    '
+  suggested_visual: Notepad icon with bullet checklist and an upward arrow showing
+    escalation path
+- slide_number: 9
+  slide_title: The Safeguarding Referral Process
+  purpose: Outline what happens after a concern is raised internally
+  key_points:
+  - The safeguarding lead applies the three-part test from Section 42(1) of the Care
+    Act 2014
+  - If criteria are met, a referral is made to the local authority safeguarding adults
+    team
+  - The local authority decides whether a safeguarding enquiry is needed and who will
+    conduct it
+  - If a service user does not want action but abuse is suspected, a referral must
+    still be made
+  - The CQC must also be notified of abuse or alleged abuse without delay
+  speaker_notes: 'Explain the decision-making pre-referral. The safeguarding lead
+    considers factors such as intent, frequency, consent, and risk to others. Even
+    where the person does not want an investigation, the duty to refer remains — but
+    their wishes are taken into account throughout.
+
+    '
+  suggested_visual: Decision tree flowchart showing the path from concern to referral
+    to enquiry
+- slide_number: 10
+  slide_title: Consent, Confidentiality and Information Sharing
+  purpose: Clarify when consent is needed and when information can be shared without
+    it
+  key_points:
+  - Seek the service user's consent before sharing information wherever possible
+  - Consent is not required when there is a risk of serious harm to the person or
+    others
+  - For people who lack capacity, follow the Mental Capacity Act principles
+  - Share only what is necessary, with those who need to know, and record the decision
+  - Confidentiality must never be used as a reason to avoid raising a safeguarding
+    concern
+  speaker_notes: 'This is a common area of uncertainty. Staff sometimes hold back
+    because they think consent is always needed. Clarify that the duty to protect
+    overrides confidentiality in serious situations, but the person should always
+    be told what is being shared and why unless doing so would increase risk.
+
+    '
+  suggested_visual: Balanced scales icon — confidentiality on one side, duty to protect
+    on the other
+- slide_number: 11
+  slide_title: Whistleblowing and Escalation
+  purpose: Ensure staff know they can raise concerns outside the normal chain if needed
+  key_points:
+  - Use the Raising Concerns or Whistleblowing procedure if you cannot use the normal
+    reporting route
+  - You are protected by the Public Interest Disclosure Act 1998 — genuine concerns
+    will not lead to reprisal
+  - External escalation routes include the local authority safeguarding team, the
+    CQC, and the police
+  - Never assume someone else will act — if you suspect abuse, you must report it
+  speaker_notes: 'Link this back to the organisational culture. A good service has
+    a clear, well-publicised whistleblowing policy and staff who are confident to
+    use it. Remind learners that not reporting is never the safe option — inaction
+    can have serious consequences for people at risk.
+
+    '
+  suggested_visual: Megaphone icon with escalation arrows pointing to internal, local
+    authority, CQC, and police routes
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Safeguarding is everyone's responsibility — never assume someone else will act
+  - Know the types of abuse and their signs and indicators
+  - Respond calmly, record accurately, and report promptly
+  - Follow Making Safeguarding Personal — focus on what the person wants
+  - Use whistleblowing procedures if your concern is not acted on
+  speaker_notes: 'Recap the key learning points. Encourage learners to revisit their
+    organisation''s safeguarding policy regularly and to attend refresher training.
+    Remind them that good safeguarding practice is simply good care — person-centred,
+    respectful and vigilant.
+
+    '
+  suggested_visual: Checklist summary graphic with tick marks against each key takeaway
+quiz_questions:
+- question: Under the Care Act 2014, safeguarding duties apply to an adult who meets
+    which three criteria?
+  options:
+    A: Has care and support needs, is experiencing or at risk of abuse, and cannot
+      protect themselves because of those needs
+    B: Is over 65, lives alone, and has a diagnosed disability
+    C: Has been referred by a GP, is receiving funded care, and has a social worker
+    D: Is in a care home, has a mental health condition, and has no family
+  correct_answer: A
+  explanation: The Care Act 2014 Section 42(1) sets out these three specific criteria.
+    Safeguarding duties are not limited by age, living situation or funding status.
+- question: Which of the following is NOT one of the six safeguarding principles from
+    the Care Act 2014?
+  options:
+    A: Empowerment
+    B: Proportionality
+    C: Confidentiality
+    D: Accountability
+  correct_answer: C
+  explanation: The six principles are Empowerment, Prevention, Proportionality, Protection,
+    Partnership and Accountability. Confidentiality is important but is not one of
+    the six safeguarding principles.
+- question: A service user tells you they are being hurt by a family member. What
+    should you do first?
+  options:
+    A: Contact the family member to hear their side of the story
+    B: Listen calmly, reassure the person, and explain you need to pass the information
+      on
+    C: Wait to see if it happens again before taking action
+    D: Promise the person you will keep it confidential
+  correct_answer: B
+  explanation: You should listen without judgement, reassure the person they were
+    right to tell you, and explain you must share the information. Never contact the
+    alleged abuser, wait, or promise secrecy.
+- question: When can you share safeguarding information without the service user's
+    consent?
+  options:
+    A: Never — consent is always required by law
+    B: Whenever a manager asks you to
+    C: When there is a risk of serious harm to the person or others
+    D: Only if the police have formally requested it
+  correct_answer: C
+  explanation: While consent should always be sought where possible, it is not required
+    when there is a risk of serious harm. The duty to protect overrides the right
+    to confidentiality in these circumstances.
+- question: What does Making Safeguarding Personal mean in practice?
+  options:
+    A: Keeping all safeguarding matters private within the organisation
+    B: Engaging the person in deciding how to respond to their situation and focusing
+      on the outcomes they want
+    C: Allowing the person to decide whether any action is taken at all
+    D: Assigning a personal safeguarding officer to each service user
+  correct_answer: B
+  explanation: Making Safeguarding Personal is about person-led, outcomes-focused
+    safeguarding. It means having a conversation with the person about what they want
+    to happen, while still fulfilling your duty to report.
+- question: Which abuse type includes threats, humiliation, intimidation and isolation?
+  options:
+    A: Physical abuse
+    B: Psychological or emotional abuse
+    C: Financial abuse
+    D: Modern slavery
+  correct_answer: B
+  explanation: Psychological or emotional abuse includes behaviours that undermine
+    a person’s confidence, dignity and wellbeing, such as intimidation, humiliation
+    and isolation.
+- question: Which of the following is an example of organisational or institutional
+    abuse?
+  options:
+    A: A stranger stealing a purse in the street
+    B: A relative using pressure to change a will
+    C: A service running rigid routines that ignore people’s choices and dignity
+    D: A neighbour making a nuisance call
+  correct_answer: C
+  explanation: Organisational abuse is poor practice embedded in a service, such as
+    inflexible routines, task-led care or systems that ignore person-centred needs.
+- question: What is the most appropriate response if there is immediate danger to
+    life or a crime is in progress?
+  options:
+    A: Wait for the next staff handover
+    B: Call the safeguarding lead first and do nothing else
+    C: Call 999 straight away
+    D: Finish your notes before acting
+  correct_answer: C
+  explanation: Immediate safety comes first. If there is danger to life or a crime
+    is happening, staff must call 999 without delay.
+- question: Why should staff avoid asking leading questions after a disclosure?
+  options:
+    A: Because it wastes time
+    B: Because it may affect the person’s account and any later investigation
+    C: Because only police officers are allowed to speak to service users
+    D: Because records are not needed if abuse is obvious
+  correct_answer: B
+  explanation: Leading questions can distort the person’s own account and may compromise
+    future safeguarding or police enquiries. Staff should listen and record, not investigate.
+- question: What should be recorded when documenting a safeguarding concern?
+  options:
+    A: Only your personal opinion about what happened
+    B: A short summary from memory at the end of the week
+    C: What the person said, who was present, the time, place and any observed injuries
+    D: Only the manager’s view of the incident
+  correct_answer: C
+  explanation: Safeguarding records should be factual, timely and accurate, including
+    the person’s own words, relevant context and any visible injuries or evidence.
+- question: If the safeguarding concern involves the registered manager, what should
+    you do?
+  options:
+    A: Keep it to yourself until they return from leave
+    B: Report it to the manager anyway because policy requires it
+    C: Escalate to a deputy, the local authority, the CQC or another appropriate route
+    D: Ask the alleged abuser to explain first
+  correct_answer: C
+  explanation: If the normal reporting route is compromised, staff must escalate through
+    alternative internal or external routes rather than staying silent.
+- question: What does the principle of proportionality mean in safeguarding?
+  options:
+    A: Using the least intrusive response that matches the risk presented
+    B: Reporting only concerns involving serious injury
+    C: Treating every concern in exactly the same way
+    D: Letting family members decide what action to take
+  correct_answer: A
+  explanation: Proportionality means responding in a way that is appropriate to the
+    level of risk, without imposing unnecessary restrictions.
+- question: Which statement about self-neglect is most accurate?
+  options:
+    A: It always triggers a Section 42 enquiry automatically
+    B: It refers only to poor housekeeping
+    C: It can include poor hygiene, failure to care for health, or hoarding and must
+      be assessed case by case
+    D: It is never a safeguarding issue
+  correct_answer: C
+  explanation: Self-neglect can involve a range of behaviours affecting wellbeing
+    and safety. It requires assessment on its own facts and may require safeguarding
+    action.
+- question: Who can be a perpetrator of abuse?
+  options:
+    A: Only paid care staff
+    B: Only family members
+    C: Only other service users
+    D: Anyone, including staff, relatives, volunteers, friends or other service users
+  correct_answer: D
+  explanation: Abuse can be carried out by many different people, including those
+    close to the person and professionals involved in their care.
+- question: What does the safeguarding lead do after a concern is reported internally?
+  options:
+    A: Apply the Section 42 criteria and consider whether a referral to the local
+      authority is required
+    B: Delete the notes if there is no obvious injury
+    C: Wait for the family to decide whether to proceed
+    D: Close the matter unless the police are already involved
+  correct_answer: A
+  explanation: The safeguarding lead considers the legal criteria, risk factors and
+    circumstances to decide whether a safeguarding referral should be made.
+- question: Why must confidentiality never be used as a reason to avoid raising a
+    safeguarding concern?
+  options:
+    A: Because all care records are public documents
+    B: Because protecting people from abuse and serious harm can override normal confidentiality
+    C: Because consent is irrelevant in all safeguarding matters
+    D: Because only managers are bound by confidentiality
+  correct_answer: B
+  explanation: Confidentiality is important, but it must not become a barrier to protecting
+    someone from abuse, neglect or serious harm.
+- question: What protection is highlighted for staff who raise genuine concerns through
+    whistleblowing routes?
+  options:
+    A: Automatic promotion
+    B: A legal right to stay anonymous in every case
+    C: Protection from reprisal under the Public Interest Disclosure Act 1998
+    D: Exemption from all disciplinary procedures
+  correct_answer: C
+  explanation: The course explains that staff who raise genuine concerns are protected
+    by whistleblowing law and should not suffer reprisals for speaking up.
+- question: Which action best reflects the safeguarding principle of empowerment?
+  options:
+    A: Deciding what is safest without consulting the person
+    B: Supporting the person to make informed choices about what happens next
+    C: Sharing information with every professional involved regardless of relevance
+    D: Delaying action until a full investigation is complete
+  correct_answer: B
+  explanation: Empowerment is about supporting people to make their own decisions
+    and to give informed consent wherever possible.
+- question: What is the best reason to preserve evidence after suspected abuse?
+  options:
+    A: To avoid writing a report
+    B: To help any safeguarding or criminal investigation
+    C: To decide staff rotas for the next week
+    D: To prove the service is never at fault
+  correct_answer: B
+  explanation: Preserving evidence can support enquiries by managers, safeguarding
+    teams or the police and helps ensure the concern is properly investigated.
+- question: Which statement best sums up safeguarding practice in adult social care?
+  options:
+    A: It is mainly the manager’s responsibility
+    B: It only applies in care homes
+    C: It is everyone’s responsibility and should be person-centred, prompt and well
+      recorded
+    D: It should only be used once abuse has been proven
+  correct_answer: C
+  explanation: The course stresses that safeguarding is everybody’s business and depends
+    on early action, accurate recording and a person-led approach.
+compliance_notes:
+- Meets CQC Regulation 13 — Safeguarding service users from abuse and improper treatment
+- Aligns with Care Act 2014 Section 42 safeguarding duties and Chapter 14 statutory
+  guidance
+- Supports the six safeguarding principles and Making Safeguarding Personal framework
+- References the Public Interest Disclosure Act 1998 for whistleblowing protections
+handoff_prompt: 'Create a professional e-learning slide deck for "Safeguarding Adults"
+  aimed at adult social care staff.
+
+  The course has 12 slides covering: the definition of safeguarding under the Care
+  Act 2014, the six safeguarding principles, forms of abuse and their indicators,
+  high-risk groups, Making Safeguarding Personal, responding to disclosures, recording
+  and reporting, the referral process, consent and information sharing, whistleblowing,
+  and a summary. Use clear icons and diagrams rather than stock photos. Keep text
+  concise — bullet points not paragraphs. Use a professional but approachable colour
+  scheme. Include the suggested visuals noted in each slide.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: whistleblowing-duty-of-candour
+course_title: Whistleblowing and Duty of Candour
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 35
+source_policies:
+- policy_code: PM11
+  title: Raising Concerns, Freedom to Speak Up and Whistleblowing Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/human resources/miscellaneous/PM11
+    -Raising Concerns, Freedom to Speak Up and Whistleblowing Policy and Procedure.md
+- policy_code: AR38
+  title: Duty of Candour Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/administration/registration
+    and compliance/AR38-Duty of Candour Policy and Procedure.md
+learning_objectives:
+- Explain what whistleblowing means and why it matters in social care
+- Describe the protections available to whistleblowers under the Public Interest Disclosure
+  Act 1998
+- Know the steps for raising a concern internally and externally
+- Define the statutory duty of candour under Regulation 20
+- Identify what constitutes a notifiable safety incident
+- Understand the process for notifying the relevant person when things go wrong
+slides:
+- slide_number: 1
+  slide_title: Speaking Up and Being Open — Why It Matters
+  purpose: Introduce both topics and explain their importance for service user safety
+  key_points:
+  - Service user safety must come first at all times
+  - Whistleblowing means raising a genuine concern about wrongdoing or risk in the
+    workplace
+  - Duty of candour means being open and honest when things go wrong
+  - Both require a culture of transparency, openness and learning — not blame
+  speaker_notes: 'Set the tone by explaining that these two topics are two sides of
+    the same coin — speaking up when you see something wrong, and being open when
+    something goes wrong. Neither is about blame. Both are about protecting people
+    and improving care.
+
+    '
+  suggested_visual: Two connected circles — one labelled "Speak Up" with a megaphone
+    icon, one labelled "Be Open" with an open hand icon
+- slide_number: 2
+  slide_title: What Is Whistleblowing?
+  purpose: Define whistleblowing and distinguish it from complaints or grievances
+  key_points:
+  - Whistleblowing is reporting wrongdoing that affects others — it must be in the
+    public interest
+  - It is different from a personal grievance about your own employment
+  - 'Examples include: unsafe care, unsafe working conditions, fraud, bullying culture,
+    falsification of records, failure to investigate abuse'
+  - You can raise a concern even if you are not certain — reasonable belief is enough
+  speaker_notes: 'Clarify the difference between whistleblowing (public interest)
+    and a personal grievance (your own situation). If the concern is about you personally,
+    use the grievance procedure. Give practical examples relevant to care — missed
+    medication not being reported, timesheets being falsified, a colleague being rough
+    with service users.
+
+    '
+  suggested_visual: Venn diagram showing whistleblowing (public interest) vs grievance
+    (personal), with examples in each
+- slide_number: 3
+  slide_title: Your Legal Protection
+  purpose: Reassure staff that they are protected when raising genuine concerns
+  key_points:
+  - The Public Interest Disclosure Act 1998 (PIDA) protects workers who make qualifying
+    disclosures
+  - You cannot be dismissed, disciplined or subjected to any detriment for raising
+    a genuine concern
+  - Protection applies even if the concern turns out to be mistaken — as long as it
+    was genuine
+  - Anyone who retaliates against a whistleblower may face disciplinary action
+  speaker_notes: 'This is the most important reassurance to give. Staff often fear
+    losing their job or being bullied. Make clear that the law protects them, and
+    the organisation will not tolerate retaliation. Anonymous concerns are also accepted,
+    though they are harder to investigate.
+
+    '
+  suggested_visual: Shield icon protecting a person, with PIDA 1998 referenced and
+    key protections listed
+- slide_number: 4
+  slide_title: How to Raise a Concern — Step by Step
+  purpose: Give staff a clear escalation pathway
+  key_points:
+  - 'Step 1: Raise it with your line manager (verbally or in writing)'
+  - 'Step 2: If you cannot go to your line manager, escalate to the registered manager'
+  - 'Step 3: Contact the Freedom to Speak Up Guardian'
+  - 'Step 4: Report externally to the CQC, local authority, or police if internal
+    routes fail'
+  - Raise concerns as soon as they arise — do not wait
+  - You can bring a colleague or union representative to any meetings
+  speaker_notes: 'Walk through each step clearly. Emphasise that Step 1 is preferred
+    but not compulsory — if the concern involves the manager, skip straight to Step
+    2 or beyond. External reporting is a last resort but is always available. Signpost
+    to independent advice from Protect (formerly Public Concern at Work) and the NHS
+    Speak Up helpline.
+
+    '
+  suggested_visual: Vertical escalation ladder with four steps, each labelled with
+    the contact route
+- slide_number: 5
+  slide_title: What Is the Duty of Candour?
+  purpose: Define the statutory duty of candour under Regulation 20
+  key_points:
+  - CQC Regulation 20 requires providers to be open and transparent when things go
+    wrong
+  - There are two types — statutory duty (applies to registered providers) and professional
+    duty (applies to individual registrants like nurses)
+  - The duty applies when a notifiable safety incident occurs
+  - Being candid is not an admission of liability — it is a legal requirement
+  speaker_notes: 'Explain that duty of candour is about honesty, not blame. When something
+    unexpected happens and a person is harmed, the provider must tell them what happened,
+    apologise, and investigate. An apology is an expression of regret for the harm
+    caused — it is not saying "it was our fault."
+
+    '
+  suggested_visual: Open book icon with the words "Openness, Honesty, Transparency"
+    and Regulation 20 referenced
+- slide_number: 6
+  slide_title: What Is a Notifiable Safety Incident?
+  purpose: Define the three criteria that trigger the duty of candour
+  key_points:
+  - 'Three criteria must ALL be met:'
+  - 1. The incident was unintended or unexpected
+  - 2. It occurred during the provision of a regulated activity
+  - 3. In the reasonable opinion of a healthcare professional, it has resulted in
+    — or might result in — death, severe or moderate harm
+  - If any criterion is not met, it is not a notifiable safety incident — but the
+    overarching duty to be open still applies
+  speaker_notes: 'Use the three-question test: Was it unexpected? Did it happen during
+    care? Did it cause (or might it cause) death or significant harm? If yes to all
+    three, Regulation 20 is triggered. If not, normal incident reporting still applies
+    — but the culture of openness should be the same.
+
+    '
+  suggested_visual: Three-question flowchart with Yes/No branches leading to "Regulation
+    20 triggered" or "Normal incident reporting"
+- slide_number: 7
+  slide_title: What Happens When the Duty Is Triggered
+  purpose: Outline the notification process step by step
+  key_points:
+  - 'Step 1: Notify the relevant person in person as soon as possible'
+  - 'Step 2: Give a factual account of what happened, an apology, and details of next
+    steps'
+  - 'Step 3: Follow up with a written notification containing the same information'
+  - 'Step 4: Share the results of any investigation and a further apology'
+  - Provide reasonable support — interpreters, advocates, accessible formats
+  - Record all communications and keep them securely
+  speaker_notes: 'Walk through each step. The relevant person is usually the service
+    user, but if they have died or lack capacity, it may be someone acting lawfully
+    on their behalf. Emphasise that reasonable support means making sure the person
+    understands what they are being told — this may require adjustments.
+
+    '
+  suggested_visual: 'Four-step process diagram with icons: face-to-face notification
+    → written follow-up → investigation → final report'
+- slide_number: 8
+  slide_title: Everyone's Responsibility
+  purpose: Reinforce that all staff have a role in both whistleblowing and duty of
+    candour
+  key_points:
+  - All staff must report incidents regardless of whether they trigger the duty of
+    candour
+  - If someone tries to stop you reporting, that is bullying — report it immediately
+  - 'Staff will never be disciplined for: raising a genuine concern, or reporting
+    an incident'
+  - If you are unsure whether something is reportable, report it anyway
+  - The organisation has a duty to investigate and learn from every incident
+  speaker_notes: 'Bring the two themes together. Speaking up and being open are not
+    separate obligations — they are part of the same culture. Staff should feel confident
+    that their organisation supports them to do the right thing. If they do not feel
+    that confidence, external routes are always available.
+
+    '
+  suggested_visual: Circle of staff icons surrounding a central "report and learn"
+    cycle
+- slide_number: 9
+  slide_title: Where to Get Help and Advice
+  purpose: Provide practical signposting for staff who need support
+  key_points:
+  - 'Internal: line manager, registered manager, Freedom to Speak Up Guardian'
+  - 'External: CQC, local authority safeguarding team, police'
+  - 'Independent advice: Protect charity (formerly Public Concern at Work), NHS Speak
+    Up helpline'
+  - You can raise a concern anonymously if you prefer
+  - Keep a record of what you reported, when, and to whom
+  speaker_notes: 'End with a practical reference slide. Encourage learners to save
+    or note these contact details. Stress that independent advice is free, confidential
+    and available to anyone — you do not have to go through your employer first.
+
+    '
+  suggested_visual: Contact card layout with internal, external and independent advice
+    routes clearly separated
+- slide_number: 10
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - If you see something wrong, speak up — you are protected by law
+  - If something goes wrong, be open — tell the person, apologise and investigate
+  - Use the step-by-step escalation pathway — start internal, go external if needed
+  - A notifiable safety incident triggers Regulation 20 — notify, apologise, follow
+    up, learn
+  - The goal is not blame — it is learning, improving and keeping people safe
+  speaker_notes: 'Recap the key learning points. Encourage a culture where speaking
+    up is normal, not exceptional. Remind learners that the best organisations are
+    not those where nothing goes wrong — they are those that respond honestly and
+    learn when it does.
+
+    '
+  suggested_visual: Two-panel summary — left panel "Speak Up" key points, right panel
+    "Be Open" key points
+quiz_questions:
+- question: What is the main difference between whistleblowing and a personal grievance?
+  options:
+    A: Whistleblowing is anonymous; a grievance is not
+    B: Whistleblowing concerns wrongdoing in the public interest; a grievance concerns
+      your own employment
+    C: Whistleblowing is only for serious criminal matters; a grievance covers everything
+      else
+    D: There is no difference — they are the same thing
+  correct_answer: B
+  explanation: Whistleblowing relates to wrongdoing that affects others and is in
+    the public interest. A grievance is about your own personal employment situation.
+    Different procedures apply to each.
+- question: 'Under the Public Interest Disclosure Act 1998, a whistleblower is protected:'
+  options:
+    A: Only if their concern turns out to be correct
+    B: Only if they raise the concern anonymously
+    C: If they have a reasonable belief that the concern is genuine, even if it turns
+      out to be mistaken
+    D: Only if they raise the concern with the CQC
+  correct_answer: C
+  explanation: PIDA protects workers who raise genuine concerns in good faith. The
+    concern does not have to be proven correct — what matters is that the person reasonably
+    believed it to be true at the time.
+- question: A notifiable safety incident under Regulation 20 must meet which three
+    criteria?
+  options:
+    A: It was intentional, occurred outside working hours, and caused minor harm
+    B: It was unintended or unexpected, occurred during a regulated activity, and
+      resulted in or might result in death, severe or moderate harm
+    C: It involved a staff member, was reported to the police, and caused financial
+      loss
+    D: It was witnessed by two or more people, documented within 24 hours, and caused
+      temporary discomfort
+  correct_answer: B
+  explanation: 'All three criteria must be met: the incident was unintended or unexpected,
+    it occurred during the provision of a regulated activity, and it has resulted
+    in — or might result in — death, severe or moderate harm.'
+- question: 'When notifying a service user under the duty of candour, you must include:'
+  options:
+    A: A factual account of the incident, an apology, and details of next steps
+    B: The names of all staff involved and a full investigation report
+    C: A financial compensation offer
+    D: Only a verbal summary — written notification is optional
+  correct_answer: A
+  explanation: Regulation 20 requires a factual account of the incident, an apology
+    (which is not an admission of liability), and information about what will happen
+    next. Written notification must follow the in-person notification.
+- question: If your line manager does not act on a concern you have raised, what should
+    you do?
+  options:
+    A: Accept their decision and move on
+    B: Post about it on social media to raise awareness
+    C: Escalate to the registered manager, Freedom to Speak Up Guardian, or report
+      externally to the CQC
+    D: Wait and raise it again at your next appraisal
+  correct_answer: C
+  explanation: 'If your line manager does not act, you should escalate using the step-by-step
+    pathway: registered manager, Freedom to Speak Up Guardian, and then external routes
+    such as the CQC. Do not wait or use informal channels.'
+- question: What is whistleblowing?
+  options:
+    A: Raising a genuine concern about wrongdoing or risk in the workplace that is
+      in the public interest
+    B: Telling friends outside work about minor disagreements
+    C: Complaining about your own holiday entitlement
+    D: Posting concerns online instead of using formal routes
+  correct_answer: A
+  explanation: The course defines whistleblowing as reporting wrongdoing or risk that
+    affects others and is in the public interest, rather than a personal employment
+    dispute.
+- question: Which of the following would usually be a whistleblowing concern rather
+    than a personal grievance?
+  options:
+    A: You disagree with your annual leave allocation
+    B: You are unhappy with your shift pattern
+    C: You suspect records are being falsified to hide missed care
+    D: You want to challenge your appraisal outcome
+  correct_answer: C
+  explanation: Falsifying records can put service users at risk and is a public interest
+    concern, so it fits the whistleblowing route rather than a personal grievance
+    process.
+- question: Why are staff encouraged to raise concerns even if they are not certain?
+  options:
+    A: Because evidence is never needed in care
+    B: Because reasonable belief is enough to trigger a concern
+    C: Because managers prefer rumours to written reports
+    D: Because all concerns must go straight to the police
+  correct_answer: B
+  explanation: A person does not need proof before speaking up. A genuine concern
+    based on reasonable belief is enough to raise through whistleblowing channels.
+- question: What protection should a worker expect after making a genuine protected
+    disclosure?
+  options:
+    A: Freedom from dismissal, bullying or other detriment for speaking up
+    B: A guarantee that the concern will stay anonymous forever
+    C: Automatic legal action against the employer
+    D: Exemption from supervision and appraisal
+  correct_answer: A
+  explanation: PIDA protects workers from retaliation such as dismissal, disciplinary
+    action or other detriment when they raise qualifying concerns properly.
+- question: If the concern involves your line manager, what is the most appropriate
+    next step?
+  options:
+    A: Say nothing unless another colleague agrees with you
+    B: Go straight to social media
+    C: Use another route such as the registered manager or Freedom to Speak Up Guardian
+    D: Wait for the manager to leave the organisation
+  correct_answer: C
+  explanation: The escalation pathway is flexible. If the concern involves the line
+    manager, staff should use another internal route rather than staying silent.
+- question: What is the statutory duty of candour mainly about?
+  options:
+    A: Keeping incident investigations confidential from service users
+    B: Being open and transparent with people when care has gone wrong
+    C: Avoiding written records after an incident
+    D: Only notifying the CQC after a complaint
+  correct_answer: B
+  explanation: Regulation 20 requires providers to be open and honest when a notifiable
+    safety incident occurs, including telling the relevant person what happened and
+    apologising.
+- question: Which statement about an apology under duty of candour is correct?
+  options:
+    A: An apology is an admission of legal liability
+    B: An apology should be avoided until blame is confirmed
+    C: An apology is required and is not the same as admitting liability
+    D: Only a solicitor may give an apology
+  correct_answer: C
+  explanation: The course explains that apologising is a legal and ethical requirement
+    when duty of candour is triggered. It expresses regret and openness, not necessarily
+    legal fault.
+- question: Who is the relevant person for a duty of candour notification?
+  options:
+    A: Always the CQC inspector
+    B: Usually the service user, or if appropriate someone lawfully acting on their
+      behalf
+    C: Only the staff member who witnessed the incident
+    D: Any relative who lives closest
+  correct_answer: B
+  explanation: The relevant person is normally the service user. If they have died
+    or lack capacity, it may be someone lawfully acting on their behalf.
+- question: What should follow the initial face-to-face duty of candour notification?
+  options:
+    A: No further action unless the family asks questions
+    B: A written follow-up containing the same core information
+    C: A disciplinary hearing for the staff member
+    D: A media statement
+  correct_answer: B
+  explanation: The provider must follow the initial notification with written confirmation
+    covering what happened, the apology and the next steps.
+- question: If an incident does not meet all three criteria for a notifiable safety
+    incident, what should happen?
+  options:
+    A: Nothing needs to be recorded
+    B: The concern should still be reported and managed openly through normal incident
+      processes
+    C: The duty of candour prevents any discussion
+    D: The police must automatically take over
+  correct_answer: B
+  explanation: Even where Regulation 20 is not triggered, the organisation should
+    still report, review and respond openly to incidents.
+- question: Which external bodies are named in the course as routes for escalating
+    serious concerns?
+  options:
+    A: HMRC and DVLA
+    B: CQC, local authority and police
+    C: Companies House and ICO only
+    D: The local newspaper and social media
+  correct_answer: B
+  explanation: The course lists external escalation routes including the CQC, local
+    authority and police where appropriate.
+- question: Why is keeping a record of what you reported, when and to whom helpful?
+  options:
+    A: It supports clarity, follow-up and accountability
+    B: It means the organisation must agree with you
+    C: It guarantees anonymity
+    D: It replaces the need for investigation
+  correct_answer: A
+  explanation: Keeping a clear record helps show what concern was raised, through
+    which channel and when, which supports proper follow-up.
+- question: What should you do if someone tries to stop you reporting an incident
+    or concern?
+  options:
+    A: Assume they know better and let it go
+    B: Treat it as bullying or poor practice and report it
+    C: Only mention it if there is a serious injury
+    D: Wait until your next supervision session
+  correct_answer: B
+  explanation: The course is clear that attempts to stop proper reporting are unacceptable
+    and should themselves be reported.
+- question: Which statement best reflects the culture behind whistleblowing and candour?
+  options:
+    A: The aim is to blame individuals quickly
+    B: Concerns should stay internal even if people remain at risk
+    C: The aim is transparency, learning and keeping people safe
+    D: Only senior staff need to understand these duties
+  correct_answer: C
+  explanation: Both topics are about openness, learning and protecting service users,
+    not blame or secrecy.
+- question: What is the safest approach if you are unsure whether something is reportable?
+  options:
+    A: Keep quiet until you have full proof
+    B: Report it and seek advice
+    C: Ask colleagues informally and take no further action
+    D: Wait to see whether anyone else notices
+  correct_answer: B
+  explanation: The course advises staff to report concerns even when unsure. It is
+    safer to raise and review a concern than to leave people exposed to risk.
+compliance_notes:
+- Meets CQC Regulation 20 — Duty of candour
+- Aligns with the Public Interest Disclosure Act 1998 for whistleblower protections
+- Supports CQC quality statements on learning culture (QSS1), safeguarding (QSS3),
+  and governance (QSW1)
+- References the Criminal Justice and Courts Act 2015 regarding ill-treatment and
+  wilful neglect
+handoff_prompt: 'Create a professional e-learning slide deck for "Whistleblowing and
+  Duty of Candour" aimed at adult social care staff.
+
+  The course has 10 slides covering: why speaking up and being open matter, what whistleblowing
+  is, legal protections, how to raise a concern step by step, what duty of candour
+  is, notifiable safety incidents, the notification process, everyone''s responsibility,
+  where to get help, and a summary. Use megaphone/open-hand iconography and clear
+  step-by-step diagrams. Keep text concise with bullet points. Use a confident, professional
+  colour scheme.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

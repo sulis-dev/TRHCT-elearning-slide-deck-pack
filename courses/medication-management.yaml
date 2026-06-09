@@ -1,0 +1,357 @@
+course_id: medication-management
+course_title: Medication Management
+category: clinical
+level: refresher
+audience: Adult social care staff who support, prompt or administer medicines.
+duration_minutes: 60
+source_policies:
+- policy_code: CM03
+  title: Overarching Medicines Management Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/medications management/med
+    management/CM03-Overarching Medicines Management Policy and Procedure.md
+- policy_code: CM34
+  title: Administration of Medicines Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/medications management/med
+    management/CM34-Administration of Medicines Policy and Procedure.md
+- policy_code: CM37
+  title: Training and Competency on Medications Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/medications management/med
+    management/CM37-Training and Competency on Medications Policy and Procedure.md
+- policy_code: CM38
+  title: Medication Errors and Near Misses Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/medications management/med
+    management/CM38-Medication Errors and Near Misses Policy and Procedure.md
+- policy_code: CM40
+  title: Covert Medication Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/medications management/med
+    management/CM40-Covert Medication Policy and Procedure.md
+learning_objectives:
+- Explain the principles of safe medicines support in adult social care.
+- Apply the 6 rights of administration and gain valid consent before giving medicines.
+- Complete MAR or eMAR records accurately, including refusals and PRN medicines.
+- Respond correctly to medication errors, near misses and covert medication decisions.
+slides:
+- slide_number: 1
+  slide_title: Why medication management matters
+  purpose: Set the context for safe, person-centred medicines support.
+  key_points:
+  - Medicines support must be safe, effective and person-centred
+  - Poor practice can cause harm, safeguarding concerns and loss of trust
+  - Staff must work within policy, training and their assessed competence
+  speaker_notes: Medication support in social care is more than handing over tablets.
+    It includes consent, timing, observation, record keeping and knowing when to escalate
+    concerns. Safe systems protect the person using the service and the staff supporting
+    them.
+  suggested_visual: Simple pathway showing prescribe, store, administer, record and
+    review.
+- slide_number: 2
+  slide_title: Roles, scope and competence
+  purpose: Clarify who can do what and when.
+  key_points:
+  - Only trained and competent staff should handle or administer medicines
+  - Competence should be checked at induction and at least annually
+  - Specialist techniques need extra training, supervision and sign-off
+  speaker_notes: Policies on training and competency make clear that staff must not
+    carry out medication tasks until they are trained, observed and assessed. This
+    includes knowing the limits of your role. If you are unsure, stop and ask a senior
+    or suitable health professional.
+  suggested_visual: Competency ladder with induction, supervised practice, assessment
+    and refreshers.
+- slide_number: 3
+  slide_title: Supporting independence and self-administration
+  purpose: Promote least restrictive, proportionate support.
+  key_points:
+  - Start from the assumption that people may be able to self-administer
+  - Use risk assessment to decide the right level of support
+  - Keep clear records about prompts, assistance and full administration
+  speaker_notes: Many people can manage some or all of their own medicines with the
+    right support. The service should encourage independence where it is safe to do
+    so. Risk assessment should cover understanding, safe storage, ability to take
+    medicines correctly and any changes in condition.
+  suggested_visual: Continuum from independent to prompted to assisted to full administration.
+- slide_number: 4
+  slide_title: The 6 rights of administration
+  purpose: Teach the core safety check used every time.
+  key_points:
+  - Right person, right medicine, right dose, right route, right time and right to
+    decline
+  - Check the pharmacy label, MAR and care plan together
+  - Do not give a medicine if details do not match or instructions are unclear
+  speaker_notes: The policies use the 6 rights as the practical basis for safe administration.
+    The final right, the person’s right to decline, is just as important as the others.
+    Staff should give medicines their full attention and reduce distractions where
+    possible.
+  suggested_visual: Hexagon graphic with the 6 rights around a medicine cup.
+- slide_number: 5
+  slide_title: Consent, capacity and refusal
+  purpose: Explain lawful decision-making before medicines are given.
+  key_points:
+  - Valid consent is needed before administering medicines
+  - If capacity is in doubt, follow the Mental Capacity Act process
+  - Never force medicines; refusals must be recorded and escalated appropriately
+  speaker_notes: If a person has capacity, their decision stands even if staff feel
+    it is unwise. Where a person lacks capacity, medicine decisions must be made in
+    their best interests and clearly documented. Refusal of critical or time-sensitive
+    medicines may need urgent medical advice.
+  suggested_visual: Decision tree for consent, capacity, refusal and escalation.
+- slide_number: 6
+  slide_title: Preparing and giving medicines safely
+  purpose: Cover practical good practice during administration.
+  key_points:
+  - Wash hands, check allergies, review special instructions and prepare one person’s
+    medicines at a time
+  - Do not pot up in advance or leave medicines to be taken later unless risk assessed
+  - Observe the person taking the medicine where required and note any adverse effects
+  speaker_notes: Preparation should be calm, organised and free from avoidable interruptions.
+    Staff should check storage details, expiry dates and any additional charts such
+    as topical, patch, warfarin or insulin records. Medicines must only be given by
+    routes the worker is trained to use.
+  suggested_visual: Step-by-step checklist beside a MAR chart and labelled medicines.
+- slide_number: 7
+  slide_title: Recording on MAR or eMAR
+  purpose: Show what accurate documentation looks like.
+  key_points:
+  - Record administration or non-administration immediately after the task
+  - Use clear codes and notes for refusals, omissions, PRN use and variable doses
+  - Running balances and extra charts strengthen the audit trail
+  speaker_notes: Records should be legible, clear and easy for the next worker to
+    understand. PRN medicines need a protocol and a reason for giving them. If a paper
+    MAR must be handwritten in exceptional circumstances, it should be checked by
+    a second trained member of staff before use.
+  suggested_visual: Annotated example of a MAR with notes, codes and cross-references.
+- slide_number: 8
+  slide_title: Errors, near misses and learning
+  purpose: Prepare staff to respond quickly and openly when things go wrong.
+  key_points:
+  - Check the person first and seek urgent help if harm is suspected
+  - Report errors and near misses straight away and document the advice received
+  - Investigate fairly, identify root causes and share learning to prevent repeat
+    incidents
+  speaker_notes: An open reporting culture helps keep people safe. Policies expect
+    staff to inform the manager, contact the GP, pharmacist, 111 or 999 as needed,
+    and consider safeguarding and duty of candour. Near misses matter because they
+    often reveal the same weaknesses that cause actual harm.
+  suggested_visual: Incident response flowchart from identify to treat, report, review
+    and learn.
+- slide_number: 9
+  slide_title: Covert medication as a last resort
+  purpose: Explain when covert administration may and may not be used.
+  key_points:
+  - Covert medication can only be considered for a person who lacks capacity for that
+    decision
+  - A best interests process, prescriber authorisation and pharmacist advice are required
+  - Plans must be medicine-specific, transparent, reviewed regularly and time limited
+  speaker_notes: Giving medicines in food or drink without a person’s knowledge is
+    a serious step and must never become routine. Capacity can fluctuate, so staff
+    should keep trying to support ordinary consent where possible. If a person has
+    capacity and refuses, that refusal must be respected.
+  suggested_visual: Safeguarded decision pathway showing capacity assessment, best
+    interests meeting and review loop.
+quiz_questions:
+- question: Which set best matches the 6 rights of medicine administration used in
+    the policy?
+  options:
+    A: Right person, medicine, dose, route, time and right to decline
+    B: Right person, prescriber, pharmacy, route, storage and signature
+    C: Right person, packaging, witness, stock level, timing and temperature
+    D: Right person, date, diagnosis, route, stock balance and disposal
+  correct_answer: A
+  explanation: 'The policy uses the 6 rights: right person, medicine, dose, route,
+    time and the person’s right to decline.'
+- question: What should you do first if you discover a medication error?
+  options:
+    A: Complete the audit sheet at the end of the shift
+    B: Check the person’s condition and get urgent medical help if needed
+    C: Wait to see if the person becomes unwell later
+    D: Correct the MAR before telling anyone
+  correct_answer: B
+  explanation: The immediate priority is the person’s safety. Assess for harm and
+    call 999, GP or 111 as needed before moving on to reporting and investigation.
+- question: A person with capacity refuses their medicine. What is the correct response?
+  options:
+    A: Hide it in food because it is prescribed
+    B: Insist until they agree
+    C: Respect the refusal, record it and escalate if needed
+    D: Ask another worker to try without explanation
+  correct_answer: C
+  explanation: A capacitous refusal must be respected. Staff should record the refusal,
+    note the reason where known and escalate time-sensitive medicines appropriately.
+- question: Which statement about covert medication is correct?
+  options:
+    A: It can be used whenever medicines are refused
+    B: It is acceptable if one senior worker agrees
+    C: It requires lack of capacity, a best interests decision and pharmacist input
+    D: It should be the normal approach for people with dementia
+  correct_answer: C
+  explanation: Covert medication is a last resort for a specific decision where the
+    person lacks capacity and a lawful, multidisciplinary process has been followed.
+- question: When should a MAR or eMAR entry usually be completed?
+  options:
+    A: At the end of the week
+    B: Immediately after support or administration is given
+    C: Before the medicine is prepared
+    D: Only if the person accepts the medicine
+  correct_answer: B
+  explanation: The policy requires prompt recording of administration and non-administration,
+    including refusals and support given.
+- question: Why should medicines usually be prepared for one person at a time?
+  options:
+    A: To make the round take longer
+    B: To reduce the risk of mix-ups and distraction errors
+    C: Because MAR sheets can only be used singly
+    D: To avoid talking to the person
+  correct_answer: B
+  explanation: Preparing medicines for one person at a time helps staff stay focused
+    and lowers the chance of selecting the wrong medicine, dose or person.
+- question: What should you do if the pharmacy label, MAR and care plan do not match?
+  options:
+    A: Choose the instruction that seems most familiar
+    B: Give the medicine and sort the paperwork later
+    C: Stop and seek clarification before giving the medicine
+    D: Ask the person to decide the dose
+  correct_answer: C
+  explanation: Unclear or conflicting instructions are a safety risk. Medicines should
+    not be administered until the discrepancy has been clarified through the proper
+    route.
+- question: Which statement best reflects the principle of supporting independence?
+  options:
+    A: Everyone receiving care should have medicines fully administered
+    B: People should self-administer wherever safely possible, with the right level
+      of support
+    C: Prompts should never be used
+    D: Risk assessments are not needed if a person wants independence
+  correct_answer: B
+  explanation: Adult social care should start from the least restrictive option. Risk
+    assessment helps decide whether the person can self-administer, needs prompting
+    or needs full administration.
+- question: If a person lacks capacity for a medicines decision, what should guide
+    action?
+  options:
+    A: The quickest option for staff
+    B: A best interests process under the Mental Capacity Act
+    C: What another resident suggests
+    D: Automatic use of covert medication
+  correct_answer: B
+  explanation: When capacity is lacking, decisions must be made lawfully in the person’s
+    best interests and properly documented under the Mental Capacity Act.
+- question: Which of the following is good practice before giving a medicine?
+  options:
+    A: Check allergies, hand hygiene and any special instructions
+    B: Pre-sign the MAR to save time
+    C: Remove labels that are hard to read
+    D: Crush tablets routinely
+  correct_answer: A
+  explanation: Safe administration includes checking allergies, washing hands, reviewing
+    instructions and ensuring the medicine is suitable to give as prescribed.
+- question: Why is it unsafe to pot up medicines in advance or leave them for later
+    unless risk assessed?
+  options:
+    A: Because medicines always expire within minutes
+    B: Because the wrong person could take them or the audit trail could be lost
+    C: Because the MAR will delete itself
+    D: Because people always prefer to take medicines immediately
+  correct_answer: B
+  explanation: Leaving prepared medicines unattended can lead to mix-ups, missed doses
+    or loss of accountability. The policy expects safe, direct administration unless
+    specific arrangements are agreed.
+- question: What extra information is especially important when recording a PRN medicine?
+  options:
+    A: The weather during the medicine round
+    B: The reason it was given and, where relevant, its effect
+    C: Only the batch number
+    D: Nothing beyond a tick on the MAR
+  correct_answer: B
+  explanation: PRN medicines need a clear protocol and a record of why they were given
+    so staff can judge whether they were appropriate and effective.
+- question: What is a near miss in medication management?
+  options:
+    A: A medication error that reached the person but caused no harm
+    B: An event that could have led to an error or harm but was caught in time
+    C: Any refused medicine
+    D: A delayed delivery from the pharmacy only
+  correct_answer: B
+  explanation: Near misses are important because they reveal weaknesses in the system
+    before harm occurs. They should still be reported and learned from.
+- question: Why are competency checks and refresher training important in medicines
+    support?
+  options:
+    A: They are only needed for new starters
+    B: They help ensure staff remain safe, up to date and within their role
+    C: They replace the need for policies
+    D: They are optional once someone feels confident
+  correct_answer: B
+  explanation: Medicines support carries risk. Ongoing training and competency assessment
+    help services maintain safe practice and identify when extra support is needed.
+- question: What should happen if a paper MAR has to be handwritten in exceptional
+    circumstances?
+  options:
+    A: Nothing further, as handwriting proves authenticity
+    B: It should be checked by a second trained member of staff before use
+    C: It should only include first names
+    D: It should be destroyed after the round
+  correct_answer: B
+  explanation: A second trained check helps reduce transcription errors and strengthens
+    the safety of an exceptional handwritten MAR process.
+- question: Which task most clearly needs extra training, supervision and sign-off?
+  options:
+    A: Offering a glass of water with tablets
+    B: Specialist medicines techniques such as insulin or other delegated procedures
+    C: Reading the care plan
+    D: Storing empty MAR folders
+  correct_answer: B
+  explanation: Specialist techniques go beyond routine medicines support and require
+    specific training, competence assessment and clear delegation arrangements.
+- question: What is the best reason to record refusals clearly on the MAR or eMAR?
+  options:
+    A: So the record looks complete even if nothing happened
+    B: So other staff know what happened and any follow-up or escalation can be tracked
+    C: Because refusals count as administration
+    D: So the refusal can be hidden later
+  correct_answer: B
+  explanation: Clear refusal recording protects the person by showing what happened,
+    any known reason, and whether urgent follow-up was needed.
+- question: Why does the policy include the right to decline as one of the 6 rights?
+  options:
+    A: Because consent matters and people are not compelled to take medicine if they
+      have capacity
+    B: Because it saves staff time
+    C: Because all declined medicines can be ignored
+    D: Because pharmacists prefer fewer administrations
+  correct_answer: A
+  explanation: Medicines support must be person-centred and lawful. A person with
+    capacity has the right to make their own decision, including refusing treatment.
+- question: Which response best supports an open reporting culture after an error
+    or near miss?
+  options:
+    A: Hide it unless harm is obvious
+    B: Report promptly, document advice and share learning fairly
+    C: Blame the newest worker immediately
+    D: Wait for the next audit before mentioning it
+  correct_answer: B
+  explanation: Open reporting helps keep people safe, supports duty of candour and
+    allows services to identify root causes rather than simply blame individuals.
+- question: Which statement about covert medication plans is most accurate?
+  options:
+    A: One plan can cover all medicines permanently
+    B: Plans should be medicine-specific, reviewed regularly and time limited
+    C: Once started, covert medication should never be questioned
+    D: They do not need prescriber involvement
+  correct_answer: B
+  explanation: Covert medication decisions must be tightly controlled, specific to
+    the medicine and person, and reviewed because capacity and circumstances can change.
+compliance_notes:
+- Link local practice to the full medicines management suite, not this course alone.
+- Keep evidence of training, competency checks, MAR audits and incident learning.
+- Use local escalation routes for GP, pharmacy, safeguarding and emergency advice.
+handoff_prompt: Create a calm, professional clinical deck for adult social care staff.
+  Use clear icons for consent, MAR records, the 6 rights and incident escalation,
+  with minimal text per slide and supportive speaker visuals. Keep the tone practical
+  and reassuring rather than legalistic. Include simple flow diagrams for refusal,
+  errors and covert medication decision-making. Use UK terminology and show diverse
+  adults and care settings.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

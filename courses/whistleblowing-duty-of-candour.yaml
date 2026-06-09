@@ -1,0 +1,442 @@
+course_id: whistleblowing-duty-of-candour
+course_title: Whistleblowing and Duty of Candour
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 35
+source_policies:
+- policy_code: PM11
+  title: Raising Concerns, Freedom to Speak Up and Whistleblowing Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/human resources/miscellaneous/PM11
+    -Raising Concerns, Freedom to Speak Up and Whistleblowing Policy and Procedure.md
+- policy_code: AR38
+  title: Duty of Candour Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/administration/registration
+    and compliance/AR38-Duty of Candour Policy and Procedure.md
+learning_objectives:
+- Explain what whistleblowing means and why it matters in social care
+- Describe the protections available to whistleblowers under the Public Interest Disclosure
+  Act 1998
+- Know the steps for raising a concern internally and externally
+- Define the statutory duty of candour under Regulation 20
+- Identify what constitutes a notifiable safety incident
+- Understand the process for notifying the relevant person when things go wrong
+slides:
+- slide_number: 1
+  slide_title: Speaking Up and Being Open — Why It Matters
+  purpose: Introduce both topics and explain their importance for service user safety
+  key_points:
+  - Service user safety must come first at all times
+  - Whistleblowing means raising a genuine concern about wrongdoing or risk in the
+    workplace
+  - Duty of candour means being open and honest when things go wrong
+  - Both require a culture of transparency, openness and learning — not blame
+  speaker_notes: 'Set the tone by explaining that these two topics are two sides of
+    the same coin — speaking up when you see something wrong, and being open when
+    something goes wrong. Neither is about blame. Both are about protecting people
+    and improving care.
+
+    '
+  suggested_visual: Two connected circles — one labelled "Speak Up" with a megaphone
+    icon, one labelled "Be Open" with an open hand icon
+- slide_number: 2
+  slide_title: What Is Whistleblowing?
+  purpose: Define whistleblowing and distinguish it from complaints or grievances
+  key_points:
+  - Whistleblowing is reporting wrongdoing that affects others — it must be in the
+    public interest
+  - It is different from a personal grievance about your own employment
+  - 'Examples include: unsafe care, unsafe working conditions, fraud, bullying culture,
+    falsification of records, failure to investigate abuse'
+  - You can raise a concern even if you are not certain — reasonable belief is enough
+  speaker_notes: 'Clarify the difference between whistleblowing (public interest)
+    and a personal grievance (your own situation). If the concern is about you personally,
+    use the grievance procedure. Give practical examples relevant to care — missed
+    medication not being reported, timesheets being falsified, a colleague being rough
+    with service users.
+
+    '
+  suggested_visual: Venn diagram showing whistleblowing (public interest) vs grievance
+    (personal), with examples in each
+- slide_number: 3
+  slide_title: Your Legal Protection
+  purpose: Reassure staff that they are protected when raising genuine concerns
+  key_points:
+  - The Public Interest Disclosure Act 1998 (PIDA) protects workers who make qualifying
+    disclosures
+  - You cannot be dismissed, disciplined or subjected to any detriment for raising
+    a genuine concern
+  - Protection applies even if the concern turns out to be mistaken — as long as it
+    was genuine
+  - Anyone who retaliates against a whistleblower may face disciplinary action
+  speaker_notes: 'This is the most important reassurance to give. Staff often fear
+    losing their job or being bullied. Make clear that the law protects them, and
+    the organisation will not tolerate retaliation. Anonymous concerns are also accepted,
+    though they are harder to investigate.
+
+    '
+  suggested_visual: Shield icon protecting a person, with PIDA 1998 referenced and
+    key protections listed
+- slide_number: 4
+  slide_title: How to Raise a Concern — Step by Step
+  purpose: Give staff a clear escalation pathway
+  key_points:
+  - 'Step 1: Raise it with your line manager (verbally or in writing)'
+  - 'Step 2: If you cannot go to your line manager, escalate to the registered manager'
+  - 'Step 3: Contact the Freedom to Speak Up Guardian'
+  - 'Step 4: Report externally to the CQC, local authority, or police if internal
+    routes fail'
+  - Raise concerns as soon as they arise — do not wait
+  - You can bring a colleague or union representative to any meetings
+  speaker_notes: 'Walk through each step clearly. Emphasise that Step 1 is preferred
+    but not compulsory — if the concern involves the manager, skip straight to Step
+    2 or beyond. External reporting is a last resort but is always available. Signpost
+    to independent advice from Protect (formerly Public Concern at Work) and the NHS
+    Speak Up helpline.
+
+    '
+  suggested_visual: Vertical escalation ladder with four steps, each labelled with
+    the contact route
+- slide_number: 5
+  slide_title: What Is the Duty of Candour?
+  purpose: Define the statutory duty of candour under Regulation 20
+  key_points:
+  - CQC Regulation 20 requires providers to be open and transparent when things go
+    wrong
+  - There are two types — statutory duty (applies to registered providers) and professional
+    duty (applies to individual registrants like nurses)
+  - The duty applies when a notifiable safety incident occurs
+  - Being candid is not an admission of liability — it is a legal requirement
+  speaker_notes: 'Explain that duty of candour is about honesty, not blame. When something
+    unexpected happens and a person is harmed, the provider must tell them what happened,
+    apologise, and investigate. An apology is an expression of regret for the harm
+    caused — it is not saying "it was our fault."
+
+    '
+  suggested_visual: Open book icon with the words "Openness, Honesty, Transparency"
+    and Regulation 20 referenced
+- slide_number: 6
+  slide_title: What Is a Notifiable Safety Incident?
+  purpose: Define the three criteria that trigger the duty of candour
+  key_points:
+  - 'Three criteria must ALL be met:'
+  - 1. The incident was unintended or unexpected
+  - 2. It occurred during the provision of a regulated activity
+  - 3. In the reasonable opinion of a healthcare professional, it has resulted in
+    — or might result in — death, severe or moderate harm
+  - If any criterion is not met, it is not a notifiable safety incident — but the
+    overarching duty to be open still applies
+  speaker_notes: 'Use the three-question test: Was it unexpected? Did it happen during
+    care? Did it cause (or might it cause) death or significant harm? If yes to all
+    three, Regulation 20 is triggered. If not, normal incident reporting still applies
+    — but the culture of openness should be the same.
+
+    '
+  suggested_visual: Three-question flowchart with Yes/No branches leading to "Regulation
+    20 triggered" or "Normal incident reporting"
+- slide_number: 7
+  slide_title: What Happens When the Duty Is Triggered
+  purpose: Outline the notification process step by step
+  key_points:
+  - 'Step 1: Notify the relevant person in person as soon as possible'
+  - 'Step 2: Give a factual account of what happened, an apology, and details of next
+    steps'
+  - 'Step 3: Follow up with a written notification containing the same information'
+  - 'Step 4: Share the results of any investigation and a further apology'
+  - Provide reasonable support — interpreters, advocates, accessible formats
+  - Record all communications and keep them securely
+  speaker_notes: 'Walk through each step. The relevant person is usually the service
+    user, but if they have died or lack capacity, it may be someone acting lawfully
+    on their behalf. Emphasise that reasonable support means making sure the person
+    understands what they are being told — this may require adjustments.
+
+    '
+  suggested_visual: 'Four-step process diagram with icons: face-to-face notification
+    → written follow-up → investigation → final report'
+- slide_number: 8
+  slide_title: Everyone's Responsibility
+  purpose: Reinforce that all staff have a role in both whistleblowing and duty of
+    candour
+  key_points:
+  - All staff must report incidents regardless of whether they trigger the duty of
+    candour
+  - If someone tries to stop you reporting, that is bullying — report it immediately
+  - 'Staff will never be disciplined for: raising a genuine concern, or reporting
+    an incident'
+  - If you are unsure whether something is reportable, report it anyway
+  - The organisation has a duty to investigate and learn from every incident
+  speaker_notes: 'Bring the two themes together. Speaking up and being open are not
+    separate obligations — they are part of the same culture. Staff should feel confident
+    that their organisation supports them to do the right thing. If they do not feel
+    that confidence, external routes are always available.
+
+    '
+  suggested_visual: Circle of staff icons surrounding a central "report and learn"
+    cycle
+- slide_number: 9
+  slide_title: Where to Get Help and Advice
+  purpose: Provide practical signposting for staff who need support
+  key_points:
+  - 'Internal: line manager, registered manager, Freedom to Speak Up Guardian'
+  - 'External: CQC, local authority safeguarding team, police'
+  - 'Independent advice: Protect charity (formerly Public Concern at Work), NHS Speak
+    Up helpline'
+  - You can raise a concern anonymously if you prefer
+  - Keep a record of what you reported, when, and to whom
+  speaker_notes: 'End with a practical reference slide. Encourage learners to save
+    or note these contact details. Stress that independent advice is free, confidential
+    and available to anyone — you do not have to go through your employer first.
+
+    '
+  suggested_visual: Contact card layout with internal, external and independent advice
+    routes clearly separated
+- slide_number: 10
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - If you see something wrong, speak up — you are protected by law
+  - If something goes wrong, be open — tell the person, apologise and investigate
+  - Use the step-by-step escalation pathway — start internal, go external if needed
+  - A notifiable safety incident triggers Regulation 20 — notify, apologise, follow
+    up, learn
+  - The goal is not blame — it is learning, improving and keeping people safe
+  speaker_notes: 'Recap the key learning points. Encourage a culture where speaking
+    up is normal, not exceptional. Remind learners that the best organisations are
+    not those where nothing goes wrong — they are those that respond honestly and
+    learn when it does.
+
+    '
+  suggested_visual: Two-panel summary — left panel "Speak Up" key points, right panel
+    "Be Open" key points
+quiz_questions:
+- question: What is the main difference between whistleblowing and a personal grievance?
+  options:
+    A: Whistleblowing is anonymous; a grievance is not
+    B: Whistleblowing concerns wrongdoing in the public interest; a grievance concerns
+      your own employment
+    C: Whistleblowing is only for serious criminal matters; a grievance covers everything
+      else
+    D: There is no difference — they are the same thing
+  correct_answer: B
+  explanation: Whistleblowing relates to wrongdoing that affects others and is in
+    the public interest. A grievance is about your own personal employment situation.
+    Different procedures apply to each.
+- question: 'Under the Public Interest Disclosure Act 1998, a whistleblower is protected:'
+  options:
+    A: Only if their concern turns out to be correct
+    B: Only if they raise the concern anonymously
+    C: If they have a reasonable belief that the concern is genuine, even if it turns
+      out to be mistaken
+    D: Only if they raise the concern with the CQC
+  correct_answer: C
+  explanation: PIDA protects workers who raise genuine concerns in good faith. The
+    concern does not have to be proven correct — what matters is that the person reasonably
+    believed it to be true at the time.
+- question: A notifiable safety incident under Regulation 20 must meet which three
+    criteria?
+  options:
+    A: It was intentional, occurred outside working hours, and caused minor harm
+    B: It was unintended or unexpected, occurred during a regulated activity, and
+      resulted in or might result in death, severe or moderate harm
+    C: It involved a staff member, was reported to the police, and caused financial
+      loss
+    D: It was witnessed by two or more people, documented within 24 hours, and caused
+      temporary discomfort
+  correct_answer: B
+  explanation: 'All three criteria must be met: the incident was unintended or unexpected,
+    it occurred during the provision of a regulated activity, and it has resulted
+    in — or might result in — death, severe or moderate harm.'
+- question: 'When notifying a service user under the duty of candour, you must include:'
+  options:
+    A: A factual account of the incident, an apology, and details of next steps
+    B: The names of all staff involved and a full investigation report
+    C: A financial compensation offer
+    D: Only a verbal summary — written notification is optional
+  correct_answer: A
+  explanation: Regulation 20 requires a factual account of the incident, an apology
+    (which is not an admission of liability), and information about what will happen
+    next. Written notification must follow the in-person notification.
+- question: If your line manager does not act on a concern you have raised, what should
+    you do?
+  options:
+    A: Accept their decision and move on
+    B: Post about it on social media to raise awareness
+    C: Escalate to the registered manager, Freedom to Speak Up Guardian, or report
+      externally to the CQC
+    D: Wait and raise it again at your next appraisal
+  correct_answer: C
+  explanation: 'If your line manager does not act, you should escalate using the step-by-step
+    pathway: registered manager, Freedom to Speak Up Guardian, and then external routes
+    such as the CQC. Do not wait or use informal channels.'
+- question: What is whistleblowing?
+  options:
+    A: Raising a genuine concern about wrongdoing or risk in the workplace that is
+      in the public interest
+    B: Telling friends outside work about minor disagreements
+    C: Complaining about your own holiday entitlement
+    D: Posting concerns online instead of using formal routes
+  correct_answer: A
+  explanation: The course defines whistleblowing as reporting wrongdoing or risk that
+    affects others and is in the public interest, rather than a personal employment
+    dispute.
+- question: Which of the following would usually be a whistleblowing concern rather
+    than a personal grievance?
+  options:
+    A: You disagree with your annual leave allocation
+    B: You are unhappy with your shift pattern
+    C: You suspect records are being falsified to hide missed care
+    D: You want to challenge your appraisal outcome
+  correct_answer: C
+  explanation: Falsifying records can put service users at risk and is a public interest
+    concern, so it fits the whistleblowing route rather than a personal grievance
+    process.
+- question: Why are staff encouraged to raise concerns even if they are not certain?
+  options:
+    A: Because evidence is never needed in care
+    B: Because reasonable belief is enough to trigger a concern
+    C: Because managers prefer rumours to written reports
+    D: Because all concerns must go straight to the police
+  correct_answer: B
+  explanation: A person does not need proof before speaking up. A genuine concern
+    based on reasonable belief is enough to raise through whistleblowing channels.
+- question: What protection should a worker expect after making a genuine protected
+    disclosure?
+  options:
+    A: Freedom from dismissal, bullying or other detriment for speaking up
+    B: A guarantee that the concern will stay anonymous forever
+    C: Automatic legal action against the employer
+    D: Exemption from supervision and appraisal
+  correct_answer: A
+  explanation: PIDA protects workers from retaliation such as dismissal, disciplinary
+    action or other detriment when they raise qualifying concerns properly.
+- question: If the concern involves your line manager, what is the most appropriate
+    next step?
+  options:
+    A: Say nothing unless another colleague agrees with you
+    B: Go straight to social media
+    C: Use another route such as the registered manager or Freedom to Speak Up Guardian
+    D: Wait for the manager to leave the organisation
+  correct_answer: C
+  explanation: The escalation pathway is flexible. If the concern involves the line
+    manager, staff should use another internal route rather than staying silent.
+- question: What is the statutory duty of candour mainly about?
+  options:
+    A: Keeping incident investigations confidential from service users
+    B: Being open and transparent with people when care has gone wrong
+    C: Avoiding written records after an incident
+    D: Only notifying the CQC after a complaint
+  correct_answer: B
+  explanation: Regulation 20 requires providers to be open and honest when a notifiable
+    safety incident occurs, including telling the relevant person what happened and
+    apologising.
+- question: Which statement about an apology under duty of candour is correct?
+  options:
+    A: An apology is an admission of legal liability
+    B: An apology should be avoided until blame is confirmed
+    C: An apology is required and is not the same as admitting liability
+    D: Only a solicitor may give an apology
+  correct_answer: C
+  explanation: The course explains that apologising is a legal and ethical requirement
+    when duty of candour is triggered. It expresses regret and openness, not necessarily
+    legal fault.
+- question: Who is the relevant person for a duty of candour notification?
+  options:
+    A: Always the CQC inspector
+    B: Usually the service user, or if appropriate someone lawfully acting on their
+      behalf
+    C: Only the staff member who witnessed the incident
+    D: Any relative who lives closest
+  correct_answer: B
+  explanation: The relevant person is normally the service user. If they have died
+    or lack capacity, it may be someone lawfully acting on their behalf.
+- question: What should follow the initial face-to-face duty of candour notification?
+  options:
+    A: No further action unless the family asks questions
+    B: A written follow-up containing the same core information
+    C: A disciplinary hearing for the staff member
+    D: A media statement
+  correct_answer: B
+  explanation: The provider must follow the initial notification with written confirmation
+    covering what happened, the apology and the next steps.
+- question: If an incident does not meet all three criteria for a notifiable safety
+    incident, what should happen?
+  options:
+    A: Nothing needs to be recorded
+    B: The concern should still be reported and managed openly through normal incident
+      processes
+    C: The duty of candour prevents any discussion
+    D: The police must automatically take over
+  correct_answer: B
+  explanation: Even where Regulation 20 is not triggered, the organisation should
+    still report, review and respond openly to incidents.
+- question: Which external bodies are named in the course as routes for escalating
+    serious concerns?
+  options:
+    A: HMRC and DVLA
+    B: CQC, local authority and police
+    C: Companies House and ICO only
+    D: The local newspaper and social media
+  correct_answer: B
+  explanation: The course lists external escalation routes including the CQC, local
+    authority and police where appropriate.
+- question: Why is keeping a record of what you reported, when and to whom helpful?
+  options:
+    A: It supports clarity, follow-up and accountability
+    B: It means the organisation must agree with you
+    C: It guarantees anonymity
+    D: It replaces the need for investigation
+  correct_answer: A
+  explanation: Keeping a clear record helps show what concern was raised, through
+    which channel and when, which supports proper follow-up.
+- question: What should you do if someone tries to stop you reporting an incident
+    or concern?
+  options:
+    A: Assume they know better and let it go
+    B: Treat it as bullying or poor practice and report it
+    C: Only mention it if there is a serious injury
+    D: Wait until your next supervision session
+  correct_answer: B
+  explanation: The course is clear that attempts to stop proper reporting are unacceptable
+    and should themselves be reported.
+- question: Which statement best reflects the culture behind whistleblowing and candour?
+  options:
+    A: The aim is to blame individuals quickly
+    B: Concerns should stay internal even if people remain at risk
+    C: The aim is transparency, learning and keeping people safe
+    D: Only senior staff need to understand these duties
+  correct_answer: C
+  explanation: Both topics are about openness, learning and protecting service users,
+    not blame or secrecy.
+- question: What is the safest approach if you are unsure whether something is reportable?
+  options:
+    A: Keep quiet until you have full proof
+    B: Report it and seek advice
+    C: Ask colleagues informally and take no further action
+    D: Wait to see whether anyone else notices
+  correct_answer: B
+  explanation: The course advises staff to report concerns even when unsure. It is
+    safer to raise and review a concern than to leave people exposed to risk.
+compliance_notes:
+- Meets CQC Regulation 20 — Duty of candour
+- Aligns with the Public Interest Disclosure Act 1998 for whistleblower protections
+- Supports CQC quality statements on learning culture (QSS1), safeguarding (QSS3),
+  and governance (QSW1)
+- References the Criminal Justice and Courts Act 2015 regarding ill-treatment and
+  wilful neglect
+handoff_prompt: 'Create a professional e-learning slide deck for "Whistleblowing and
+  Duty of Candour" aimed at adult social care staff.
+
+  The course has 10 slides covering: why speaking up and being open matter, what whistleblowing
+  is, legal protections, how to raise a concern step by step, what duty of candour
+  is, notifiable safety incidents, the notification process, everyone''s responsibility,
+  where to get help, and a summary. Use megaphone/open-hand iconography and clear
+  step-by-step diagrams. Keep text concise with bullet points. Use a confident, professional
+  colour scheme.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

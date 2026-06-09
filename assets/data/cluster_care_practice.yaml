@@ -1,0 +1,1889 @@
+course_id: dementia-awareness
+course_title: Dementia Awareness in Adult Social Care
+category: specialist
+level: induction
+audience: Care workers supporting people with dementia or cognitive change
+duration_minutes: 50
+source_policies:
+- policy_code: CC41
+  title: Dementia Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC41-Dementia Policy and Procedure.md
+learning_objectives:
+- Understand what dementia is and how it affects people
+- Recognise early signs and support early diagnosis
+- Communicate effectively with people living with dementia
+- Provide person-centred care that respects dignity and independence
+- Support behavioural expressions of emotion rather than manage behaviour
+- Understand capacity and consent in dementia care
+- Support family carers and recognise their needs
+- Recognise when specialist support is needed
+slides:
+- slide_number: 1
+  slide_title: Understanding Dementia
+  purpose: Define dementia and challenge common misconceptions
+  key_points:
+  - Dementia is not a normal part of aging
+  - It describes a set of symptoms – memory loss, thinking problems, personality changes
+  - Caused by diseases damaging the brain (Alzheimer's most common, but not only one)
+  - Progressive – symptoms worsen over time
+  - Each person experiences dementia differently
+  - It is not about behaviour to manage – it's about needs to understand
+  - With support, people with dementia can live well
+  speaker_notes: Start by asking what learners already know about dementia – this
+    surfaces misconceptions. Explain that forgetting where you put your keys is normal
+    aging; forgetting you had a conversation hours ago is not. Dementia affects thinking,
+    memory, language, spatial awareness. Emphasise that people with dementia retain
+    personhood and deserve dignity and respect throughout. The disease progresses
+    but with good care, quality of life can be maintained.
+  suggested_visual: Timeline showing normal aging (occasional memory lapses) versus
+    dementia progression (increasing cognitive decline) across months/years
+- slide_number: 2
+  slide_title: Early Signs and Diagnosis
+  purpose: Help care workers recognise early signs
+  key_points:
+  - Memory lapses – forgetting recent events, repetition
+  - Mood or personality changes – uncharacteristic behaviour
+  - Difficulty with familiar tasks – cooking, paying bills
+  - Getting lost in familiar places
+  - Problems with language – struggling for words, speech becomes repetitive
+  - Changes in sleep patterns, appetite, interests
+  - Difficulty with time – not knowing day/date
+  - Early diagnosis allows access to treatment and support
+  speaker_notes: Emphasise that these early signs develop slowly, over months. A person
+    with dementia may seem perfectly fine in conversation until you realise they're
+    repeating the same question they asked 10 minutes ago. Family members often notice
+    changes first. Care workers who see service users regularly may be the first to
+    notice decline. Early referral to GP for assessment allows earlier diagnosis and
+    access to treatments, support groups, information and planning for the future.
+  suggested_visual: Timeline showing early, middle and late stage symptoms, with examples
+    of changes in memory, communication, behaviour at each stage
+- slide_number: 3
+  slide_title: Communication with People Living with Dementia
+  purpose: Provide practical communication strategies
+  key_points:
+  - Allow time – give processing time, don't rush
+  - Speak clearly and simply – short sentences, one idea at a time
+  - Use familiar words – avoid jargon
+  - Face the person – maintain eye contact when possible
+  - Use gentle tone and positive expressions
+  - Avoid contradicting or correcting – redirect instead
+  - Use life history and personal knowledge – create talking points
+  - Listen for meaning behind words – what feeling are they expressing?
+  - Be patient – if they repeat, answer as if first time
+  - Use visual aids, pictures, written words if helpful
+  speaker_notes: 'Demonstrate good and poor communication with examples. Poor: "Do
+    you want tea or coffee?" – too much choice, person becomes confused. Good: "I''ve
+    made you a cup of tea." – clear, simple. Poor: Correcting someone who says it''s
+    1950 – causes distress. Good: "I can see you''re thinking about your earlier life.
+    Tell me what you remember." – validates and diverts. Emphasise that communication
+    is two-way – we need to understand them, and they need to understand us.'
+  suggested_visual: Comparison of communication dos and don'ts with speech bubbles
+    and body language showing patient, respectful engagement
+- slide_number: 4
+  slide_title: Person-Centred Care
+  purpose: Shift from task-focused to person-focused care
+  key_points:
+  - See the person, not the dementia
+  - Use life history – understand their background, values, preferences
+  - Treat them as individuals with their own preferences
+  - Promote independence and choice wherever possible
+  - Maintain relationships with family, friends, significant others
+  - Care is delivered from their perspective, not ours
+  - Involve them in decisions about their care
+  - Support their interests, hobbies and meaningful activities
+  - Maintain dignity and respect at all times
+  speaker_notes: Contrast task-focused care ("wash them, feed them, put them to bed")
+    with person-focused care ("Mr Jones loves gardening; let's talk about his garden
+    while helping with personal care"; "Mrs Smith prefers tea and toast for breakfast").
+    Person-centred care is more fulfilling for both worker and service user. It recognises
+    the person's life experience and values. Care Plans should include life history
+    information that helps workers understand and connect with the person.
+  suggested_visual: Split-screen showing rushed, impersonal care versus engaged, person-centred
+    care with the same service user
+- slide_number: 5
+  slide_title: Behaviour – Expression of Emotion, Not Misbehaviour
+  purpose: Reframe challenging behaviour as communication of needs
+  key_points:
+  - All behaviour is a reaction to a feeling
+  - Aggressive or agitated behaviour signals distress, not malice
+  - Common triggers – pain, confusion, frustration, fear, feeling rushed
+  - Prevention is better than responding to behaviour
+  - Understand triggers and adjust the approach
+  - Calm environment, clear communication, allowing time all help
+  - Rule out pain, infection, medication effects before assuming dementia-related
+  - Support the emotion – don't dismiss or argue
+  - Medications (antipsychotics) should be last resort, not first response
+  speaker_notes: 'Give examples: repetitive calling out may mean pain or loneliness;
+    refusal to wash may mean fear of falling or invasion of privacy; wandering may
+    mean looking for someone or something. Ask "What is this person trying to tell
+    me?" rather than "How do I stop this behaviour?" Understanding the root cause
+    allows meaningful response. Some behaviours increase because of how we respond
+    – arguing or becoming frustrated makes things worse. Calm, patient responses often
+    calm the person.'
+  suggested_visual: Infographic showing common challenging behaviours and possible
+    underlying causes (pain, fear, confusion, loneliness) with suggested responses
+- slide_number: 6
+  slide_title: Capacity, Consent and Choice
+  purpose: Apply Mental Capacity Act principles
+  key_points:
+  - Assume everyone has capacity until proven otherwise
+  - Capacity can fluctuate day to day, even hour to hour
+  - Give information simply and check understanding
+  - Allow time to decide
+  - Support decision-making – don't make decisions for them
+  - Where capacity is lacking, decisions made in best interests
+  - Involve family and advocates in best interest decisions
+  - Document decisions and reasoning
+  - Support as much independence and choice as possible
+  speaker_notes: Explain that having dementia doesn't automatically mean lacking capacity.
+    A person in early dementia may retain capacity to make many decisions. Capacity
+    is decision-specific – someone may have capacity about where to live but lack
+    capacity about medication. Explain best interest decision-making – if someone
+    can't decide, we work out what they would have wanted (their values, preferences)
+    and choose what's best for them. Involve family in this process where possible.
+  suggested_visual: Decision tree showing capacity assessment – can they understand
+    information, retain it, weigh it, communicate a decision? – with examples
+- slide_number: 7
+  slide_title: Memory, Validation and Therapeutic Fibbing
+  purpose: Guide ethical responses to memory difficulties
+  key_points:
+  - Memory loss causes distress to the person with dementia
+  - Correcting them ("No, your mum died 20 years ago") increases distress
+  - Validation approach – meet them in their reality, be gentle
+  - Distraction – redirect attention to something else
+  - Reminiscence – use past memories positively
+  - Truthfulness is important, but not at the cost of distress
+  - Know when to gently correct (medication timing, safety) and when to validate
+  - Memory boxes, photo albums support orientation and conversation
+  - Professional judgment – context matters
+  speaker_notes: 'Give example: A person with dementia asks where their deceased parent
+    is. Harsh truth ("Your mother is dead") causes repeated grief. Validation approach
+    ("You''re missing your mum; tell me about her") honours their feeling and opens
+    conversation. Another example: If someone says it''s 1950 and time to go to school,
+    gentle distraction ("We can do that later; let''s have some breakfast now") is
+    kinder than arguing. However, medication times and safety risks must be addressed
+    clearly. Professional judgment is needed.'
+  suggested_visual: Comparison of responses to memory-loss situations – contrasting
+    distressing correction with gentle validation and distraction
+- slide_number: 8
+  slide_title: Supporting Activities and Engagement
+  purpose: Promote meaningful activity and mental wellbeing
+  key_points:
+  - Activity and social engagement maintain quality of life
+  - Tailor activities to abilities and interests
+  - Simple activities are often best – gardening, cooking, music, crafts
+  - Reminiscence activities use past memories positively
+  - Group activities provide social connection
+  - Even in advanced dementia, engagement is possible
+  - Sensory activities – music, touch, aromatherapy
+  - Avoid boredom and withdrawal which worsens mood
+  - Balance structured activity with quiet time
+  - Family can participate in activities
+  speaker_notes: Emphasise that care isn't just about meeting physical needs. Meaningful
+    activity is part of quality of life. Even if someone can't remember what they
+    did, they remember how it made them feel. A sing-along, a walk in the garden,
+    helping with a simple task – these provide engagement and purpose. For advanced
+    dementia, sensory activities matter – music, touch, familiar smells can bring
+    pleasure even when cognition is severely impaired.
+  suggested_visual: Photo collage showing diverse activities for people with dementia
+    – gardening, music, cooking, crafts, reminiscence activities
+- slide_number: 9
+  slide_title: Supporting Family Carers
+  purpose: Recognise family carers' needs and provide support
+  key_points:
+  - Family carers are often stressed, grieving, exhausted
+  - They need information, support and someone to listen
+  - Encourage them to access respite care and support groups
+  - Include them in care planning
+  - Recognise that they may need support to discuss end-of-life issues
+  - Provide resources and signpost to services like Alzheimer's Society
+  - Acknowledge the changes in relationship – loss of the person as they were
+  - Your support to the service user also supports the family
+  - Carers' needs are important too
+  speaker_notes: Explain that caring for someone with dementia is emotionally demanding.
+    The person changes – they may not recognise family, personalities change, it's
+    grief while the person is still alive. Family carers may feel anger, guilt, sadness.
+    Care workers who are respectful and compassionate toward the service user provide
+    reassurance to families. A simple "Your mum had a nice day with us" can mean a
+    lot. Signpost families to support services, carer assessments, respite care options.
+  suggested_visual: Images showing family carer support – someone talking to a professional,
+    attending a support group, having respite time – with information about services
+- slide_number: 10
+  slide_title: Recognising Changes and Seeking Help
+  purpose: Know when to refer for specialist support
+  key_points:
+  - Monitor for signs of change – increases in confusion, new behaviours
+  - Some changes might be due to treatable causes – infection, medication, pain
+  - Report changes to GP or care manager promptly
+  - Speech and Language Therapy if swallowing difficulties develop
+  - Occupational Therapy for environmental adaptations
+  - Physiotherapy if mobility changes
+  - Mental health services if depression or anxiety develops
+  - Palliative care involvement as condition advances
+  - Specialist dementia services available (memory clinics, dementia teams)
+  speaker_notes: Emphasise that dementia is progressive, but changes must be assessed.
+    A sudden change may indicate infection, medication side effect or other treatable
+    cause. A gradual worsening is expected dementia progression. Report changes promptly.
+    Explain that various professionals contribute – occupational therapists suggest
+    grab rails or accessible furniture; physiotherapists address mobility; speech
+    therapists support swallowing; mental health professionals help with depression
+    or anxiety that often accompany dementia.
+  suggested_visual: Network diagram showing different professionals who support people
+    with dementia – GP, OT, SALT, physio, mental health services, specialist dementia
+    services
+- slide_number: 11
+  slide_title: Dementia-Friendly Environments
+  purpose: Adapt physical environment to support people with dementia
+  key_points:
+  - Clear visual cues – large clocks, calendars, signs on doors
+  - Good lighting – reduces shadows and confusion
+  - Reduce noise and clutter – calming environment
+  - Safety considerations – remove tripping hazards, secure doors if wandering risk
+  - Familiar items – photos, objects from past reduce disorientation
+  - Colour contrasts help – dark toilet seat on light bathroom suite
+  - Easy-to-access toilets – signage, colour coding
+  - Consistent layout – changes confuse people
+  - Memory boxes and photos support orientation
+  speaker_notes: Explain that environment affects behaviour and mood. A calm, clear
+    environment reduces agitation and confusion. If someone with dementia can't find
+    the toilet, they become frustrated and agitated – a clearly marked, contrasting
+    toilet seat helps. Familiar objects remind people of identity and home. Changes
+    to layout disorientate people. Simple environmental adjustments can make a big
+    difference to independence and safety without restrictive measures.
+  suggested_visual: Images comparing non-dementia-friendly (cluttered, poor lighting,
+    unmarked doors) with dementia-friendly (clear signage, good lighting, contrasting
+    colours, familiar objects) environments
+- slide_number: 12
+  slide_title: Providing Care with Compassion
+  purpose: Inspire commitment to person-centred dementia care
+  key_points:
+  - People with dementia deserve dignity, respect and kindness
+  - Dementia is not their fault or ours – it's a disease
+  - With understanding, patience and compassion, quality of life is possible
+  - Each day is an opportunity to make a positive difference
+  - Care work with people with dementia is challenging but deeply meaningful
+  - Your support matters – it impacts their wellbeing and that of their families
+  - Ongoing learning keeps skills current as understanding of dementia evolves
+  - Dementia awareness benefits all vulnerable people, not just those diagnosed
+  speaker_notes: Wrap up with an inspiring message. Remind learners that behind every
+    diagnosis is a person with a life history, preferences, and feelings. The skills
+    taught in this course – patience, compassion, person-centred thinking – make real
+    differences. Acknowledge that dementia care can be challenging, but the rewards
+    of seeing someone respond positively, of maintaining their dignity and quality
+    of life, are profound. Encourage continued learning and reflection.
+  suggested_visual: Positive image of a care worker engaged warmly with a service
+    user with dementia, perhaps sharing a moment of laughter or connection
+quiz_questions:
+- question: What is the first thing to consider if a person with dementia shows a
+    sudden change in behaviour?
+  options:
+    A: Assume it is dementia-related and increase sedating medication
+    B: Rule out treatable causes like pain, infection or medication side effects
+    C: Increase activity to distract from the behaviour
+    D: Assume they are being difficult and apply behaviour management
+  correct_answer: B
+  explanation: Sudden changes in behaviour, confusion or mood often indicate treatable
+    medical problems rather than dementia progression and should be reported.
+- question: How should a care worker respond to a person with dementia who keeps repeating
+    the same question?
+  options:
+    A: Tell them they just asked that question
+    B: Become irritated and avoid answering
+    C: Answer as if they have asked for the first time, patiently
+    D: Suggest they write it down to remember
+  correct_answer: C
+  explanation: Repetition usually reflects anxiety or memory loss, so patient reassurance
+    is more supportive than correction.
+- question: A service user with dementia asks “Where is my mother?” knowing she died
+    30 years ago. What is the most compassionate response?
+  options:
+    A: “Your mother died 30 years ago, you need to remember that”
+    B: “You’re safe here; let’s talk about your mother and what you remember about
+      her”
+    C: “Your mother is coming to visit later”
+    D: “Don’t worry about that, let’s talk about something else”
+  correct_answer: B
+  explanation: Validation acknowledges the person’s feelings and reduces distress
+    without making false promises.
+- question: In person-centred dementia care, what is the main goal?
+  options:
+    A: Manage behaviour effectively
+    B: Cure the dementia
+    C: Maintain quality of life, dignity and engagement based on the person’s values
+      and preferences
+    D: Keep the person as quiet and compliant as possible
+  correct_answer: C
+  explanation: Person-centred care focuses on wellbeing, identity and meaningful support
+    rather than control.
+- question: What should a care worker do if they notice a service user with dementia
+    has become increasingly confused and withdrawn?
+  options:
+    A: Assume it is normal dementia progression
+    B: Increase medication
+    C: Report the changes promptly so assessment can be arranged
+    D: Give them more activity to snap out of it
+  correct_answer: C
+  explanation: Changes in presentation should be reported because they may reflect
+    a treatable cause or changing care need.
+- question: Which statement about dementia is correct?
+  options:
+    A: Dementia is a normal part of ageing
+    B: Dementia describes symptoms caused by diseases affecting the brain
+    C: Everyone with dementia has identical symptoms
+    D: Dementia only affects memory and nothing else
+  correct_answer: B
+  explanation: Dementia is a syndrome caused by brain disease and can affect memory,
+    language, thinking, mood and behaviour.
+- question: Why can early recognition of dementia symptoms matter?
+  options:
+    A: It allows earlier diagnosis, support and planning
+    B: It guarantees a cure
+    C: It removes the need for family involvement
+    D: It means care workers can diagnose the condition themselves
+  correct_answer: A
+  explanation: Early recognition supports referral for assessment and access to treatment,
+    advice and future planning.
+- question: Which communication approach is most helpful for a person living with
+    dementia?
+  options:
+    A: Long explanations with several choices at once
+    B: Short, clear sentences with time to respond
+    C: Correcting every mistake immediately
+    D: Speaking about them as if they are not there
+  correct_answer: B
+  explanation: Simple language and processing time reduce confusion and support understanding.
+- question: What does “see the person, not the dementia” mean in practice?
+  options:
+    A: Ignore the diagnosis entirely
+    B: Use life history, preferences and values to shape support
+    C: Treat everyone with dementia the same way
+    D: Focus only on completing tasks quickly
+  correct_answer: B
+  explanation: Person-centred care is based on the individual’s identity, background
+    and preferences.
+- question: A person with dementia refuses personal care and appears distressed. What
+    is the best first response?
+  options:
+    A: Force the task to keep the schedule
+    B: Pause and consider whether fear, pain or confusion may be causing the distress
+    C: Immediately label the behaviour as aggression
+    D: Tell them they are being unreasonable
+  correct_answer: B
+  explanation: Behaviour is often communication of an unmet need or emotional response,
+    not deliberate misbehaviour.
+- question: Which statement reflects the Mental Capacity Act approach in dementia
+    care?
+  options:
+    A: Anyone with dementia automatically lacks capacity
+    B: Capacity should be assumed unless it is shown otherwise
+    C: Family members always decide instead
+    D: Best interest decisions are never documented
+  correct_answer: B
+  explanation: A diagnosis of dementia does not remove the presumption of capacity;
+    decisions must be assessed individually.
+- question: Why might capacity need to be reviewed over time for someone with dementia?
+  options:
+    A: Because capacity can fluctuate and is decision-specific
+    B: Because one assessment applies forever
+    C: Because staff should avoid supporting decisions
+    D: Because only hospital staff can discuss capacity
+  correct_answer: A
+  explanation: People may be able to make some decisions and not others, and this
+    can change over time.
+- question: What is validation in dementia care?
+  options:
+    A: Arguing until the person accepts current reality
+    B: Acknowledging the feeling behind what the person is saying
+    C: Promising anything to calm them down
+    D: Testing their memory with repeated questions
+  correct_answer: B
+  explanation: Validation meets the person’s emotional reality and can reduce distress
+    more effectively than contradiction.
+- question: Which activity is most likely to support quality of life for a person
+    with dementia?
+  options:
+    A: Meaningful activity linked to their interests and abilities
+    B: Leaving them alone all day to avoid overstimulation
+    C: Only giving passive television viewing
+    D: Removing all social contact
+  correct_answer: A
+  explanation: Meaningful, tailored activity supports engagement, identity and wellbeing.
+- question: Why are family carers important in dementia support?
+  options:
+    A: They often hold valuable knowledge and may need support themselves
+    B: They should be excluded from planning
+    C: They replace all professional input
+    D: Their stress is not relevant to care
+  correct_answer: A
+  explanation: Family carers often know the person well and may also need information,
+    reassurance and respite.
+- question: What should a care worker do if a person with dementia develops swallowing
+    difficulties?
+  options:
+    A: Ignore it because it is expected
+    B: Report it so appropriate specialist support can be considered
+    C: Only offer dry foods
+    D: Assume the person is refusing to eat on purpose
+  correct_answer: B
+  explanation: Changes such as swallowing difficulties may need assessment by relevant
+    professionals such as speech and language therapy.
+- question: Which environmental change is most likely to help someone with dementia?
+  options:
+    A: Clear signs, good lighting and reduced clutter
+    B: Frequent furniture rearrangement
+    C: Dark confusing hallways
+    D: Removing all familiar personal items
+  correct_answer: A
+  explanation: Dementia-friendly environments use clarity, familiarity and reduced
+    confusion to support independence.
+- question: Why can correcting a person harshly about a false memory be harmful?
+  options:
+    A: It can trigger fresh distress and damage trust
+    B: It strengthens orientation immediately
+    C: It improves communication every time
+    D: It is required by policy
+  correct_answer: A
+  explanation: Repeatedly forcing reality on someone with dementia can cause unnecessary
+    grief, fear or frustration.
+- question: What is the best reason to document best interest decisions carefully?
+  options:
+    A: To show the reasoning, who was involved and how the person’s rights were considered
+    B: To avoid involving the person at all
+    C: To make future decisions automatic forever
+    D: To replace care planning
+  correct_answer: A
+  explanation: Clear documentation supports lawful, person-centred decision-making
+    when capacity is lacking.
+- question: Which statement best sums up compassionate dementia care?
+  options:
+    A: Patience, dignity and understanding make a real difference to quality of life
+    B: Strict correction is the main communication tool
+    C: Medication is the first answer to distress
+    D: Task completion matters more than relationships
+  correct_answer: A
+  explanation: Compassionate, person-centred practice helps people with dementia live
+    with greater comfort, dignity and connection.
+compliance_notes:
+- Aligns with NICE guidance (NG97) on dementia assessment, management and support
+- Supports Mental Capacity Act 2005 implementation in dementia care
+- Meets CQC standards for person-centred, compassionate care
+- Reflects Skills for Care dementia training framework
+handoff_prompt: 'Create an engaging e-learning module on dementia awareness for care
+  workers. Include:
+
+  - Video interviews with people living with dementia and their family carers describing
+  their experiences and perspectives
+
+  - Animations showing typical dementia progression – changes in memory, language,
+  behaviour across stages
+
+  - Interactive scenarios where learners identify early signs of dementia and decide
+  whether to refer to GP
+
+  - Communication demonstrations showing effective (patient, simple, validating) versus
+  ineffective (rushed, correcting, dismissive) approaches
+
+  - Visual guide to person-centred care – life history gathering, meaningful activity
+  examples
+
+  - Infographics on common challenging behaviours and their underlying causes (not
+  assumptions)
+
+  - Interactive environment assessment tool – learners spot hazards and improvements
+  in dementia-friendly design
+
+  - Case studies of people with dementia whose quality of life improved with person-centred
+  approaches
+
+  - Resources for family carers – support services, respite care options, Alzheimer''s
+  Society information
+
+  - Use warm, respectful imagery honouring the dignity of people with dementia
+
+  - British terminology and emphasis on person-centred approaches
+
+  - Embed the five quiz questions with explanatory feedback and links to key concepts
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: end-of-life-care
+course_title: End of Life Care – Supporting a Good Death
+category: specialist
+level: induction
+audience: Care workers supporting service users approaching end of life and their
+  families
+duration_minutes: 55
+source_policies:
+- policy_code: CR23
+  title: End of Life Care Planning Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR23-End of Life Care Planning Policy and Procedure.md
+learning_objectives:
+- Understand end of life care principles and goals
+- Identify people approaching end of life and initiate advance care planning
+- Communicate sensitively about death and dying
+- Support comfort, dignity and personal preferences at end of life
+- Manage symptoms effectively
+- Support family carers before and after death
+- Provide respectful care after someone dies
+- Access specialist services and support
+slides:
+- slide_number: 1
+  slide_title: Welcome to End of Life Care
+  purpose: Introduce the topic respectfully and contextualise importance
+  key_points:
+  - Death is natural and inevitable, part of life
+  - End of life care focuses on quality of remaining life, not curing disease
+  - Good end of life care reduces suffering and supports dignity
+  - Everyone deserves a 'good death' – die well, with control and peace
+  - Family carers need support during this time
+  - Care workers play a crucial role in supporting people and families
+  - This training prepares you to provide compassionate care
+  speaker_notes: Acknowledge that discussing death can feel uncomfortable. Create
+    space to reflect on personal attitudes to dying. Explain that good end of life
+    care isn't about giving up – it's about shifting focus from prolonging life to
+    ensuring comfort and quality. Many people fear dying alone, in pain, or with unfinished
+    business. Good planning and care can address these fears. Care workers are often
+    present at significant moments – their compassion matters enormously.
+  suggested_visual: Respectful, peaceful imagery – perhaps an older person's weathered
+    hands, sunset, quiet room
+- slide_number: 2
+  slide_title: Identifying End of Life
+  purpose: Help care workers recognise when someone may be approaching end of life
+  key_points:
+  - End of life generally means last year of life, but timing is unpredictable
+  - Tools like Gold Standards Framework or SPICT help identify people at risk
+  - Signs might include – advancing illness, multiple conditions, functional decline
+  - Use professional judgment – is this person declining?
+  - Discussion with healthcare team helps clarify status
+  - Identifying people early allows time for planning and advance care discussions
+  - Not all people want advance care planning – but all deserve to be offered it
+  - Documentation should reflect understanding of end of life status
+  speaker_notes: Explain that identifying end of life early is not about giving up,
+    but about ensuring the right conversations happen while the person can participate.
+    For example, someone with advanced cancer or COPD might have predictable decline,
+    whilst sudden events (stroke, heart attack) might change everything. Tools help
+    systematise thinking but don't replace clinical judgment. The key is not to miss
+    the opportunity to plan because we were unsure.
+  suggested_visual: Risk factors for end of life – infographic showing conditions
+    like cancer, COPD, frailty, advanced dementia
+- slide_number: 3
+  slide_title: Advance Care Planning Conversations
+  purpose: Guide sensitive discussions about future wishes
+  key_points:
+  - Offer conversations early – whilst person has capacity
+  - Create quiet, private space – unrushed
+  - Be honest – explain why conversation is important
+  - Listen more than you speak
+  - Document what is said – Advance Care Plans, Preferred Place of Care
+  - Revisit conversations as situation changes – plans may alter
+  - Involve family if the person agrees
+  - Focus on what matters to the person, not medical facts
+  - Some people aren't ready – don't force, but keep offering
+  speaker_notes: 'Model a conversation: "I know you''ve been unwell, and we want to
+    make sure we support you in the way you''d want. Have you thought about what''s
+    important to you if you get sicker? Where would you want to be cared for? Who
+    do you want to know your wishes?" These aren''t easy conversations but they''re
+    important. Explain that information recorded in advance care plans guides care
+    later if the person loses the ability to communicate.
+
+    '
+  suggested_visual: Two people in conversation – care worker listening respectfully
+    to service user, calm environment, perhaps with family photo visible
+- slide_number: 4
+  slide_title: Understanding Palliative Care
+  purpose: Clarify palliative approach and when it's appropriate
+  key_points:
+  - Palliative care focuses on comfort, quality of life, and symptom control
+  - Can be provided alongside curative treatment
+  - Becomes primary focus when cure is no longer possible or desired
+  - Involves medical, psychological, social and spiritual support
+  - Available 24/7, including out-of-hours support
+  - Includes support to family carers
+  - Early involvement improves outcomes
+  - Not only for cancer – appropriate for many chronic diseases
+  - Specialist palliative care teams available for complex needs
+  speaker_notes: Clarify the common misconception that palliative care is only for
+    terminal cancer. It applies to anyone with serious, life-limiting illness – advanced
+    heart failure, COPD, dementia, etc. Explain that shifting to palliative approach
+    doesn't mean abandoning hope – hope changes from "I hope they recover" to "I hope
+    they're comfortable" or "I hope they make peace with family". Specialist teams
+    can be accessed for complex symptoms or emotional/spiritual needs.
+  suggested_visual: Circular diagram showing palliative care includes medical, emotional,
+    social, and spiritual support
+- slide_number: 5
+  slide_title: Comfort and Symptom Management
+  purpose: Ensure physical comfort in final period
+  key_points:
+  - Pain management is priority – should be well-controlled
+  - Other symptoms matter – breathlessness, nausea, agitation, noisy secretions
+  - Medications adjusted as disease progresses
+  - '''Just in case'' medicines prescribed in advance for likely symptoms'
+  - Positioning comfortable – pressure-relieving cushions
+  - Mouth care essential – lips moist, mouth fresh
+  - Environmental comfort – temperature, lighting, noise
+  - Presence and reassurance – talking, touch, listening
+  - Non-medication comfort – music, familiar objects, familiar people
+  speaker_notes: Explain that comfort is multifaceted. Physical comfort (pain control,
+    positioning) is essential. Emotional comfort (knowing loved ones are there) matters
+    enormously. Some people are afraid of death – reassurance and presence help. As
+    consciousness reduces, hearing may be last sense – speaking gently to an unconscious
+    person is respectful and comforting. Some families want to participate in care
+    (washing, moistening lips) – encourage and support this as it provides meaningful
+    participation and connection.
+  suggested_visual: Checklist of comfort measures – pain management, positioning,
+    mouth care, familiar items, presence of loved ones
+- slide_number: 6
+  slide_title: Final Days and Hours of Life
+  purpose: Recognise changes as someone nears death
+  key_points:
+  - Breathing changes – may become shallow, irregular, or noisier
+  - Skin changes – mottling, coldness, colour changes
+  - Reducing consciousness – sleep-like state
+  - Reduced fluid intake – natural as body slows
+  - Changes in bladder/bowel control – incontinence
+  - Communication may cease – don't assume understanding ends
+  - Some people become restless or agitated – pain, delirium or anxiety
+  - Presence of family often comforting
+  - Dying can take hours, days, or be very sudden
+  - Uncertainty is normal
+  speaker_notes: Explain that dying is a process, not a moment. Changes can be gradual
+    or sudden. Some people die peacefully, others with struggle. These are all normal
+    variations. Family members may be shocked or relieved – all reactions are valid.
+    Explain the physical signs so families aren't alarmed – irregular breathing is
+    not suffering if pain is controlled, mottling is normal blood pooling. If possible,
+    keep family informed and involved. Some families want to participate in care;
+    others just want presence. All approaches are valid.
+  suggested_visual: Images or illustrations showing physical signs of approaching
+    death – shallow breathing, skin colour changes, positioning in bed with familiar
+    comfort items
+- slide_number: 7
+  slide_title: Supporting Family Carers
+  purpose: Recognise family needs and provide support
+  key_points:
+  - Family members may be grieving whilst person is still alive
+  - They need information about what to expect
+  - Create space for goodbyes, conversations, closure
+  - Practical support – cups of tea, quiet space, tissues
+  - Emotional support – listening without judgment
+  - Involvement in care if they wish – washing, moistening lips
+  - Reassurance that care worker will support their loved one
+  - Anticipatory grief is normal
+  - Different family members have different needs
+  - Support continues after death – bereavement support available
+  speaker_notes: Emphasise that family carers are vulnerable. They're watching someone
+    they love die. They may feel helpless, guilty, sad, relieved – all at once. A
+    care worker who treats the dying person with gentleness and compassion reassures
+    the family. Involving family in care gives them agency – they're not just watching,
+    they're participating. Small gestures matter – offering to adjust someone's pillow
+    with the family watching, asking "Is this comfortable for you to watch?" Some
+    families need to leave the room; others want to stay. All choices are respected.
+  suggested_visual: Warm image of family around bedside – perhaps holding hands, perhaps
+    sitting quietly – showing different ways of being present
+- slide_number: 8
+  slide_title: Nutrition and Hydration at End of Life
+  purpose: Support decisions about food and fluids
+  key_points:
+  - As body shuts down, food intake naturally decreases
+  - Forcing food/fluids at end of life can cause discomfort
+  - Small amounts of preferred drinks/foods if wanted
+  - Mouth care replaces nutritional intake
+  - Family should be prepared for reduced intake – not failure of care
+  - Advance care planning should discuss preferences
+  - Some people want feeding support, others do not – choices respected
+  - Hydration via IV is sometimes considered – discuss benefits/burdens
+  - Trust that natural decrease is part of dying process
+  speaker_notes: Explain that decreased appetite is normal dying. The body doesn't
+    need fuel. Forcing eating causes bloating and discomfort. Instead, small sips
+    of favourite drinks, ice chips, or mouth moistening provide comfort without burden.
+    Discuss this in advance care planning so family understand what to expect and
+    why. Some family members find it hard to accept reduced eating – reassure that
+    this is physiological, not abandonment. Good mouth care (frequent sips, moistened
+    mouth) is better than pushing nutritional intake.
+  suggested_visual: Contrasting images – forced feeding looking uncomfortable versus
+    comfort measures like sips of preferred drink, mouth moistening
+- slide_number: 9
+  slide_title: Care After Death
+  purpose: Provide respectful care and support after someone dies
+  key_points:
+  - Verify death has occurred (breathing, pulse, response)
+  - Treat body with same dignity as when alive
+  - '''Last offices'' – respectful washing, dressing, positioning'
+  - Allow family to participate if they wish
+  - Respect religious/cultural requirements (e.g. particular positioning, washing)
+  - Sensitive communication to family – acknowledge their loss
+  - Provide practical information – what happens next, registering death
+  - Offer bereavement support and resources
+  - Documentation of death and care provided
+  - Support staff who were involved in care
+  speaker_notes: Explain that care doesn't end at death. The person's body deserves
+    same respect and dignity. Family may find it comforting to be involved – washing
+    their loved one, dressing them, spending time. This can be healing. Cultural and
+    religious practices must be honoured. After death, practical support matters –
+    families need to know how to register death, arrange funeral, what happens if
+    coroner involved. Offer resources – support groups, counselling – many people
+    are devastated by grief and need help processing loss.
+  suggested_visual: Peaceful image – perhaps light coming through window, quiet room,
+    perhaps family member gentle touching loved one
+- slide_number: 10
+  slide_title: Difficult Conversations – How to Help
+  purpose: Give care workers language for sensitive discussions
+  key_points:
+  - I've noticed you've been unwell for a while. I'm wondering about your wishes if
+    you become more unwell?
+  - Tell me what's important to you – where you'd like to be, who around you?
+  - We want to support you in the way you'd want. What worries do you have?
+  - It's okay if you're not ready to talk about this yet. We can come back to it.
+  - Your family care about you. Would you like them involved in planning?
+  - I don't have all the answers, but I'll help you connect with people who can help.
+  - Listen more than speak – people often know what they need
+  - Acknowledge emotions – "I can see this is difficult"
+  - Follow up – "How are you thinking about this today?"
+  speaker_notes: Practice some conversations with learners. Explain that these aren't
+    scripted – authenticity matters. Care workers don't need to have all answers –
+    their role is to listen, support and connect with specialists. Normalise the conversation
+    – death is part of life, and talking about it isn't bad luck. Reassure people
+    that planning ahead gives them control. Offer reassurance – "We will support you
+    to have as much comfort and quality of life as possible."
+  suggested_visual: Speech bubbles showing example openings and responses, emphasising
+    listening and patient, respectful communication
+- slide_number: 11
+  slide_title: Specialist Support and Resources
+  purpose: Know when and how to access additional help
+  key_points:
+  - GP – diagnosis, treatment decisions, end of life planning
+  - Specialist palliative care teams – complex symptoms, emotional/spiritual needs
+  - Hospices – inpatient care if needed, day services, respite
+  - Community nursing – support at home
+  - Chaplaincy/spiritual support – religious or existential needs
+  - Macmillan, Marie Curie – information and support
+  - Bereavement services – support after death
+  - Support groups – connecting with others in similar situations
+  - Advocacy – supporting person's wishes to be heard
+  speaker_notes: Explain that specialist teams are partners in care. GPs manage medical
+    aspects. Palliative care nurses support complex symptoms. Chaplains support spiritual
+    questions. Care workers are the continuity – you know the person, you're there
+    daily. Share information between professionals so care is coordinated. Signpost
+    families to resources so they're not navigating alone.
+  suggested_visual: Network diagram showing different services – GP, specialist palliative
+    care, hospice, community nursing, chaplaincy, support organisations – all connected
+- slide_number: 12
+  slide_title: Supporting Yourself as a Care Worker
+  purpose: Acknowledge impact and encourage self-care
+  key_points:
+  - Working with dying people can be emotionally demanding
+  - Grief, sadness, sometimes relief – all valid
+  - Debrief with colleagues or supervisor after someone dies
+  - Employee assistance programs available if offered
+  - Self-care is not selfish – it helps you continue caring well
+  - Reflect on what went well – meaningful connection made
+  - Acknowledge losses – you may form bonds that end in death
+  - Peer support – others understand what you're experiencing
+  - Continuing professional development helps process experiences
+  speaker_notes: Validate that end of life care is emotionally challenging. Care workers
+    form relationships with service users, and death is a loss. Some will cry, some
+    will feel relieved the suffering is over, some will wonder if they did enough.
+    All reactions are normal. Encourage workplaces to offer debriefing, supervision,
+    employee support. Explain that attending to your own wellbeing means you can continue
+    to provide compassionate care to others. Acknowledgement of impact is strength,
+    not weakness.
+  suggested_visual: Care worker in quiet moment of reflection, perhaps with supervisor
+    or colleague offering support, emphasising that self-care is important
+quiz_questions:
+- question: What is the primary goal of end of life care?
+  options:
+    A: Cure the disease or prolong life at any cost
+    B: Ensure comfort, dignity and quality of remaining life whilst respecting wishes
+    C: Keep the service user asleep and unaware
+    D: Minimise family involvement to reduce emotional burden
+  correct_answer: B
+  explanation: End of life care shifts focus from cure to comfort and quality of life.
+    It respects the person's wishes and values, supports them to die with dignity,
+    and ensures family involvement and support. It is not about prolonging life indefinitely,
+    but about ensuring remaining life is as comfortable and meaningful as possible.
+- question: A service user approaching end of life is eating very little and family
+    is worried. What should the care worker explain?
+  options:
+    A: This is a sign of failure – try to force them to eat
+    B: Natural decrease in appetite is part of dying; comfort measures like sips of
+      preferred drinks and mouth care are appropriate
+    C: They must have more nutrition or they will die
+    D: Appetite loss is always caused by pain and should be medicated
+  correct_answer: B
+  explanation: As the body shuts down naturally, food intake decreases. This is physiological,
+    not failure. Forcing food causes discomfort. Instead, comfort measures such as
+    sips of preferred drinks and mouth moistening provide comfort. Families should
+    be prepared so they understand this is normal, not neglect.
+- question: Which of the following is part of advance care planning?
+  options:
+    A: Only medical treatment decisions
+    B: Where the person wants to be cared for, what matters to them, and their values
+    C: Decisions made for the person by healthcare professionals
+    D: Only relevant if someone has a terminal diagnosis
+  correct_answer: B
+  explanation: Advance care planning is a conversation about what matters to the person,
+    including preferred place of care, people they want involved, and important values.
+    It is broader than treatment decisions and should happen while the person can
+    take part.
+- question: A person is unconscious in their final hours. What should care workers
+    consider?
+  options:
+    A: They are unconscious so cannot hear and there is no need to explain care
+    B: Hearing may be the last sense, so continue to speak gently, explain care and
+      maintain dignity
+    C: Only family members should be in the room
+    D: Minimise time spent with the dying person
+  correct_answer: B
+  explanation: Even when someone appears unconscious, hearing may still be present.
+    Speaking gently, explaining what you are doing and maintaining dignity are respectful
+    and can be comforting for both the person and their family.
+- question: After a service user dies, what support should be offered to family?
+  options:
+    A: Quick exit so the room can be prepared for others
+    B: Information about what happens next, respect for their grief and bereavement
+      resources
+    C: Reassurance that they should move on quickly
+    D: A focus on the next service user only
+  correct_answer: B
+  explanation: Families need practical guidance, emotional support and time to process
+    what has happened. Compassionate after-death support includes explaining next
+    steps and signposting bereavement help.
+- question: Why is identifying someone as approaching end of life helpful?
+  options:
+    A: It means active care can stop immediately
+    B: It allows time for planning, symptom management and discussions about wishes
+    C: It guarantees the exact date of death can be predicted
+    D: It removes the need to involve the multidisciplinary team
+  correct_answer: B
+  explanation: Early recognition creates time to plan care properly, manage likely
+    symptoms and have meaningful conversations with the person and those important
+    to them.
+- question: Which statement best describes palliative care?
+  options:
+    A: It is only for people with cancer
+    B: It focuses on comfort, quality of life and symptom control and can sit alongside
+      other treatment
+    C: It should only start in the final few hours of life
+    D: It means no other professional input is needed
+  correct_answer: B
+  explanation: Palliative care is about comfort, symptom relief and wider emotional,
+    social and spiritual support. It is not limited to cancer and may begin well before
+    the final days of life.
+- question: When opening an advance care planning conversation, what approach is usually
+    best?
+  options:
+    A: Use a rushed conversation in a corridor so it is over quickly
+    B: Create a quiet private space, be honest about why the conversation matters
+      and listen carefully
+    C: Wait until the person has lost capacity
+    D: Speak only to relatives and leave the person out
+  correct_answer: B
+  explanation: Advance care planning works best when the person feels safe, unhurried
+    and listened to. A private setting and honest explanation help build trust and
+    support meaningful discussion.
+- question: What is an appropriate non-medicine comfort measure at end of life?
+  options:
+    A: Bright lights and loud television to keep the person stimulated
+    B: Familiar music, reassuring presence and preferred personal items
+    C: Avoid all touch and conversation
+    D: Limit family contact to reduce emotion
+  correct_answer: B
+  explanation: Comfort includes emotional and environmental support. Familiar sounds,
+    gentle presence and meaningful objects can help a person feel calm and safe.
+- question: A family member is distressed by irregular breathing in the final hours.
+    What should the care worker do?
+  options:
+    A: Ignore the concern because breathing changes are expected
+    B: Explain calmly that breathing patterns can change near death and continue to
+      monitor comfort
+    C: Tell them the person is definitely suffering
+    D: Ask them to leave the room immediately
+  correct_answer: B
+  explanation: Families often need reassurance about normal changes in the dying process.
+    Calm explanation, alongside attention to comfort, helps reduce fear and misunderstanding.
+- question: How should reduced drinking at end of life usually be understood?
+  options:
+    A: As proof that staff are neglecting the person
+    B: As a natural part of the body slowing down, with comfort measures still important
+    C: As something that should always be corrected with forceful hydration
+    D: As unimportant and not worth documenting
+  correct_answer: B
+  explanation: Reduced thirst and fluid intake are common as the body slows down.
+    Mouth care, small sips where wanted and clear explanations to family remain very
+    important.
+- question: What is a key point when supporting family carers before death?
+  options:
+    A: Tell them to avoid showing emotion in front of the person
+    B: Offer information, practical help and space for anticipatory grief
+    C: Keep all updates until after death
+    D: Discourage them from being involved in any care
+  correct_answer: B
+  explanation: Family members may already be grieving. Honest information, simple
+    practical support and permission to feel what they feel are important parts of
+    good end of life care.
+- question: Which sign may suggest someone is entering the final days or hours of
+    life?
+  options:
+    A: Increased appetite and restlessness only at mealtimes
+    B: Mottled skin, changing breathing pattern and reduced consciousness
+    C: Sudden return to full independence
+    D: A request for a cup of tea
+  correct_answer: B
+  explanation: Common signs in the final phase of life include mottling, altered breathing,
+    reduced intake and reduced consciousness, though every person’s dying process
+    is individual.
+- question: Why is mouth care especially important at end of life?
+  options:
+    A: It replaces all symptom management
+    B: It helps maintain comfort when eating and drinking reduce
+    C: It is only needed if the person asks for it
+    D: It prevents all infections
+  correct_answer: B
+  explanation: Dry mouth can be uncomfortable. Gentle mouth care, lip moisturising
+    and small sips where appropriate can make a significant difference to comfort.
+- question: What should care workers do if a person does not want to talk about dying
+    when first asked?
+  options:
+    A: Force the conversation because planning matters
+    B: Respect that they are not ready and offer opportunities to revisit later
+    C: Record that they refused all end of life support permanently
+    D: Discuss their wishes only with other residents
+  correct_answer: B
+  explanation: People differ in readiness to talk. Respecting their pace while keeping
+    the door open for later conversations is more person-centred and supportive.
+- question: What is meant by a good death in this course?
+  options:
+    A: A death without any professional involvement
+    B: A death with dignity, comfort, respect and as much control as possible
+    C: A death in hospital for every person
+    D: A death where only medical needs are considered
+  correct_answer: B
+  explanation: A good death is shaped by the person’s wishes, comfort and dignity.
+    It includes emotional, practical and relational aspects, not just medical care.
+- question: Which professional or service may help when end of life symptoms or needs
+    become complex?
+  options:
+    A: A specialist palliative care team
+    B: Only housekeeping staff
+    C: No one, because end of life care should stay the same
+    D: Only the person’s neighbours
+  correct_answer: A
+  explanation: Specialist palliative care teams can support with complex symptoms,
+    emotional needs and coordination of care alongside other professionals.
+- question: What is respectful care after death often called?
+  options:
+    A: Rapid discharge
+    B: Last offices
+    C: Terminal triage
+    D: Urgent repositioning
+  correct_answer: B
+  explanation: Last offices refers to respectful care after death, including washing,
+    dressing and positioning the person while honouring dignity and cultural or religious
+    wishes.
+- question: Why should religious or cultural wishes be considered after death?
+  options:
+    A: They only matter if a funeral director asks
+    B: They are part of respecting the person and family at a significant moment
+    C: They are less important once the person has died
+    D: They should be ignored if they take extra time
+  correct_answer: B
+  explanation: Cultural and religious practices remain important after death and should
+    be followed wherever possible as part of dignified, person-centred care.
+- question: Why is support for care workers themselves included in end of life care
+    training?
+  options:
+    A: Because staff should never be affected emotionally
+    B: Because working with dying people can be emotionally demanding and debriefing
+      helps staff continue caring well
+    C: Because grief should be hidden from colleagues
+    D: Because it replaces supervision and training
+  correct_answer: B
+  explanation: End of life care can affect staff deeply. Debriefing, supervision and
+    peer support help workers process experiences and maintain compassionate, safe
+    care.
+compliance_notes:
+- Aligns with NICE guidance (NG142) on end of life care for adults
+- Meets Health and Social Care Act 2008 requirements for dignity and respect
+- Supports Mental Capacity Act 2005 regarding advance care planning and best interests
+- Complies with Equality Act 2010 regarding religious and cultural preferences
+handoff_prompt: 'Create a respectful e-learning module on end of life care for care
+  workers. Include:
+
+  - Video interviews with people who have experienced end of life care (as service
+  user or family member), sharing reflections
+
+  - Guided conversation examples showing how to open advance care planning discussions
+  sensitively
+
+  - Animations explaining common physical changes in final days – breathing changes,
+  skin mottling, reduced consciousness – reassuring these are normal
+
+  - Symptom management guide – pain, breathlessness, nausea, agitation – and comfort
+  measures for each
+
+  - Visual guide to last offices (respectful care after death) honouring religious/cultural
+  diversity
+
+  - Information on accessing specialist support – palliative care, hospice, spiritual
+  care
+
+  - Family carer perspective – common fears, needs, how care workers can support
+
+  - Bereavement resources and self-care for care workers
+
+  - Scenarios where learners practice difficult conversations
+
+  - Warm, peaceful, respectful imagery throughout
+
+  - British terminology and emphasis on dignity, comfort and quality of remaining
+  life
+
+  - Embed the five quiz questions with compassionate, supportive feedback
+
+  - Resources section with contacts for palliative care, hospice, bereavement support,
+  Macmillan, Marie Curie
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: nutrition-and-hydration
+course_title: Nutrition and Hydration in Adult Social Care
+category: core-care
+level: induction
+audience: Care workers supporting service users with eating, drinking and nutrition
+duration_minutes: 45
+source_policies:
+- policy_code: CC33
+  title: Nutrition and Hydration Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC33-Nutrition and Hydration Policy and Procedure.md
+learning_objectives:
+- Understand the importance of nutrition and hydration to health and wellbeing
+- Screen for risk of malnutrition using simple assessment tools
+- Support service users to eat and drink safely
+- Recognise signs of swallowing difficulties
+- Adapt mealtimes to promote dignity and independence
+- Monitor intake and report concerns
+- Support service users with modified diets
+slides:
+- slide_number: 1
+  slide_title: Welcome to Nutrition and Hydration
+  purpose: Introduce the topic and its importance
+  key_points:
+  - Good nutrition is vital for health, immunity and recovery
+  - Malnutrition and dehydration are common in care settings
+  - Often preventable with good care planning
+  - Small actions by care workers make a big difference
+  - Food and drink are more than sustenance – they're about choice and pleasure
+  - Person-centred approach respects preferences and cultural needs
+  speaker_notes: Start by asking learners to reflect on mealtimes – are they rushed,
+    lonely, or a pleasant social time? Explain that food has emotional significance
+    beyond calories. A meaningful mealtime experience is part of dignity and wellbeing.
+    Malnutrition can lead to infections, poor wound healing, falls and reduced independence.
+    Prevention through good nutrition support is far better than trying to catch up
+    later.
+  suggested_visual: Diverse group of older adults sharing a meal, looking engaged
+    and content
+- slide_number: 2
+  slide_title: Recognising Nutritional Risk
+  purpose: Help care workers identify service users at risk
+  key_points:
+  - Recent weight loss (planned or unplanned)
+  - Reduced appetite or interest in food
+  - Difficulty chewing or swallowing
+  - Mouth or teeth problems
+  - Nausea or loss of appetite from medication
+  - Reduced physical activity
+  - Social isolation at mealtimes
+  - Poor access to food or assistance
+  speaker_notes: Emphasise observation skills. Care workers who see service users
+    regularly notice weight changes or reduced food intake. Ask learners to think
+    about service users they know – who might be at risk? Explain that some risks
+    are medical (medication side effects, dental problems) and can be referred to
+    healthcare professionals. Others are environmental (access to kitchen, social
+    factors) and can be addressed by care workers.
+  suggested_visual: Infographic showing risk factors with simple icons (scales showing
+    weight loss, medicine bottle, fork and knife crossed out, person sitting alone)
+- slide_number: 3
+  slide_title: Assessment and Care Planning
+  purpose: Understand how nutritional needs are assessed and planned
+  key_points:
+  - Initial nutritional screening on assessment
+  - Malnutrition Universal Screening Tool (MUST) used in community settings
+  - Care plan documents dietary preferences, allergies, medical diets
+  - Food and fluid charts track intake over time if high risk
+  - Regular review as needs change
+  - Involve service user and family in planning
+  - Referral to dietitian if specialist input needed
+  speaker_notes: Explain that MUST is simple and can be done by any care worker. It
+    looks at weight, height and recent weight loss. The care plan then translates
+    this into practical actions. For example, if high risk of malnutrition is identified,
+    the care plan might say "ensure milky drinks between meals" or "refer to dietitian".
+    Care workers implement these actions and monitor whether they're working.
+  suggested_visual: Simplified MUST scoring diagram and an example care plan excerpt
+    showing specific nutrition targets
+- slide_number: 4
+  slide_title: Creating a Positive Mealtime Experience
+  purpose: Support dignified and pleasurable eating and drinking
+  key_points:
+  - Mealtimes should be unhurried and pleasurable
+  - Service users choose when and what to eat (where possible)
+  - Encourage hand washing before meals
+  - Present food attractively – recognisable, not mixed together
+  - Puréed meals presented separately for visual appeal
+  - Seated position – preferably at a table or in a chair (90-degree bed if bed-bound)
+  - Offer drinks during meals unless medically contraindicated
+  - Respect cultural and religious food preferences
+  speaker_notes: Contrast a rushed, impersonal mealtime with a pleasant one. A service
+    user eating alone, watching TV, food unappetising – versus a service user seated,
+    food presented nicely, conversation and connection. Ask learners which they would
+    prefer. Explain that dignity at mealtimes includes privacy (not being exposed),
+    respect (not being hurried), and choice (preferred foods, condiments). Food that
+    looks unappetising will be eaten less, risking malnutrition.
+  suggested_visual: Before-and-after comparison of mealtime presentation – uninviting
+    (mixed puréed food on white plate) versus inviting (separate purées with colour
+    and texture variation)
+- slide_number: 5
+  slide_title: Supporting Service Users to Eat and Drink
+  purpose: Practical guidance for care workers assisting with mealtimes
+  key_points:
+  - Ask service user what they would like to eat and drink
+  - Positioning – sit at eye level, slightly to one side if not distracting
+  - Pace – allow time for chewing and swallowing
+  - Adapt cutlery and crockery if needed (weighted cutlery, plate guards)
+  - Provide finger foods for those with difficulty using cutlery
+  - Encourage independence – only assist where needed
+  - Monitor for signs of difficulty swallowing
+  - Remove distractions (TV, radio) if agreed by service user
+  speaker_notes: Walk through a mealtime assistance scenario step by step. Explain
+    that positioning is important for swallowing safety. Bright lights or loud TV
+    can be distracting. Encouraging independence means sometimes meals take longer,
+    but the service user maintains skills and dignity. Adapted equipment (lightweight
+    forks, non-slip plates) can enable independence that wouldn't otherwise be possible.
+  suggested_visual: Sequence showing a care worker positioned at eye level with service
+    user, food presented on appropriate plate, adapted cutlery examples
+- slide_number: 6
+  slide_title: Managing Specific Dietary Needs
+  purpose: Support service users with modified diets
+  key_points:
+  - Diabetic diets – balance carbohydrates, avoid excess sugar
+  - Texture modified diets for swallowing difficulties (purée, minced, soft)
+  - Low-sodium diets for heart or kidney conditions
+  - High-protein, high-calorie for those with malnutrition risk
+  - Follow prescriptions exactly – changes must be authorised by healthcare professional
+  - Check the care plan for specific requirements and restrictions
+  - Nutritional supplements – prescribed timing is important
+  speaker_notes: Stress that care workers must follow the care plan exactly. A diabetic
+    service user cannot be given sugary foods without permission. A service user on
+    a texture-modified diet needs the exact consistency prescribed. These diets are
+    prescribed because they are medically necessary. Changes must be agreed with the
+    GP or healthcare professional, documented and communicated to all staff. Explain
+    that nutritional supplements should be prescribed at times that don't interfere
+    with meals.
+  suggested_visual: Examples of different diet types with visual representations (diabetic
+    meal with controlled carbs, texture-modified meal showing purée consistency, high-protein
+    option with eggs/cheese/meat)
+- slide_number: 7
+  slide_title: Swallowing Difficulties (Dysphagia)
+  purpose: Recognise and respond to swallowing problems
+  key_points:
+  - Signs of swallowing difficulty – coughing after drinking, wet voice, difficulty
+    managing solids
+  - Increased risk of aspiration (food/drink going to lungs)
+  - Speech and Language Therapy assessment is essential
+  - Modified diet and fluids prescribed (IDDSI levels)
+  - Monitor for signs of aspiration
+  - Report any new signs of difficulty to manager/GP
+  - Support service user with prescribed modifications
+  - Never assume someone doesn't have swallowing difficulties without assessment
+  speaker_notes: Explain that swallowing is complex – even small changes in the brain
+    or muscles can affect it. Stroke, dementia, Parkinson's disease and aging all
+    increase risk. Coughing after drinking is a red flag – it means fluid is going
+    the wrong way. Aspiration can lead to aspiration pneumonia, which is serious.
+    Speech and Language Therapists are the experts – their recommendations must be
+    followed exactly. Care workers are the eyes and ears – reporting changes helps
+    catch problems early.
+  suggested_visual: Diagram showing normal swallowing pathway and aspiration (food
+    going to lungs instead of stomach), with signs/symptoms highlighted
+- slide_number: 8
+  slide_title: Hydration – The Hidden Risk
+  purpose: Emphasise importance of fluid intake
+  key_points:
+  - Recommended intake – NHS says 6-8 glasses per day
+  - Older adults often don't feel thirsty despite needing fluids
+  - Signs of dehydration – dry mouth, headache, confusion, reduced urination
+  - Encourage variety of drinks – water, tea, juice, milk
+  - Make fluids accessible – drink with meals, between meals
+  - Note service user's preferred drinks
+  - Monitor fluid intake if at risk – use fluid chart
+  - Medical advice if service user has fluid restrictions (kidney disease, heart failure)
+  speaker_notes: Explain that dehydration is often missed. A confused older person
+    doesn't communicate thirst. A person with dementia may forget they drank and drink
+    too little. Some medications increase fluid loss. Unlike malnutrition (which develops
+    over weeks), dehydration can happen quickly and make confusion worse. Offer fluids
+    regularly. Make them accessible. Encourage preferred drinks – someone who won't
+    drink water might drink tea or juice. Monitor and report changes.
+  suggested_visual: Timeline showing progression of dehydration (normal → dry mouth
+    → headache → confusion) and practical hydration tips
+- slide_number: 9
+  slide_title: Monitoring and Reporting
+  purpose: Ensure intake is tracked and concerns addressed
+  key_points:
+  - Document what service user ate and drank
+  - Record amount (all, 3/4, 1/2, 1/4, none) at mealtimes
+  - Note any changes from usual – eating less, leaving food
+  - Use food and fluid charts if at risk of malnutrition
+  - Report concerns to manager who will liaise with GP
+  - Weight monitoring – regular weekly or monthly weighing
+  - Early identification of problems allows early intervention
+  - Include service user in monitoring – ask their feedback
+  speaker_notes: Explain that documentation might seem administrative but it's vital.
+    Patterns emerge – if a service user always eats only 1/4 of main meals, they may
+    need smaller portions or different foods. If they're eating less this week than
+    last, that's a change worth investigating. Care workers' day-to-day observations
+    are crucial information for managers and healthcare professionals. Encourage learners
+    to document honestly and report promptly.
+  suggested_visual: Sample food and fluid chart with notes section, highlighting how
+    to record observations like "left most of lunch, said tummy sore"
+- slide_number: 10
+  slide_title: Cultural and Religious Considerations
+  purpose: Respect diversity in nutrition and food
+  key_points:
+  - Many religions have food rules (halal, kosher, vegetarian)
+  - Cultural preferences influence what people eat
+  - Service user choice is paramount
+  - Accommodate preferences in care planning
+  - Work with family if needed to understand traditions
+  - Dignity includes respect for food beliefs
+  - Substitutions can be made to meet nutritional needs whilst respecting choices
+  speaker_notes: Give examples of different religious and cultural food rules. Explain
+    that respecting these is about respecting the person. A service user who has observed
+    halal their whole life will not feel cared for if offered non-halal food. Family
+    can help explain preferences or prepare traditional foods. Nutritional needs can
+    still be met within cultural or religious constraints – for example, a vegetarian
+    diet can be adequate with proper planning.
+  suggested_visual: Diverse meals representing different cultural cuisines, with brief
+    notes on religious/cultural significance
+- slide_number: 11
+  slide_title: Addressing Malnutrition
+  purpose: Steps to address identified nutritional risk
+  key_points:
+  - If MUST indicates medium or high risk, action must be taken
+  - Increase calorie intake – add high-energy foods and drinks
+  - Milky drinks, cheese, eggs, oils added to foods
+  - Smaller, more frequent meals if appetite is poor
+  - Referral to dietitian for specialist advice
+  - Address underlying causes – pain, difficulty chewing, medication side effects
+  - Monitor whether interventions are working
+  - Regular review and adjustment
+  speaker_notes: Explain that addressing malnutrition early prevents serious consequences.
+    Simple measures like offering milky drinks, adding butter or cream to foods can
+    increase intake without requiring large meals. If appetite is poor, small frequent
+    snacks work better than three large meals. Underlying causes must be addressed
+    – a service user in pain won't eat, for example. Dietitians can prescribe supplements
+    or suggest alternatives if eating is very difficult.
+  suggested_visual: Practical tips infographic – examples of high-calorie additions
+    (butter, cream, cheese), milky drink options, small meal examples
+- slide_number: 12
+  slide_title: Summary – Nutrition is Care
+  purpose: Reinforce that nutrition is central to wellbeing
+  key_points:
+  - Nutrition and hydration are not optional add-ons – they're core to care
+  - Simple actions by care workers make real differences
+  - Observation and communication are key
+  - Respect preferences and involve service users in planning
+  - Early identification of problems prevents serious consequences
+  - Each mealtime is an opportunity to support wellbeing, not just fuel
+  - Ongoing learning keeps knowledge current as guidance evolves
+  speaker_notes: Wrap up by emphasising that care workers are not chefs or nutritionists
+    – they are the frontline. Their observations, encouragement and support directly
+    impact whether service users eat enough. A care worker who makes mealtimes pleasant
+    and accessible prevents malnutrition more effectively than any intervention later.
+    Thank learners for their commitment to this essential aspect of care.
+  suggested_visual: Positive image of a service user enjoying a meal with a care worker,
+    with motivational message about the impact of good nutrition support
+quiz_questions:
+- question: What does the Malnutrition Universal Screening Tool (MUST) assess?
+  options:
+    A: Only current weight and height
+    B: Weight, height, and recent unplanned weight loss
+    C: Calories consumed per day
+    D: Whether someone is overweight or underweight
+  correct_answer: B
+  explanation: MUST uses BMI, unplanned weight loss and, where relevant, acute disease
+    effect to identify malnutrition risk.
+- question: A service user on a texture-modified diet is leaving most of their meals.
+    What should the care worker do?
+  options:
+    A: Stop the modified diet because they are not eating it
+    B: Add more flavouring without checking the plan
+    C: Reduce portion size and present food more attractively whilst following the
+      care plan
+    D: Change the diet without consulting anyone
+  correct_answer: C
+  explanation: Texture-modified diets are prescribed for safety. Care workers should
+    improve presentation and report concerns rather than changing the prescribed consistency
+    themselves.
+- question: What is a key sign that a service user may have swallowing difficulties?
+  options:
+    A: Eating quickly
+    B: Coughing or choking after drinking, wet voice, difficulty managing solids
+    C: Refusing food they normally like
+    D: Only eating soft foods by choice
+  correct_answer: B
+  explanation: Coughing after drinks, a wet gurgly voice and difficulty managing food
+    are common red flags for dysphagia.
+- question: How much fluid should a care worker usually encourage a service user to
+    drink per day?
+  options:
+    A: As little as possible to reduce toileting
+    B: Only when the service user asks
+    C: Around 6-8 glasses a day, unless the care plan says otherwise
+    D: Only hot drinks
+  correct_answer: C
+  explanation: General guidance is around 6–8 drinks each day, but individual care
+    plans may differ, especially where fluid restrictions apply.
+- question: A service user has lost 3 kg in the past month without trying to lose
+    weight. What should the care worker do?
+  options:
+    A: Congratulate them on the weight loss
+    B: Document the weight loss and report it promptly
+    C: Increase portion sizes without telling anyone
+    D: Assume it is normal
+  correct_answer: B
+  explanation: Unplanned weight loss is a warning sign for malnutrition and needs
+    prompt reporting and review.
+- question: Why is nutrition important for wound healing and recovery?
+  options:
+    A: Because food only affects mood
+    B: Because the body needs energy, protein and nutrients to repair tissue and fight
+      infection
+    C: Because eating more always cures illness
+    D: Because hydration is unrelated to recovery
+  correct_answer: B
+  explanation: Adequate nutrition and hydration support healing, immunity, strength
+    and overall recovery.
+- question: Which mealtime approach best supports dignity?
+  options:
+    A: Rushing the meal so the task is completed on time
+    B: Offering choice, giving enough time and presenting food attractively
+    C: Mixing all foods together to make eating quicker
+    D: Standing over the person and talking to someone else
+  correct_answer: B
+  explanation: Dignified mealtimes are unhurried, respectful and centred on the person’s
+    preferences and comfort.
+- question: What is the safest seating position for most people eating or drinking?
+  options:
+    A: Lying flat in bed
+    B: Well supported in an upright position, ideally around 90 degrees if bed-bound
+    C: Leaning far back with the chin lifted
+    D: Any position if the meal is soft
+  correct_answer: B
+  explanation: An upright, supported posture helps safer swallowing and a better mealtime
+    experience.
+- question: Why might a care plan include a food and fluid chart?
+  options:
+    A: To replace speaking to the service user
+    B: To monitor intake over time when there is concern about nutrition or hydration
+    C: To count only cups of tea
+    D: To record shopping lists
+  correct_answer: B
+  explanation: Charts help identify patterns and support timely action where a person
+    is eating or drinking poorly.
+- question: What should a care worker do if a prescribed nutritional supplement is
+    listed in the care plan?
+  options:
+    A: Offer it only if the person asks
+    B: Give it according to the prescribed timing and record it as required
+    C: Replace meals with it automatically
+    D: Stop it if the person says they are full once
+  correct_answer: B
+  explanation: Supplements should be given as directed because timing and consistency
+    can affect overall nutritional support.
+- question: Which of the following may increase the risk of dehydration in an older
+    adult?
+  options:
+    A: Reduced thirst sensation
+    B: Hot weather or illness
+    C: Some medicines
+    D: All of the above
+  correct_answer: D
+  explanation: Older adults may drink less, lose more fluid and be affected by illness
+    or medication, so several factors can contribute.
+- question: Why should TV or loud distractions sometimes be reduced during meals?
+  options:
+    A: To punish poor eating
+    B: To help the person focus on chewing, swallowing and enjoying the meal if they
+      want a quieter environment
+    C: Because silence is always mandatory
+    D: To stop staff having to talk
+  correct_answer: B
+  explanation: Reducing distractions can support safer swallowing and a calmer mealtime,
+    though the person’s preferences still matter.
+- question: What is the best response if a service user with diabetes asks for a food
+    that appears outside their plan?
+  options:
+    A: Refuse rudely and walk away
+    B: Check the care plan and seek guidance if needed before making changes
+    C: Ignore the plan because choice always overrides safety
+    D: Change all future meals immediately
+  correct_answer: B
+  explanation: Choice matters, but prescribed dietary needs must also be followed
+    safely. If unsure, staff should check the plan and escalate appropriately.
+- question: Why should puréed foods ideally be presented separately rather than mixed
+    into one scoop?
+  options:
+    A: It makes washing up harder
+    B: It helps the meal look more appetising and recognisable
+    C: It changes the prescribed texture
+    D: It reduces calories
+  correct_answer: B
+  explanation: Good presentation can improve appetite and preserve dignity while keeping
+    the required texture.
+- question: What is aspiration?
+  options:
+    A: When food is fully digested
+    B: When food or drink goes into the lungs instead of the stomach
+    C: When a person eats too quickly
+    D: When someone skips a meal
+  correct_answer: B
+  explanation: Aspiration can cause coughing, choking and serious chest infections
+    such as aspiration pneumonia.
+- question: Who should assess and recommend changes for new swallowing difficulties?
+  options:
+    A: Any family visitor
+    B: A Speech and Language Therapist or relevant clinician through proper referral
+    C: The newest member of staff
+    D: The person’s neighbour
+  correct_answer: B
+  explanation: Swallowing assessment needs the right professional input, and recommendations
+    must then be reflected in care planning.
+- question: Which is the best example of supporting independence at mealtimes?
+  options:
+    A: Feeding the person every mouthful without asking
+    B: Offering adapted cutlery and allowing the person to do what they can
+    C: Removing drinks to avoid spills
+    D: Cutting up food and leaving the room without explanation
+  correct_answer: B
+  explanation: Adaptations and patience can help the person keep skills and control
+    whilst staying safe.
+- question: Why must cultural or religious food preferences be included in care planning?
+  options:
+    A: Because they are optional extras with no impact on care
+    B: Because respecting food beliefs and preferences is part of person-centred,
+      dignified care
+    C: Because all service users eat the same foods
+    D: Because nutrition only matters medically
+  correct_answer: B
+  explanation: Food preferences are part of identity, comfort and dignity and should
+    be respected alongside nutritional needs.
+- question: What should a care worker record if a service user only eats a quarter
+    of their lunch?
+  options:
+    A: Nothing if they say they are fine
+    B: The amount eaten and any relevant observations or reasons given
+    C: A guess about an eating disorder
+    D: Only whether the plate looked empty
+  correct_answer: B
+  explanation: Accurate recording of intake and observations helps identify patterns
+    and supports appropriate follow-up.
+- question: What is the overall aim of nutrition and hydration support in adult social
+    care?
+  options:
+    A: To make everyone follow the same diet
+    B: To meet health needs whilst preserving safety, dignity, choice and wellbeing
+    C: To maximise portion size at every meal
+    D: To stop service users making decisions
+  correct_answer: B
+  explanation: Good support balances medical needs with choice, enjoyment, independence
+    and person-centred care.
+compliance_notes:
+- Aligns with CQC Regulation 14 (meeting nutritional and hydration needs)
+- Complies with NICE guidance on nutritional support and management of dysphagia
+- Supports Mental Capacity Act 2005 regarding consent and best interest decisions
+- Addresses Health and Social Care Act 2008 requirements for safe care
+handoff_prompt: 'Design an e-learning module on nutrition and hydration in adult social
+  care. Include:
+
+  - Interactive MUST scoring tool showing how risk is calculated from weight, height
+  and weight loss data
+
+  - Video demonstrations of pleasant mealtimes versus rushed ones, highlighting dignity
+  and engagement differences
+
+  - Animations showing normal swallowing versus aspiration, explaining IDDSI texture
+  levels (purée, minced, soft, etc.)
+
+  - Virtual mealtime scenarios where learners decide on positioning, portion size,
+  and adaptations
+
+  - Practical tips graphics showing high-calorie food additions, hydration strategies,
+  cultural meal examples
+
+  - Food and fluid chart template with worked examples of how to document observations
+
+  - Infographics on signs of malnutrition, dehydration and swallowing difficulty
+
+  - Use warm, inclusive imagery showing diverse service users and culturally diverse
+  foods
+
+  - British spelling and terminology (e.g. dietitian, purée, high-calorie drinks)
+
+  - Embed the five quiz questions with explanatory feedback
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: positive-behaviour-support
+course_title: Positive Behaviour Support
+category: specialist
+level: refresher
+audience: Adult social care staff supporting people whose behaviour may be stressed,
+  distressed or challenging.
+duration_minutes: 65
+source_policies:
+- policy_code: CC141
+  title: Positive Behaviour Support including Challenging Behaviour Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC141-Positive Behaviour Support including Challenging Behaviour Policy
+    and Procedure.md
+learning_objectives:
+- Explain the values and aims of Positive Behaviour Support (PBS).
+- Identify how unmet need, communication and environment can affect behaviour.
+- Use functional assessment thinking to recognise triggers, patterns and protective
+  factors.
+- Apply proactive, least restrictive support and record incidents for learning.
+slides:
+- slide_number: 1
+  slide_title: What PBS is for
+  purpose: Introduce PBS as a person-centred framework.
+  key_points:
+  - PBS aims to improve quality of life and reduce behaviours of concern
+  - It focuses on understanding the person, not blaming the person
+  - Good support is proactive, respectful and individualised
+  speaker_notes: Positive Behaviour Support is not just a behaviour management technique.
+    It is a way of understanding why someone may be distressed or reacting, and then
+    changing support so life works better for them. The goal is better outcomes, not
+    just fewer incidents.
+  suggested_visual: Person at the centre with circles for needs, environment, communication
+    and wellbeing.
+- slide_number: 2
+  slide_title: Looking beyond the behaviour
+  purpose: Shift attention from surface behaviour to underlying need.
+  key_points:
+  - Behaviour may communicate pain, fear, frustration, confusion or unmet need
+  - Physical health, trauma, routine changes and sensory overload can all matter
+  - Staff should stay curious and compassionate when behaviour happens
+  speaker_notes: Behaviours that challenge often make more sense when you understand
+    what is happening around and within the person. Pain, communication barriers or
+    sudden changes in routine can all increase distress. PBS asks staff to look for
+    meaning instead of reacting only to the outward behaviour.
+  suggested_visual: Iceberg diagram with visible behaviour above and causes below
+    the surface.
+- slide_number: 3
+  slide_title: Communication is central
+  purpose: Show the strong link between communication and behaviour.
+  key_points:
+  - Communication difficulties can increase frustration and risk
+  - Support must match the person’s level of understanding
+  - Use preferred methods such as words, gestures, objects, visuals or routines
+  speaker_notes: The policy highlights communication as a major factor in prevention.
+    If a person cannot understand what is happening, express discomfort or make choices,
+    distress can rise quickly. Consistent, tailored communication helps the person
+    feel safer and more in control.
+  suggested_visual: 'Toolkit of communication options: speech, picture card, gesture
+    and timetable.'
+- slide_number: 4
+  slide_title: Functional assessment and patterns
+  purpose: Teach learners how to think about triggers and maintaining factors.
+  key_points:
+  - Describe the behaviour clearly and objectively
+  - Look at triggers, what happens during the incident and what follows
+  - Consider health, history, environment, skills and reinforcers
+  speaker_notes: Functional assessment is about finding patterns. Staff should notice
+    what tends to happen before a behaviour, what the person may be trying to communicate
+    or achieve, and what responses may unintentionally keep the cycle going. This
+    makes support plans more accurate and useful.
+  suggested_visual: 'ABC sequence: antecedent, behaviour, consequence with example
+    notes.'
+- slide_number: 5
+  slide_title: Proactive support strategies
+  purpose: Focus on prevention before crisis.
+  key_points:
+  - Improve quality of life, choice, engagement and predictable routines
+  - Adjust the environment to reduce triggers and sensory stress
+  - Teach or support safer ways to communicate needs and preferences
+  speaker_notes: PBS is strongest when it improves daily life. Small changes to routine,
+    staffing, activity, communication or the physical environment can prevent repeated
+    distress. Proactive support should be written into the care plan so that all staff
+    respond consistently.
+  suggested_visual: Prevention plan board with routine, choices, sensory supports
+    and meaningful activity.
+- slide_number: 6
+  slide_title: Reactive support and de-escalation
+  purpose: Prepare staff for moments when distress is rising.
+  key_points:
+  - Spot early warning signs and respond calmly
+  - Use agreed de-escalation strategies and reduce demands where safe
+  - Keep everyone safe while preserving dignity and respect
+  speaker_notes: Reactive strategies should be planned in advance, not invented in
+    the moment. Staff need to know the person’s early signs of distress and the approaches
+    that usually help, such as space, reassurance, quieter communication or moving
+    away from triggers. The aim is to calm the situation with the least restriction
+    possible.
+  suggested_visual: Escalation curve with early signs and matching de-escalation actions.
+- slide_number: 7
+  slide_title: Least restrictive practice
+  purpose: Reinforce legal and ethical boundaries.
+  key_points:
+  - Restrictive interventions should be reduced wherever possible
+  - Any restriction must be lawful, proportionate and clearly justified
+  - Staff should keep looking for alternatives and review what can be reduced
+  speaker_notes: The policy aligns with reducing the need for restraint and other
+    restrictive interventions. Restrictions can affect dignity, trust and quality
+    of life, so they must never be routine or used for staff convenience. Services
+    should actively seek safer, less restrictive alternatives.
+  suggested_visual: Balance graphic showing safety, rights, dignity and least restriction.
+- slide_number: 8
+  slide_title: Recording incidents and learning
+  purpose: Explain how records improve support rather than just evidence events.
+  key_points:
+  - Record facts, triggers, actions taken and outcomes
+  - Use records to review plans and identify themes
+  - Share learning in supervision, handover and team discussion
+  speaker_notes: Incident records should help answer what the person may have needed
+    and what support worked. Patterns across time often reveal environmental triggers,
+    health issues or communication gaps. Good records turn difficult events into learning
+    and better planning.
+  suggested_visual: Incident form feeding into review meeting and updated support
+    plan.
+- slide_number: 9
+  slide_title: Teamwork, training and consistency
+  purpose: Close on the service culture needed for good PBS.
+  key_points:
+  - All relevant staff need training, support and access to the PBS plan
+  - Consistency across staff reduces mixed messages and distress
+  - Family, advocates and professionals should be involved where appropriate
+  speaker_notes: PBS works best when everyone around the person understands the same
+    plan and values. Staff need support, reflection and practice, not just a document
+    on file. Joined-up working helps the person experience safer, more predictable
+    and more respectful care.
+  suggested_visual: Team circle including staff, family, advocate and specialist professionals.
+quiz_questions:
+- question: What is the main aim of Positive Behaviour Support?
+  options:
+    A: To punish unwanted behaviour quickly
+    B: To improve quality of life and reduce behaviours of concern
+    C: To remove all choice from the environment
+    D: To rely on restraint when incidents happen
+  correct_answer: B
+  explanation: PBS is a person-centred framework that aims to improve quality of life
+    while reducing the likelihood and impact of distressed or challenging behaviour.
+- question: Why is communication so important in PBS?
+  options:
+    A: Because behaviour is never linked to communication
+    B: Because communication difficulties can increase frustration and distress
+    C: Because staff should speak more loudly
+    D: Because only written plans matter
+  correct_answer: B
+  explanation: The policy highlights a strong link between communication difficulties
+    and behaviours that may present risk or concern.
+- question: Which approach is most in line with functional assessment?
+  options:
+    A: Describe the person as difficult and stop there
+    B: Look at triggers, the behaviour itself and what happens afterwards
+    C: Focus only on staff opinions
+    D: Ignore physical health factors
+  correct_answer: B
+  explanation: Functional assessment explores patterns across triggers, behaviour
+    and consequences, alongside health, communication and environment.
+- question: What does least restrictive practice mean?
+  options:
+    A: Using the smallest lawful and proportionate restriction possible, and reviewing
+      alternatives
+    B: Using the strongest restriction first
+    C: Avoiding care plans
+    D: Letting every incident continue without response
+  correct_answer: A
+  explanation: Least restrictive practice means keeping people safe while minimising
+    restrictions on rights, dignity and autonomy.
+- question: Why should incidents be recorded carefully?
+  options:
+    A: Only to defend the service
+    B: To support learning, review patterns and improve plans
+    C: Because detail is not important
+    D: Only if injury occurs
+  correct_answer: B
+  explanation: Accurate records help teams identify triggers, review support strategies
+    and improve future care.
+- question: What is the core idea behind looking beyond the behaviour?
+  options:
+    A: The visible behaviour may communicate pain, fear, frustration or unmet need
+    B: Behaviour should always be ignored
+    C: Only the consequence matters
+    D: The person is choosing to be difficult for no reason
+  correct_answer: A
+  explanation: PBS encourages staff to stay curious about what the behaviour may mean,
+    rather than reacting only to what they can see on the surface.
+- question: Which factor could increase a person’s distress and risk of behaviour
+    that challenges?
+  options:
+    A: Untreated pain or sensory overload
+    B: Consistent communication support
+    C: Predictable routines that suit the person
+    D: Opportunities for meaningful choice
+  correct_answer: A
+  explanation: Health issues, trauma, sensory stress and sudden changes in routine
+    can all contribute to distress and should be considered when planning support.
+- question: What is a good example of matching communication to the person?
+  options:
+    A: Using gestures, visuals or objects of reference if these help the person understand
+    B: Giving long verbal explanations regardless of need
+    C: Changing the approach every shift without handover
+    D: Talking about the person rather than to them
+  correct_answer: A
+  explanation: PBS relies on communication that fits the person’s understanding and
+    preferences, helping them feel safer and more able to express needs.
+- question: In an ABC approach, what does the A stand for?
+  options:
+    A: Antecedent
+    B: Assessment only
+    C: Aggression
+    D: Authority
+  correct_answer: A
+  explanation: Antecedent means what happened before the behaviour. Looking at antecedents
+    helps teams spot triggers and patterns.
+- question: Why are proactive strategies so important in PBS?
+  options:
+    A: Because they aim to improve daily life and prevent distress before crisis develops
+    B: Because they remove the need for recording
+    C: Because they only matter after an incident
+    D: Because they rely on punishment
+  correct_answer: A
+  explanation: PBS works best when support improves quality of life, reduces triggers
+    and helps the person communicate or cope more successfully day to day.
+- question: Which is an example of a proactive support strategy?
+  options:
+    A: Making routines more predictable and offering meaningful choices
+    B: Waiting for behaviour to escalate before planning
+    C: Withdrawing all activities
+    D: Using restraint to enforce compliance
+  correct_answer: A
+  explanation: Predictable routines, communication support, environmental adjustments
+    and choice can reduce distress and make behaviour of concern less likely.
+- question: What should staff do when they notice early warning signs of distress?
+  options:
+    A: Respond calmly using agreed de-escalation strategies
+    B: Raise demands to test the person’s reaction
+    C: Ignore the signs until behaviour peaks
+    D: Immediately use the most restrictive intervention available
+  correct_answer: A
+  explanation: Early intervention can often prevent escalation. Planned, calm de-escalation
+    that matches the person’s known needs is central to safe PBS practice.
+- question: Why should restrictive interventions never become routine?
+  options:
+    A: Because they can affect dignity, rights and quality of life and must be justified
+    B: Because they are always the most effective option
+    C: Because services do not need safety plans
+    D: Because records are optional when restriction is used
+  correct_answer: A
+  explanation: Restrictions can have serious impacts. PBS expects services to look
+    for lawful, proportionate alternatives and keep reviewing how restriction can
+    be reduced.
+- question: Which statement about behaviour recording is best?
+  options:
+    A: Record objective facts, triggers, actions taken and outcomes
+    B: Write personal judgements about the person’s attitude
+    C: Only record incidents if the police are called
+    D: Keep records vague so nobody is upset
+  correct_answer: A
+  explanation: Objective records help the team understand patterns, assess what support
+    worked and improve the PBS plan.
+- question: Why is teamwork important in PBS?
+  options:
+    A: Because mixed messages and inconsistent support can increase distress
+    B: Because only one worker should know the plan
+    C: Because family views should never be included
+    D: Because consistency does not matter if staff mean well
+  correct_answer: A
+  explanation: Consistent support across staff, family and professionals helps the
+    person experience care as predictable, safer and more respectful.
+- question: How can environment affect behaviour in PBS?
+  options:
+    A: Noise, crowding or sudden change can raise stress for some people
+    B: Environment is irrelevant once medication is prescribed
+    C: Only outdoor settings matter
+    D: The environment matters only to staff
+  correct_answer: A
+  explanation: Sensory overload, lack of predictability or uncomfortable surroundings
+    can contribute to distress. Adjusting the environment is often a useful support
+    strategy.
+- question: What does a person-centred PBS plan usually aim to teach or support?
+  options:
+    A: Safer ways for the person to communicate needs and preferences
+    B: Ways to hide all emotion
+    C: How to comply without question
+    D: How to avoid all social contact permanently
+  correct_answer: A
+  explanation: PBS is not just about reducing behaviour. It also supports skill-building
+    and communication so the person has better ways to get needs met.
+- question: Which response is most consistent with trauma-aware PBS?
+  options:
+    A: Stay calm, respectful and curious about what may be driving the distress
+    B: Assume the person is being manipulative
+    C: Use shame to stop the behaviour
+    D: Avoid reviewing past patterns or experiences
+  correct_answer: A
+  explanation: Trauma-aware practice recognises that previous experiences may influence
+    current reactions. Calm, respectful support helps the person feel safer.
+- question: Why should health factors be considered in functional assessment?
+  options:
+    A: Because pain, illness or discomfort can be major triggers
+    B: Because health and behaviour are unrelated
+    C: Because health matters only after restraint
+    D: Because only psychologists should ask about health
+  correct_answer: A
+  explanation: Physical health issues can strongly affect behaviour. If pain or illness
+    is missed, the support plan may not address the real cause of distress.
+- question: What outcome shows PBS is working well?
+  options:
+    A: Better quality of life, more effective support and fewer situations reaching
+      crisis
+    B: More restrictions used more quickly
+    C: Less communication with the person
+    D: A plan that is written once and never reviewed
+  correct_answer: A
+  explanation: Successful PBS improves day-to-day life and reduces distress through
+    understanding, proactive support and consistent teamwork.
+compliance_notes:
+- Link PBS training to local MCA, safeguarding and restrictive practice frameworks.
+- Keep PBS plans current, accessible and consistent across shifts.
+- Review incident data for themes, quality-of-life outcomes and reduction of restriction.
+handoff_prompt: Design this as a warm, person-centred deck rather than a security-style
+  behaviour course. Use visuals that emphasise curiosity, communication, quality of
+  life and proactive support. Include a simple ABC pattern graphic, an escalation
+  curve and a least-restrictive decision visual. Keep the tone respectful, trauma-aware
+  and suitable for adult social care staff.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

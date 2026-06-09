@@ -1,0 +1,514 @@
+course_id: dementia-awareness
+course_title: Dementia Awareness in Adult Social Care
+category: specialist
+level: induction
+audience: Care workers supporting people with dementia or cognitive change
+duration_minutes: 50
+source_policies:
+- policy_code: CC41
+  title: Dementia Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC41-Dementia Policy and Procedure.md
+learning_objectives:
+- Understand what dementia is and how it affects people
+- Recognise early signs and support early diagnosis
+- Communicate effectively with people living with dementia
+- Provide person-centred care that respects dignity and independence
+- Support behavioural expressions of emotion rather than manage behaviour
+- Understand capacity and consent in dementia care
+- Support family carers and recognise their needs
+- Recognise when specialist support is needed
+slides:
+- slide_number: 1
+  slide_title: Understanding Dementia
+  purpose: Define dementia and challenge common misconceptions
+  key_points:
+  - Dementia is not a normal part of aging
+  - It describes a set of symptoms – memory loss, thinking problems, personality changes
+  - Caused by diseases damaging the brain (Alzheimer's most common, but not only one)
+  - Progressive – symptoms worsen over time
+  - Each person experiences dementia differently
+  - It is not about behaviour to manage – it's about needs to understand
+  - With support, people with dementia can live well
+  speaker_notes: Start by asking what learners already know about dementia – this
+    surfaces misconceptions. Explain that forgetting where you put your keys is normal
+    aging; forgetting you had a conversation hours ago is not. Dementia affects thinking,
+    memory, language, spatial awareness. Emphasise that people with dementia retain
+    personhood and deserve dignity and respect throughout. The disease progresses
+    but with good care, quality of life can be maintained.
+  suggested_visual: Timeline showing normal aging (occasional memory lapses) versus
+    dementia progression (increasing cognitive decline) across months/years
+- slide_number: 2
+  slide_title: Early Signs and Diagnosis
+  purpose: Help care workers recognise early signs
+  key_points:
+  - Memory lapses – forgetting recent events, repetition
+  - Mood or personality changes – uncharacteristic behaviour
+  - Difficulty with familiar tasks – cooking, paying bills
+  - Getting lost in familiar places
+  - Problems with language – struggling for words, speech becomes repetitive
+  - Changes in sleep patterns, appetite, interests
+  - Difficulty with time – not knowing day/date
+  - Early diagnosis allows access to treatment and support
+  speaker_notes: Emphasise that these early signs develop slowly, over months. A person
+    with dementia may seem perfectly fine in conversation until you realise they're
+    repeating the same question they asked 10 minutes ago. Family members often notice
+    changes first. Care workers who see service users regularly may be the first to
+    notice decline. Early referral to GP for assessment allows earlier diagnosis and
+    access to treatments, support groups, information and planning for the future.
+  suggested_visual: Timeline showing early, middle and late stage symptoms, with examples
+    of changes in memory, communication, behaviour at each stage
+- slide_number: 3
+  slide_title: Communication with People Living with Dementia
+  purpose: Provide practical communication strategies
+  key_points:
+  - Allow time – give processing time, don't rush
+  - Speak clearly and simply – short sentences, one idea at a time
+  - Use familiar words – avoid jargon
+  - Face the person – maintain eye contact when possible
+  - Use gentle tone and positive expressions
+  - Avoid contradicting or correcting – redirect instead
+  - Use life history and personal knowledge – create talking points
+  - Listen for meaning behind words – what feeling are they expressing?
+  - Be patient – if they repeat, answer as if first time
+  - Use visual aids, pictures, written words if helpful
+  speaker_notes: 'Demonstrate good and poor communication with examples. Poor: "Do
+    you want tea or coffee?" – too much choice, person becomes confused. Good: "I''ve
+    made you a cup of tea." – clear, simple. Poor: Correcting someone who says it''s
+    1950 – causes distress. Good: "I can see you''re thinking about your earlier life.
+    Tell me what you remember." – validates and diverts. Emphasise that communication
+    is two-way – we need to understand them, and they need to understand us.'
+  suggested_visual: Comparison of communication dos and don'ts with speech bubbles
+    and body language showing patient, respectful engagement
+- slide_number: 4
+  slide_title: Person-Centred Care
+  purpose: Shift from task-focused to person-focused care
+  key_points:
+  - See the person, not the dementia
+  - Use life history – understand their background, values, preferences
+  - Treat them as individuals with their own preferences
+  - Promote independence and choice wherever possible
+  - Maintain relationships with family, friends, significant others
+  - Care is delivered from their perspective, not ours
+  - Involve them in decisions about their care
+  - Support their interests, hobbies and meaningful activities
+  - Maintain dignity and respect at all times
+  speaker_notes: Contrast task-focused care ("wash them, feed them, put them to bed")
+    with person-focused care ("Mr Jones loves gardening; let's talk about his garden
+    while helping with personal care"; "Mrs Smith prefers tea and toast for breakfast").
+    Person-centred care is more fulfilling for both worker and service user. It recognises
+    the person's life experience and values. Care Plans should include life history
+    information that helps workers understand and connect with the person.
+  suggested_visual: Split-screen showing rushed, impersonal care versus engaged, person-centred
+    care with the same service user
+- slide_number: 5
+  slide_title: Behaviour – Expression of Emotion, Not Misbehaviour
+  purpose: Reframe challenging behaviour as communication of needs
+  key_points:
+  - All behaviour is a reaction to a feeling
+  - Aggressive or agitated behaviour signals distress, not malice
+  - Common triggers – pain, confusion, frustration, fear, feeling rushed
+  - Prevention is better than responding to behaviour
+  - Understand triggers and adjust the approach
+  - Calm environment, clear communication, allowing time all help
+  - Rule out pain, infection, medication effects before assuming dementia-related
+  - Support the emotion – don't dismiss or argue
+  - Medications (antipsychotics) should be last resort, not first response
+  speaker_notes: 'Give examples: repetitive calling out may mean pain or loneliness;
+    refusal to wash may mean fear of falling or invasion of privacy; wandering may
+    mean looking for someone or something. Ask "What is this person trying to tell
+    me?" rather than "How do I stop this behaviour?" Understanding the root cause
+    allows meaningful response. Some behaviours increase because of how we respond
+    – arguing or becoming frustrated makes things worse. Calm, patient responses often
+    calm the person.'
+  suggested_visual: Infographic showing common challenging behaviours and possible
+    underlying causes (pain, fear, confusion, loneliness) with suggested responses
+- slide_number: 6
+  slide_title: Capacity, Consent and Choice
+  purpose: Apply Mental Capacity Act principles
+  key_points:
+  - Assume everyone has capacity until proven otherwise
+  - Capacity can fluctuate day to day, even hour to hour
+  - Give information simply and check understanding
+  - Allow time to decide
+  - Support decision-making – don't make decisions for them
+  - Where capacity is lacking, decisions made in best interests
+  - Involve family and advocates in best interest decisions
+  - Document decisions and reasoning
+  - Support as much independence and choice as possible
+  speaker_notes: Explain that having dementia doesn't automatically mean lacking capacity.
+    A person in early dementia may retain capacity to make many decisions. Capacity
+    is decision-specific – someone may have capacity about where to live but lack
+    capacity about medication. Explain best interest decision-making – if someone
+    can't decide, we work out what they would have wanted (their values, preferences)
+    and choose what's best for them. Involve family in this process where possible.
+  suggested_visual: Decision tree showing capacity assessment – can they understand
+    information, retain it, weigh it, communicate a decision? – with examples
+- slide_number: 7
+  slide_title: Memory, Validation and Therapeutic Fibbing
+  purpose: Guide ethical responses to memory difficulties
+  key_points:
+  - Memory loss causes distress to the person with dementia
+  - Correcting them ("No, your mum died 20 years ago") increases distress
+  - Validation approach – meet them in their reality, be gentle
+  - Distraction – redirect attention to something else
+  - Reminiscence – use past memories positively
+  - Truthfulness is important, but not at the cost of distress
+  - Know when to gently correct (medication timing, safety) and when to validate
+  - Memory boxes, photo albums support orientation and conversation
+  - Professional judgment – context matters
+  speaker_notes: 'Give example: A person with dementia asks where their deceased parent
+    is. Harsh truth ("Your mother is dead") causes repeated grief. Validation approach
+    ("You''re missing your mum; tell me about her") honours their feeling and opens
+    conversation. Another example: If someone says it''s 1950 and time to go to school,
+    gentle distraction ("We can do that later; let''s have some breakfast now") is
+    kinder than arguing. However, medication times and safety risks must be addressed
+    clearly. Professional judgment is needed.'
+  suggested_visual: Comparison of responses to memory-loss situations – contrasting
+    distressing correction with gentle validation and distraction
+- slide_number: 8
+  slide_title: Supporting Activities and Engagement
+  purpose: Promote meaningful activity and mental wellbeing
+  key_points:
+  - Activity and social engagement maintain quality of life
+  - Tailor activities to abilities and interests
+  - Simple activities are often best – gardening, cooking, music, crafts
+  - Reminiscence activities use past memories positively
+  - Group activities provide social connection
+  - Even in advanced dementia, engagement is possible
+  - Sensory activities – music, touch, aromatherapy
+  - Avoid boredom and withdrawal which worsens mood
+  - Balance structured activity with quiet time
+  - Family can participate in activities
+  speaker_notes: Emphasise that care isn't just about meeting physical needs. Meaningful
+    activity is part of quality of life. Even if someone can't remember what they
+    did, they remember how it made them feel. A sing-along, a walk in the garden,
+    helping with a simple task – these provide engagement and purpose. For advanced
+    dementia, sensory activities matter – music, touch, familiar smells can bring
+    pleasure even when cognition is severely impaired.
+  suggested_visual: Photo collage showing diverse activities for people with dementia
+    – gardening, music, cooking, crafts, reminiscence activities
+- slide_number: 9
+  slide_title: Supporting Family Carers
+  purpose: Recognise family carers' needs and provide support
+  key_points:
+  - Family carers are often stressed, grieving, exhausted
+  - They need information, support and someone to listen
+  - Encourage them to access respite care and support groups
+  - Include them in care planning
+  - Recognise that they may need support to discuss end-of-life issues
+  - Provide resources and signpost to services like Alzheimer's Society
+  - Acknowledge the changes in relationship – loss of the person as they were
+  - Your support to the service user also supports the family
+  - Carers' needs are important too
+  speaker_notes: Explain that caring for someone with dementia is emotionally demanding.
+    The person changes – they may not recognise family, personalities change, it's
+    grief while the person is still alive. Family carers may feel anger, guilt, sadness.
+    Care workers who are respectful and compassionate toward the service user provide
+    reassurance to families. A simple "Your mum had a nice day with us" can mean a
+    lot. Signpost families to support services, carer assessments, respite care options.
+  suggested_visual: Images showing family carer support – someone talking to a professional,
+    attending a support group, having respite time – with information about services
+- slide_number: 10
+  slide_title: Recognising Changes and Seeking Help
+  purpose: Know when to refer for specialist support
+  key_points:
+  - Monitor for signs of change – increases in confusion, new behaviours
+  - Some changes might be due to treatable causes – infection, medication, pain
+  - Report changes to GP or care manager promptly
+  - Speech and Language Therapy if swallowing difficulties develop
+  - Occupational Therapy for environmental adaptations
+  - Physiotherapy if mobility changes
+  - Mental health services if depression or anxiety develops
+  - Palliative care involvement as condition advances
+  - Specialist dementia services available (memory clinics, dementia teams)
+  speaker_notes: Emphasise that dementia is progressive, but changes must be assessed.
+    A sudden change may indicate infection, medication side effect or other treatable
+    cause. A gradual worsening is expected dementia progression. Report changes promptly.
+    Explain that various professionals contribute – occupational therapists suggest
+    grab rails or accessible furniture; physiotherapists address mobility; speech
+    therapists support swallowing; mental health professionals help with depression
+    or anxiety that often accompany dementia.
+  suggested_visual: Network diagram showing different professionals who support people
+    with dementia – GP, OT, SALT, physio, mental health services, specialist dementia
+    services
+- slide_number: 11
+  slide_title: Dementia-Friendly Environments
+  purpose: Adapt physical environment to support people with dementia
+  key_points:
+  - Clear visual cues – large clocks, calendars, signs on doors
+  - Good lighting – reduces shadows and confusion
+  - Reduce noise and clutter – calming environment
+  - Safety considerations – remove tripping hazards, secure doors if wandering risk
+  - Familiar items – photos, objects from past reduce disorientation
+  - Colour contrasts help – dark toilet seat on light bathroom suite
+  - Easy-to-access toilets – signage, colour coding
+  - Consistent layout – changes confuse people
+  - Memory boxes and photos support orientation
+  speaker_notes: Explain that environment affects behaviour and mood. A calm, clear
+    environment reduces agitation and confusion. If someone with dementia can't find
+    the toilet, they become frustrated and agitated – a clearly marked, contrasting
+    toilet seat helps. Familiar objects remind people of identity and home. Changes
+    to layout disorientate people. Simple environmental adjustments can make a big
+    difference to independence and safety without restrictive measures.
+  suggested_visual: Images comparing non-dementia-friendly (cluttered, poor lighting,
+    unmarked doors) with dementia-friendly (clear signage, good lighting, contrasting
+    colours, familiar objects) environments
+- slide_number: 12
+  slide_title: Providing Care with Compassion
+  purpose: Inspire commitment to person-centred dementia care
+  key_points:
+  - People with dementia deserve dignity, respect and kindness
+  - Dementia is not their fault or ours – it's a disease
+  - With understanding, patience and compassion, quality of life is possible
+  - Each day is an opportunity to make a positive difference
+  - Care work with people with dementia is challenging but deeply meaningful
+  - Your support matters – it impacts their wellbeing and that of their families
+  - Ongoing learning keeps skills current as understanding of dementia evolves
+  - Dementia awareness benefits all vulnerable people, not just those diagnosed
+  speaker_notes: Wrap up with an inspiring message. Remind learners that behind every
+    diagnosis is a person with a life history, preferences, and feelings. The skills
+    taught in this course – patience, compassion, person-centred thinking – make real
+    differences. Acknowledge that dementia care can be challenging, but the rewards
+    of seeing someone respond positively, of maintaining their dignity and quality
+    of life, are profound. Encourage continued learning and reflection.
+  suggested_visual: Positive image of a care worker engaged warmly with a service
+    user with dementia, perhaps sharing a moment of laughter or connection
+quiz_questions:
+- question: What is the first thing to consider if a person with dementia shows a
+    sudden change in behaviour?
+  options:
+    A: Assume it is dementia-related and increase sedating medication
+    B: Rule out treatable causes like pain, infection or medication side effects
+    C: Increase activity to distract from the behaviour
+    D: Assume they are being difficult and apply behaviour management
+  correct_answer: B
+  explanation: Sudden changes in behaviour, confusion or mood often indicate treatable
+    medical problems rather than dementia progression and should be reported.
+- question: How should a care worker respond to a person with dementia who keeps repeating
+    the same question?
+  options:
+    A: Tell them they just asked that question
+    B: Become irritated and avoid answering
+    C: Answer as if they have asked for the first time, patiently
+    D: Suggest they write it down to remember
+  correct_answer: C
+  explanation: Repetition usually reflects anxiety or memory loss, so patient reassurance
+    is more supportive than correction.
+- question: A service user with dementia asks “Where is my mother?” knowing she died
+    30 years ago. What is the most compassionate response?
+  options:
+    A: “Your mother died 30 years ago, you need to remember that”
+    B: “You’re safe here; let’s talk about your mother and what you remember about
+      her”
+    C: “Your mother is coming to visit later”
+    D: “Don’t worry about that, let’s talk about something else”
+  correct_answer: B
+  explanation: Validation acknowledges the person’s feelings and reduces distress
+    without making false promises.
+- question: In person-centred dementia care, what is the main goal?
+  options:
+    A: Manage behaviour effectively
+    B: Cure the dementia
+    C: Maintain quality of life, dignity and engagement based on the person’s values
+      and preferences
+    D: Keep the person as quiet and compliant as possible
+  correct_answer: C
+  explanation: Person-centred care focuses on wellbeing, identity and meaningful support
+    rather than control.
+- question: What should a care worker do if they notice a service user with dementia
+    has become increasingly confused and withdrawn?
+  options:
+    A: Assume it is normal dementia progression
+    B: Increase medication
+    C: Report the changes promptly so assessment can be arranged
+    D: Give them more activity to snap out of it
+  correct_answer: C
+  explanation: Changes in presentation should be reported because they may reflect
+    a treatable cause or changing care need.
+- question: Which statement about dementia is correct?
+  options:
+    A: Dementia is a normal part of ageing
+    B: Dementia describes symptoms caused by diseases affecting the brain
+    C: Everyone with dementia has identical symptoms
+    D: Dementia only affects memory and nothing else
+  correct_answer: B
+  explanation: Dementia is a syndrome caused by brain disease and can affect memory,
+    language, thinking, mood and behaviour.
+- question: Why can early recognition of dementia symptoms matter?
+  options:
+    A: It allows earlier diagnosis, support and planning
+    B: It guarantees a cure
+    C: It removes the need for family involvement
+    D: It means care workers can diagnose the condition themselves
+  correct_answer: A
+  explanation: Early recognition supports referral for assessment and access to treatment,
+    advice and future planning.
+- question: Which communication approach is most helpful for a person living with
+    dementia?
+  options:
+    A: Long explanations with several choices at once
+    B: Short, clear sentences with time to respond
+    C: Correcting every mistake immediately
+    D: Speaking about them as if they are not there
+  correct_answer: B
+  explanation: Simple language and processing time reduce confusion and support understanding.
+- question: What does “see the person, not the dementia” mean in practice?
+  options:
+    A: Ignore the diagnosis entirely
+    B: Use life history, preferences and values to shape support
+    C: Treat everyone with dementia the same way
+    D: Focus only on completing tasks quickly
+  correct_answer: B
+  explanation: Person-centred care is based on the individual’s identity, background
+    and preferences.
+- question: A person with dementia refuses personal care and appears distressed. What
+    is the best first response?
+  options:
+    A: Force the task to keep the schedule
+    B: Pause and consider whether fear, pain or confusion may be causing the distress
+    C: Immediately label the behaviour as aggression
+    D: Tell them they are being unreasonable
+  correct_answer: B
+  explanation: Behaviour is often communication of an unmet need or emotional response,
+    not deliberate misbehaviour.
+- question: Which statement reflects the Mental Capacity Act approach in dementia
+    care?
+  options:
+    A: Anyone with dementia automatically lacks capacity
+    B: Capacity should be assumed unless it is shown otherwise
+    C: Family members always decide instead
+    D: Best interest decisions are never documented
+  correct_answer: B
+  explanation: A diagnosis of dementia does not remove the presumption of capacity;
+    decisions must be assessed individually.
+- question: Why might capacity need to be reviewed over time for someone with dementia?
+  options:
+    A: Because capacity can fluctuate and is decision-specific
+    B: Because one assessment applies forever
+    C: Because staff should avoid supporting decisions
+    D: Because only hospital staff can discuss capacity
+  correct_answer: A
+  explanation: People may be able to make some decisions and not others, and this
+    can change over time.
+- question: What is validation in dementia care?
+  options:
+    A: Arguing until the person accepts current reality
+    B: Acknowledging the feeling behind what the person is saying
+    C: Promising anything to calm them down
+    D: Testing their memory with repeated questions
+  correct_answer: B
+  explanation: Validation meets the person’s emotional reality and can reduce distress
+    more effectively than contradiction.
+- question: Which activity is most likely to support quality of life for a person
+    with dementia?
+  options:
+    A: Meaningful activity linked to their interests and abilities
+    B: Leaving them alone all day to avoid overstimulation
+    C: Only giving passive television viewing
+    D: Removing all social contact
+  correct_answer: A
+  explanation: Meaningful, tailored activity supports engagement, identity and wellbeing.
+- question: Why are family carers important in dementia support?
+  options:
+    A: They often hold valuable knowledge and may need support themselves
+    B: They should be excluded from planning
+    C: They replace all professional input
+    D: Their stress is not relevant to care
+  correct_answer: A
+  explanation: Family carers often know the person well and may also need information,
+    reassurance and respite.
+- question: What should a care worker do if a person with dementia develops swallowing
+    difficulties?
+  options:
+    A: Ignore it because it is expected
+    B: Report it so appropriate specialist support can be considered
+    C: Only offer dry foods
+    D: Assume the person is refusing to eat on purpose
+  correct_answer: B
+  explanation: Changes such as swallowing difficulties may need assessment by relevant
+    professionals such as speech and language therapy.
+- question: Which environmental change is most likely to help someone with dementia?
+  options:
+    A: Clear signs, good lighting and reduced clutter
+    B: Frequent furniture rearrangement
+    C: Dark confusing hallways
+    D: Removing all familiar personal items
+  correct_answer: A
+  explanation: Dementia-friendly environments use clarity, familiarity and reduced
+    confusion to support independence.
+- question: Why can correcting a person harshly about a false memory be harmful?
+  options:
+    A: It can trigger fresh distress and damage trust
+    B: It strengthens orientation immediately
+    C: It improves communication every time
+    D: It is required by policy
+  correct_answer: A
+  explanation: Repeatedly forcing reality on someone with dementia can cause unnecessary
+    grief, fear or frustration.
+- question: What is the best reason to document best interest decisions carefully?
+  options:
+    A: To show the reasoning, who was involved and how the person’s rights were considered
+    B: To avoid involving the person at all
+    C: To make future decisions automatic forever
+    D: To replace care planning
+  correct_answer: A
+  explanation: Clear documentation supports lawful, person-centred decision-making
+    when capacity is lacking.
+- question: Which statement best sums up compassionate dementia care?
+  options:
+    A: Patience, dignity and understanding make a real difference to quality of life
+    B: Strict correction is the main communication tool
+    C: Medication is the first answer to distress
+    D: Task completion matters more than relationships
+  correct_answer: A
+  explanation: Compassionate, person-centred practice helps people with dementia live
+    with greater comfort, dignity and connection.
+compliance_notes:
+- Aligns with NICE guidance (NG97) on dementia assessment, management and support
+- Supports Mental Capacity Act 2005 implementation in dementia care
+- Meets CQC standards for person-centred, compassionate care
+- Reflects Skills for Care dementia training framework
+handoff_prompt: 'Create an engaging e-learning module on dementia awareness for care
+  workers. Include:
+
+  - Video interviews with people living with dementia and their family carers describing
+  their experiences and perspectives
+
+  - Animations showing typical dementia progression – changes in memory, language,
+  behaviour across stages
+
+  - Interactive scenarios where learners identify early signs of dementia and decide
+  whether to refer to GP
+
+  - Communication demonstrations showing effective (patient, simple, validating) versus
+  ineffective (rushed, correcting, dismissive) approaches
+
+  - Visual guide to person-centred care – life history gathering, meaningful activity
+  examples
+
+  - Infographics on common challenging behaviours and their underlying causes (not
+  assumptions)
+
+  - Interactive environment assessment tool – learners spot hazards and improvements
+  in dementia-friendly design
+
+  - Case studies of people with dementia whose quality of life improved with person-centred
+  approaches
+
+  - Resources for family carers – support services, respite care options, Alzheimer''s
+  Society information
+
+  - Use warm, respectful imagery honouring the dignity of people with dementia
+
+  - British terminology and emphasis on person-centred approaches
+
+  - Embed the five quiz questions with explanatory feedback and links to key concepts
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

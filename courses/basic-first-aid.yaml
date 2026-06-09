@@ -1,0 +1,345 @@
+course_id: basic-first-aid
+course_title: Basic First Aid in Adult Social Care
+category: safety
+level: induction
+audience: Adult social care workers who may need to respond to illness or injury before
+  emergency help arrives.
+duration_minutes: 45
+source_policies:
+- policy_code: PM20
+  title: First Aid Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/PM20-First Aid Policy and Procedure.md
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+learning_objectives:
+- Understand the purpose and limits of first aid in care settings.
+- Respond safely to common emergencies using a calm, structured approach.
+- Know when to call 999, seek urgent clinical advice or escalate internally.
+- Protect the person, yourself and others from further harm.
+- Record and report first aid events promptly and accurately.
+slides:
+- slide_number: 1
+  slide_title: What Basic First Aid Means in Care
+  purpose: Introduce the course and set safe expectations.
+  key_points:
+  - First aid is immediate help until further support arrives
+  - Care workers must work within training and competence
+  - Quick action can reduce harm and distress
+  - Safety comes before speed
+  speaker_notes: Explain that first aid in social care is about safe, prompt support
+    rather than heroic action. Stress that staff must stay within their training,
+    follow local procedures and call for help early when needed. Reassure learners
+    that calm, structured action is often the most important skill.
+  suggested_visual: Care worker reassuring a service user with a simple first-aid
+    icon set
+- slide_number: 2
+  slide_title: Scene Safety First
+  purpose: Show how to assess danger before approaching.
+  key_points:
+  - Check for hazards such as blood, sharps, fire or unsafe flooring
+  - Use PPE where appropriate
+  - Do not put yourself at risk
+  - Move only if there is immediate danger
+  speaker_notes: Emphasise that a second casualty helps no one. Learners should stop,
+    look, think and only approach when it is safe. Link this to infection control
+    and manual handling principles where relevant.
+  suggested_visual: Hazard check checklist beside a domestic care setting
+- slide_number: 3
+  slide_title: A Simple Emergency Response Sequence
+  purpose: Provide a basic decision-making framework.
+  key_points:
+  - Check response
+  - Assess airway and breathing
+  - Call 999 if life-threatening
+  - Get support from colleagues or household members if available
+  - Continue monitoring until help arrives
+  speaker_notes: Walk through a simple response sequence in plain language. Do not
+    overcomplicate with advanced clinical detail. The aim is that learners know the
+    order of priorities and when emergency services must be called without delay.
+  suggested_visual: Step-by-step flow diagram for emergency response
+- slide_number: 4
+  slide_title: Responding to Common Emergencies
+  purpose: Cover likely first-aid scenarios in social care.
+  key_points:
+  - Bleeding: apply pressure if trained to do so
+  - Falls: do not rush to move the person
+  - Burns: cool with running water where appropriate
+  - Choking: follow current training and seek urgent help
+  - Seizures: protect from injury and observe
+  speaker_notes: Keep this practical and focused on common situations care staff may
+    encounter. Reinforce that some incidents need immediate clinical help and that
+    moving a person after a fall without assessment can increase harm.
+  suggested_visual: Five-panel illustrated emergency scenarios
+- slide_number: 5
+  slide_title: When to Call 999
+  purpose: Make escalation thresholds clear.
+  key_points:
+  - Unconsciousness or unresponsiveness
+  - Severe breathing difficulty
+  - Heavy bleeding or suspected major injury
+  - Chest pain, stroke symptoms or seizure concerns
+  - Any situation where life is at risk
+  speaker_notes: Learners should never feel they are overreacting when symptoms suggest
+    a life-threatening emergency. Encourage clear communication with emergency handlers
+    and good handover information including what happened, what was observed and what
+    action has been taken.
+  suggested_visual: Emergency call card with red flag symptoms
+- slide_number: 6
+  slide_title: Infection Prevention During First Aid
+  purpose: Link first aid to safe infection control practice.
+  key_points:
+  - Wash or sanitise hands before and after care where possible
+  - Use gloves and other PPE when exposure is likely
+  - Dispose of waste safely
+  - Clean contaminated surfaces or equipment appropriately
+  speaker_notes: First aid often happens quickly, but infection prevention still matters.
+    Explain how standard precautions protect both the service user and the worker,
+    especially when dealing with blood or bodily fluids.
+  suggested_visual: Gloves, apron, hand hygiene and cleaning icons
+- slide_number: 7
+  slide_title: Reassurance, Dignity and Communication
+  purpose: Reinforce person-centred support during an incident.
+  key_points:
+  - Explain what you are doing
+  - Gain cooperation where possible
+  - Preserve privacy and dignity
+  - Offer calm reassurance throughout
+  speaker_notes: First aid is not only physical. A calm voice, clear explanations
+    and privacy can reduce panic and help the person feel safe. Mention adapting communication
+    for dementia, sensory loss or learning disability if needed.
+  suggested_visual: Care worker speaking calmly with privacy screen or blanket
+- slide_number: 8
+  slide_title: Recording and Reporting
+  purpose: Show what must happen after the immediate response.
+  key_points:
+  - Record facts promptly and accurately
+  - Include time, observations and actions taken
+  - Report internally according to procedure
+  - Escalate externally if reportable under relevant rules
+  speaker_notes: Link first aid to accident and incident reporting. Good records support
+    follow-up care, learning and regulatory compliance. Stress factual language and
+    avoiding guesses.
+  suggested_visual: Incident form with highlighted key fields
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the expected standard of practice.
+  key_points:
+  - Stay calm and make the area safe
+  - Work within competence
+  - Call for help early when needed
+  - Protect dignity and document clearly
+  speaker_notes: Close by reinforcing that safe first aid is structured, calm and
+    well reported. Invite learners to treat this module as a foundation, not a substitute
+    for any practical first-aid training their role requires.
+  suggested_visual: Summary slide with four shield-style icons
+quiz_questions:
+- question: What is the main purpose of first aid in a care setting?
+  options:
+    A: To replace emergency medical treatment
+    B: To provide immediate support until further help arrives
+    C: To diagnose the cause of illness
+    D: To move the person to a safer room in every case
+  correct_answer: B
+  explanation: First aid gives prompt support until the right level of clinical or
+    emergency help takes over.
+- question: What should you do first before helping an injured person?
+  options:
+    A: Move them straight away
+    B: Check the environment is safe
+    C: Start writing the incident form
+    D: Ask them to stand up
+  correct_answer: B
+  explanation: Scene safety comes first so you do not create further harm or become
+    another casualty.
+- question: Which situation is most likely to need a 999 call?
+  options:
+    A: A small paper cut
+    B: Mild tiredness after lunch
+    C: Severe breathing difficulty
+    D: A forgotten routine task
+  correct_answer: C
+  explanation: Severe breathing difficulty can be life-threatening and needs urgent
+    emergency help.
+- question: Why is PPE important during some first-aid situations?
+  options:
+    A: It makes paperwork easier
+    B: It protects against exposure to blood and bodily fluids
+    C: It replaces hand hygiene
+    D: It is only for hospital staff
+  correct_answer: B
+  explanation: Gloves and other PPE can reduce infection risk where blood or body
+    fluids may be present.
+- question: What should be included in the incident record?
+  options:
+    A: Only your opinion of what caused it
+    B: Facts, observations, actions taken and time
+    C: Nothing if the person seems fine later
+    D: Information copied from a different incident
+  correct_answer: B
+  explanation: Records should be factual, timely and clear so follow-up care and review
+    are well supported.
+- question: Why should a care worker avoid putting themselves at risk during first
+    aid?
+  options:
+    A: Because staff safety matters and a second casualty makes the situation worse
+    B: Because first aid is never urgent
+    C: Because only managers may approach hazards
+    D: Because it reduces paperwork
+  correct_answer: A
+  explanation: Scene safety protects everyone and prevents the incident becoming more
+    serious.
+- question: What is usually the first step in a simple emergency response sequence
+    once it is safe to approach?
+  options:
+    A: Check if the person is responsive
+    B: Look for the accident form
+    C: Offer food and drink
+    D: Leave them alone for five minutes
+  correct_answer: A
+  explanation: After ensuring scene safety, the first practical check is whether the
+    person responds.
+- question: If a person is unconscious and not breathing normally, what should happen?
+  options:
+    A: Wait to see if they improve
+    B: Call 999 and follow emergency guidance immediately
+    C: Help them walk to a chair
+    D: Give them a drink
+  correct_answer: B
+  explanation: Unconsciousness with abnormal or absent breathing is a medical emergency
+    requiring immediate escalation.
+- question: What is the safest general approach after a fall if the person may be
+    injured?
+  options:
+    A: Move them quickly into bed
+    B: Do not rush to move them; assess and seek help as needed
+    C: Pull them up by their arms
+    D: Sit them up before speaking to them
+  correct_answer: B
+  explanation: Moving someone after a fall without checking for injury can make things
+    worse.
+- question: How should a minor burn usually be managed in basic first aid?
+  options:
+    A: Cover it with butter
+    B: Cool it under running water as appropriate and seek further help if needed
+    C: Burst any blisters
+    D: Put adhesive tape directly on it
+  correct_answer: B
+  explanation: Cooling with running water is a standard first-aid response for many
+    burns, while harmful myths such as using butter should be avoided.
+- question: What is an important first-aid aim during a seizure?
+  options:
+    A: Hold the person down firmly
+    B: Protect them from injury and observe until the seizure passes
+    C: Put something in their mouth
+    D: Offer them medication without instructions
+  correct_answer: B
+  explanation: During a seizure, the focus is on safety, observation and getting urgent
+    help when needed.
+- question: Why is calm communication important during a first-aid incident?
+  options:
+    A: It can reduce distress and help the person cooperate
+    B: It replaces clinical assessment
+    C: It stops the need for reporting
+    D: It is only needed for witnesses
+  correct_answer: A
+  explanation: A calm manner supports reassurance, dignity and clearer responses from
+    the person if they are able to communicate.
+- question: What should a care worker do if they are unsure whether a situation is
+    life-threatening?
+  options:
+    A: Avoid calling for help in case it is unnecessary
+    B: Escalate early and seek urgent advice or emergency help as appropriate
+    C: Wait until the end of the shift
+    D: Ask social media for advice
+  correct_answer: B
+  explanation: When red flags are present or uncertainty remains, early escalation
+    is safer than delay.
+- question: Why should contaminated surfaces or equipment be cleaned after first aid?
+  options:
+    A: Only to improve appearance
+    B: To reduce infection risk for the person, staff and others
+    C: Because reporting is optional otherwise
+    D: To replace hand hygiene
+  correct_answer: B
+  explanation: First-aid incidents may involve blood or body fluids, so safe cleaning
+    and disposal are part of infection prevention.
+- question: What is the best reason to explain what you are doing during first aid?
+  options:
+    A: To fill time until help arrives
+    B: To support cooperation, reduce fear and maintain dignity
+    C: To avoid checking breathing
+    D: To test the person’s memory
+  correct_answer: B
+  explanation: Clear explanations are part of person-centred care and can help the
+    person feel safer and more involved.
+- question: Which symptom should raise concern about a possible stroke and urgent
+    escalation?
+  options:
+    A: A new facial droop or sudden weakness on one side
+    B: Mild hunger before tea
+    C: A long-standing bruise
+    D: Slight boredom
+  correct_answer: A
+  explanation: Sudden facial droop, arm weakness or speech problems are classic stroke
+    red flags and need urgent response.
+- question: What should a care worker avoid doing if they are not trained for a specific
+    first-aid technique?
+  options:
+    A: Acting outside their competence
+    B: Calling for help
+    C: Using gloves
+    D: Recording the event
+  correct_answer: A
+  explanation: Staff must stay within training and competence and seek appropriate
+    help rather than attempting unsafe interventions.
+- question: Why is accurate handover to paramedics or clinicians important?
+  options:
+    A: It helps them understand what happened, what was observed and what actions
+      were taken
+    B: It replaces the incident form forever
+    C: It means the person does not need further assessment
+    D: It is only for hospital settings
+  correct_answer: A
+  explanation: A clear handover supports continuity of care and quicker decision-making
+    by responders.
+- question: What is the best approach to privacy during first aid in a home or care
+    setting?
+  options:
+    A: Ignore privacy because speed is all that matters
+    B: Protect dignity where possible, for example with covers or by limiting unnecessary
+      exposure
+    C: Leave the person alone so privacy is perfect
+    D: Ask unrelated visitors to watch
+  correct_answer: B
+  explanation: Even during urgent care, dignity still matters and should be preserved
+    as far as the situation allows.
+- question: What is the overall standard expected of basic first aid in adult social
+    care?
+  options:
+    A: Calm, safe, prompt action within competence, with clear escalation and reporting
+    B: Advanced hospital-level treatment
+    C: No action until a manager arrives
+    D: Immediate movement of every injured person
+  correct_answer: A
+  explanation: The role is to respond safely, seek the right help and document clearly
+    rather than providing advanced treatment.
+compliance_notes:
+- Staff must work within the limits of their training and role.
+- First-aid events should be documented and escalated according to reporting procedures.
+- Emergency help must be sought promptly where life-threatening signs are present.
+handoff_prompt: 'Create a clear, reassuring slide deck for adult social care workers
+  on basic first aid. Use a practical, non-clinical tone with domestic care imagery
+  rather than hospital scenes. Emphasise scene safety, emergency escalation, infection
+  prevention, dignity and reporting. Include simple flow diagrams, red-flag callout
+  boxes and accessible icon-led summary slides.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

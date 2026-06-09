@@ -1,0 +1,469 @@
+course_id: safeguarding-adults
+course_title: Safeguarding Adults
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 45
+source_policies:
+- policy_code: CR74
+  title: Safeguarding Adults Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/rights
+    and abuse/CR74-Safeguarding Adults Policy and Procedure.md
+learning_objectives:
+- Explain what safeguarding means under the Care Act 2014 and who it applies to
+- Identify the main forms of abuse and neglect and their signs and indicators
+- Describe the six safeguarding principles from the Care Act 2014 statutory guidance
+- Know how to respond to a disclosure or suspicion of abuse
+- Understand the reporting process, including when and how to raise a safeguarding
+  concern
+- Recognise the importance of Making Safeguarding Personal
+slides:
+- slide_number: 1
+  slide_title: What Is Safeguarding?
+  purpose: Introduce the concept of safeguarding and set the legal context
+  key_points:
+  - Safeguarding means protecting adults from harm and neglect
+  - The Care Act 2014 sets out statutory safeguarding duties for local authorities
+  - Safeguarding applies to any adult who has care and support needs, is experiencing
+    or at risk of abuse or neglect, and cannot protect themselves because of those
+    needs
+  - Safeguarding is everybody's business — not just managers
+  speaker_notes: 'Open by explaining that safeguarding is not optional — it is a legal
+    duty grounded in the Care Act 2014. Make clear that the three-part test (care
+    and support needs, experiencing or at risk of abuse, unable to protect themselves)
+    determines who the duties apply to. Emphasise that every member of staff has a
+    role regardless of their job title.
+
+    '
+  suggested_visual: Shield icon protecting a person silhouette, with the Care Act
+    2014 referenced beneath
+- slide_number: 2
+  slide_title: The Six Safeguarding Principles
+  purpose: Present the guiding principles that underpin all safeguarding practice
+  key_points:
+  - Empowerment — support people to make their own decisions with informed consent
+  - Prevention — act before harm occurs
+  - Proportionality — use the least intrusive response appropriate to the risk
+  - Protection — support and represent those in greatest need
+  - Partnership — work with communities and other agencies
+  - Accountability — be transparent in delivering safeguarding
+  speaker_notes: 'Walk through each principle with a brief real-world example. Stress
+    that these six principles come directly from the Care Act 2014 statutory guidance
+    and should guide every safeguarding decision. For example, proportionality means
+    not imposing blanket restrictions when a targeted response would work.
+
+    '
+  suggested_visual: Six-segment wheel or hexagon diagram, one segment per principle,
+    each with a small icon
+- slide_number: 3
+  slide_title: Forms of Abuse — Part 1
+  purpose: Cover the first group of abuse types staff must recognise
+  key_points:
+  - Physical abuse — hitting, slapping, restraint, misuse of medication
+  - Domestic violence or abuse — controlling, coercive or threatening behaviour by
+    an intimate partner or family member
+  - Sexual abuse — any sexual act the person has not consented to or could not consent
+    to
+  - Psychological or emotional abuse — threats, humiliation, intimidation, isolation,
+    cyberbullying
+  speaker_notes: 'Explain each type briefly and give one or two signs or indicators
+    for each. Remind learners that indicators are not proof but should always prompt
+    further enquiry. Emphasise that abuse can happen to anyone regardless of age,
+    background or setting.
+
+    '
+  suggested_visual: Four-quadrant layout with icons for each abuse type and key indicators
+    listed
+- slide_number: 4
+  slide_title: Forms of Abuse — Part 2
+  purpose: Cover the remaining abuse types from the Care Act 2014 guidance
+  key_points:
+  - Financial or material abuse — theft, fraud, coercion around wills or property,
+    internet scamming
+  - Modern slavery — trafficking, forced labour, domestic servitude
+  - Discriminatory abuse — harassment or unfair treatment based on protected characteristics
+  - Organisational or institutional abuse — poor practice, rigid regimes, lack of
+    person-centred care
+  - Neglect and acts of omission — ignoring care needs, withholding medication or
+    nutrition
+  - Self-neglect — failure to care for personal hygiene, health or surroundings, including
+    hoarding
+  speaker_notes: 'Continue the overview from the previous slide. Highlight that organisational
+    abuse can be systemic — patterns of poor care rather than one-off incidents. Note
+    that self-neglect may not always prompt a section 42 enquiry but still needs assessment
+    on a case-by-case basis.
+
+    '
+  suggested_visual: Continuation grid with icons for each remaining abuse type
+- slide_number: 5
+  slide_title: Who Is at Higher Risk?
+  purpose: Help staff identify groups who may be more vulnerable
+  key_points:
+  - People with care and support needs such as older adults or people with disabilities
+  - People with communication difficulties who may not be able to alert others
+  - People with cognitive impairment who may not recognise they are being abused
+  - Anyone can perpetrate abuse — staff, family, friends, volunteers, other service
+    users
+  speaker_notes: 'Stress that vulnerability is situational, not a permanent label.
+    People become more at risk when they depend on others for basic needs. Anyone
+    in contact with the person can be a source of harm — including professionals and
+    family members.
+
+    '
+  suggested_visual: Concentric circles showing the person at the centre surrounded
+    by potential sources of risk
+- slide_number: 6
+  slide_title: Making Safeguarding Personal
+  purpose: Explain the person-led, outcomes-focused approach to safeguarding
+  key_points:
+  - Engage the person in a conversation about how best to respond to their situation
+  - Focus on the outcomes they want to achieve
+  - Enhance involvement, choice and control
+  - Being safe is only one of the things people want — staff should not impose safety
+    measures that ignore individual wellbeing
+  speaker_notes: 'Making Safeguarding Personal is a shift from process-driven to person-led
+    safeguarding. Ask what the person wants to happen, not just what you think should
+    happen. Desired outcomes must be realistic but should not be unduly restricted
+    by the organisation.
+
+    '
+  suggested_visual: Speech bubble from a person icon saying "What do you want to happen?"
+    with an outcomes arrow
+- slide_number: 7
+  slide_title: Responding to a Disclosure
+  purpose: Give staff a clear step-by-step guide for when someone discloses abuse
+  key_points:
+  - Stay calm and do not show shock or disbelief
+  - Listen without interrupting — let the person tell you in their own words
+  - Do not press for detail or ask leading questions
+  - Reassure them they are right to share and explain you must pass it on
+  - Ensure immediate safety — call 999 if there is danger to life or a crime in progress
+  - Preserve evidence where possible
+  speaker_notes: 'Role-play or scenario-based learning works well here. Walk through
+    the "straight away" and "then" steps. Stress that staff must never promise to
+    keep a disclosure secret, and must never contact the person alleged to have caused
+    harm.
+
+    '
+  suggested_visual: 'Numbered step-by-step flowchart: Listen → Reassure → Record →
+    Report'
+- slide_number: 8
+  slide_title: Recording and Reporting
+  purpose: Explain documentation duties and the reporting chain
+  key_points:
+  - Record what the person actually said using their own words and phrases
+  - Note the setting, who was present, and use body maps for visible injuries
+  - Sign and date the record, noting time and location
+  - Report to the safeguarding lead or registered manager without delay
+  - If the concern involves the manager, escalate to a deputy, the local authority,
+    or the CQC
+  speaker_notes: 'Good records are essential — they may be needed in legal proceedings.
+    Write factually, avoid opinions, and use black ink so copies can be made. Staff
+    must report even if they are unsure — it is better to report and be wrong than
+    to stay silent and leave someone at risk.
+
+    '
+  suggested_visual: Notepad icon with bullet checklist and an upward arrow showing
+    escalation path
+- slide_number: 9
+  slide_title: The Safeguarding Referral Process
+  purpose: Outline what happens after a concern is raised internally
+  key_points:
+  - The safeguarding lead applies the three-part test from Section 42(1) of the Care
+    Act 2014
+  - If criteria are met, a referral is made to the local authority safeguarding adults
+    team
+  - The local authority decides whether a safeguarding enquiry is needed and who will
+    conduct it
+  - If a service user does not want action but abuse is suspected, a referral must
+    still be made
+  - The CQC must also be notified of abuse or alleged abuse without delay
+  speaker_notes: 'Explain the decision-making pre-referral. The safeguarding lead
+    considers factors such as intent, frequency, consent, and risk to others. Even
+    where the person does not want an investigation, the duty to refer remains — but
+    their wishes are taken into account throughout.
+
+    '
+  suggested_visual: Decision tree flowchart showing the path from concern to referral
+    to enquiry
+- slide_number: 10
+  slide_title: Consent, Confidentiality and Information Sharing
+  purpose: Clarify when consent is needed and when information can be shared without
+    it
+  key_points:
+  - Seek the service user's consent before sharing information wherever possible
+  - Consent is not required when there is a risk of serious harm to the person or
+    others
+  - For people who lack capacity, follow the Mental Capacity Act principles
+  - Share only what is necessary, with those who need to know, and record the decision
+  - Confidentiality must never be used as a reason to avoid raising a safeguarding
+    concern
+  speaker_notes: 'This is a common area of uncertainty. Staff sometimes hold back
+    because they think consent is always needed. Clarify that the duty to protect
+    overrides confidentiality in serious situations, but the person should always
+    be told what is being shared and why unless doing so would increase risk.
+
+    '
+  suggested_visual: Balanced scales icon — confidentiality on one side, duty to protect
+    on the other
+- slide_number: 11
+  slide_title: Whistleblowing and Escalation
+  purpose: Ensure staff know they can raise concerns outside the normal chain if needed
+  key_points:
+  - Use the Raising Concerns or Whistleblowing procedure if you cannot use the normal
+    reporting route
+  - You are protected by the Public Interest Disclosure Act 1998 — genuine concerns
+    will not lead to reprisal
+  - External escalation routes include the local authority safeguarding team, the
+    CQC, and the police
+  - Never assume someone else will act — if you suspect abuse, you must report it
+  speaker_notes: 'Link this back to the organisational culture. A good service has
+    a clear, well-publicised whistleblowing policy and staff who are confident to
+    use it. Remind learners that not reporting is never the safe option — inaction
+    can have serious consequences for people at risk.
+
+    '
+  suggested_visual: Megaphone icon with escalation arrows pointing to internal, local
+    authority, CQC, and police routes
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Safeguarding is everyone's responsibility — never assume someone else will act
+  - Know the types of abuse and their signs and indicators
+  - Respond calmly, record accurately, and report promptly
+  - Follow Making Safeguarding Personal — focus on what the person wants
+  - Use whistleblowing procedures if your concern is not acted on
+  speaker_notes: 'Recap the key learning points. Encourage learners to revisit their
+    organisation''s safeguarding policy regularly and to attend refresher training.
+    Remind them that good safeguarding practice is simply good care — person-centred,
+    respectful and vigilant.
+
+    '
+  suggested_visual: Checklist summary graphic with tick marks against each key takeaway
+quiz_questions:
+- question: Under the Care Act 2014, safeguarding duties apply to an adult who meets
+    which three criteria?
+  options:
+    A: Has care and support needs, is experiencing or at risk of abuse, and cannot
+      protect themselves because of those needs
+    B: Is over 65, lives alone, and has a diagnosed disability
+    C: Has been referred by a GP, is receiving funded care, and has a social worker
+    D: Is in a care home, has a mental health condition, and has no family
+  correct_answer: A
+  explanation: The Care Act 2014 Section 42(1) sets out these three specific criteria.
+    Safeguarding duties are not limited by age, living situation or funding status.
+- question: Which of the following is NOT one of the six safeguarding principles from
+    the Care Act 2014?
+  options:
+    A: Empowerment
+    B: Proportionality
+    C: Confidentiality
+    D: Accountability
+  correct_answer: C
+  explanation: The six principles are Empowerment, Prevention, Proportionality, Protection,
+    Partnership and Accountability. Confidentiality is important but is not one of
+    the six safeguarding principles.
+- question: A service user tells you they are being hurt by a family member. What
+    should you do first?
+  options:
+    A: Contact the family member to hear their side of the story
+    B: Listen calmly, reassure the person, and explain you need to pass the information
+      on
+    C: Wait to see if it happens again before taking action
+    D: Promise the person you will keep it confidential
+  correct_answer: B
+  explanation: You should listen without judgement, reassure the person they were
+    right to tell you, and explain you must share the information. Never contact the
+    alleged abuser, wait, or promise secrecy.
+- question: When can you share safeguarding information without the service user's
+    consent?
+  options:
+    A: Never — consent is always required by law
+    B: Whenever a manager asks you to
+    C: When there is a risk of serious harm to the person or others
+    D: Only if the police have formally requested it
+  correct_answer: C
+  explanation: While consent should always be sought where possible, it is not required
+    when there is a risk of serious harm. The duty to protect overrides the right
+    to confidentiality in these circumstances.
+- question: What does Making Safeguarding Personal mean in practice?
+  options:
+    A: Keeping all safeguarding matters private within the organisation
+    B: Engaging the person in deciding how to respond to their situation and focusing
+      on the outcomes they want
+    C: Allowing the person to decide whether any action is taken at all
+    D: Assigning a personal safeguarding officer to each service user
+  correct_answer: B
+  explanation: Making Safeguarding Personal is about person-led, outcomes-focused
+    safeguarding. It means having a conversation with the person about what they want
+    to happen, while still fulfilling your duty to report.
+- question: Which abuse type includes threats, humiliation, intimidation and isolation?
+  options:
+    A: Physical abuse
+    B: Psychological or emotional abuse
+    C: Financial abuse
+    D: Modern slavery
+  correct_answer: B
+  explanation: Psychological or emotional abuse includes behaviours that undermine
+    a person’s confidence, dignity and wellbeing, such as intimidation, humiliation
+    and isolation.
+- question: Which of the following is an example of organisational or institutional
+    abuse?
+  options:
+    A: A stranger stealing a purse in the street
+    B: A relative using pressure to change a will
+    C: A service running rigid routines that ignore people’s choices and dignity
+    D: A neighbour making a nuisance call
+  correct_answer: C
+  explanation: Organisational abuse is poor practice embedded in a service, such as
+    inflexible routines, task-led care or systems that ignore person-centred needs.
+- question: What is the most appropriate response if there is immediate danger to
+    life or a crime is in progress?
+  options:
+    A: Wait for the next staff handover
+    B: Call the safeguarding lead first and do nothing else
+    C: Call 999 straight away
+    D: Finish your notes before acting
+  correct_answer: C
+  explanation: Immediate safety comes first. If there is danger to life or a crime
+    is happening, staff must call 999 without delay.
+- question: Why should staff avoid asking leading questions after a disclosure?
+  options:
+    A: Because it wastes time
+    B: Because it may affect the person’s account and any later investigation
+    C: Because only police officers are allowed to speak to service users
+    D: Because records are not needed if abuse is obvious
+  correct_answer: B
+  explanation: Leading questions can distort the person’s own account and may compromise
+    future safeguarding or police enquiries. Staff should listen and record, not investigate.
+- question: What should be recorded when documenting a safeguarding concern?
+  options:
+    A: Only your personal opinion about what happened
+    B: A short summary from memory at the end of the week
+    C: What the person said, who was present, the time, place and any observed injuries
+    D: Only the manager’s view of the incident
+  correct_answer: C
+  explanation: Safeguarding records should be factual, timely and accurate, including
+    the person’s own words, relevant context and any visible injuries or evidence.
+- question: If the safeguarding concern involves the registered manager, what should
+    you do?
+  options:
+    A: Keep it to yourself until they return from leave
+    B: Report it to the manager anyway because policy requires it
+    C: Escalate to a deputy, the local authority, the CQC or another appropriate route
+    D: Ask the alleged abuser to explain first
+  correct_answer: C
+  explanation: If the normal reporting route is compromised, staff must escalate through
+    alternative internal or external routes rather than staying silent.
+- question: What does the principle of proportionality mean in safeguarding?
+  options:
+    A: Using the least intrusive response that matches the risk presented
+    B: Reporting only concerns involving serious injury
+    C: Treating every concern in exactly the same way
+    D: Letting family members decide what action to take
+  correct_answer: A
+  explanation: Proportionality means responding in a way that is appropriate to the
+    level of risk, without imposing unnecessary restrictions.
+- question: Which statement about self-neglect is most accurate?
+  options:
+    A: It always triggers a Section 42 enquiry automatically
+    B: It refers only to poor housekeeping
+    C: It can include poor hygiene, failure to care for health, or hoarding and must
+      be assessed case by case
+    D: It is never a safeguarding issue
+  correct_answer: C
+  explanation: Self-neglect can involve a range of behaviours affecting wellbeing
+    and safety. It requires assessment on its own facts and may require safeguarding
+    action.
+- question: Who can be a perpetrator of abuse?
+  options:
+    A: Only paid care staff
+    B: Only family members
+    C: Only other service users
+    D: Anyone, including staff, relatives, volunteers, friends or other service users
+  correct_answer: D
+  explanation: Abuse can be carried out by many different people, including those
+    close to the person and professionals involved in their care.
+- question: What does the safeguarding lead do after a concern is reported internally?
+  options:
+    A: Apply the Section 42 criteria and consider whether a referral to the local
+      authority is required
+    B: Delete the notes if there is no obvious injury
+    C: Wait for the family to decide whether to proceed
+    D: Close the matter unless the police are already involved
+  correct_answer: A
+  explanation: The safeguarding lead considers the legal criteria, risk factors and
+    circumstances to decide whether a safeguarding referral should be made.
+- question: Why must confidentiality never be used as a reason to avoid raising a
+    safeguarding concern?
+  options:
+    A: Because all care records are public documents
+    B: Because protecting people from abuse and serious harm can override normal confidentiality
+    C: Because consent is irrelevant in all safeguarding matters
+    D: Because only managers are bound by confidentiality
+  correct_answer: B
+  explanation: Confidentiality is important, but it must not become a barrier to protecting
+    someone from abuse, neglect or serious harm.
+- question: What protection is highlighted for staff who raise genuine concerns through
+    whistleblowing routes?
+  options:
+    A: Automatic promotion
+    B: A legal right to stay anonymous in every case
+    C: Protection from reprisal under the Public Interest Disclosure Act 1998
+    D: Exemption from all disciplinary procedures
+  correct_answer: C
+  explanation: The course explains that staff who raise genuine concerns are protected
+    by whistleblowing law and should not suffer reprisals for speaking up.
+- question: Which action best reflects the safeguarding principle of empowerment?
+  options:
+    A: Deciding what is safest without consulting the person
+    B: Supporting the person to make informed choices about what happens next
+    C: Sharing information with every professional involved regardless of relevance
+    D: Delaying action until a full investigation is complete
+  correct_answer: B
+  explanation: Empowerment is about supporting people to make their own decisions
+    and to give informed consent wherever possible.
+- question: What is the best reason to preserve evidence after suspected abuse?
+  options:
+    A: To avoid writing a report
+    B: To help any safeguarding or criminal investigation
+    C: To decide staff rotas for the next week
+    D: To prove the service is never at fault
+  correct_answer: B
+  explanation: Preserving evidence can support enquiries by managers, safeguarding
+    teams or the police and helps ensure the concern is properly investigated.
+- question: Which statement best sums up safeguarding practice in adult social care?
+  options:
+    A: It is mainly the manager’s responsibility
+    B: It only applies in care homes
+    C: It is everyone’s responsibility and should be person-centred, prompt and well
+      recorded
+    D: It should only be used once abuse has been proven
+  correct_answer: C
+  explanation: The course stresses that safeguarding is everybody’s business and depends
+    on early action, accurate recording and a person-led approach.
+compliance_notes:
+- Meets CQC Regulation 13 — Safeguarding service users from abuse and improper treatment
+- Aligns with Care Act 2014 Section 42 safeguarding duties and Chapter 14 statutory
+  guidance
+- Supports the six safeguarding principles and Making Safeguarding Personal framework
+- References the Public Interest Disclosure Act 1998 for whistleblowing protections
+handoff_prompt: 'Create a professional e-learning slide deck for "Safeguarding Adults"
+  aimed at adult social care staff.
+
+  The course has 12 slides covering: the definition of safeguarding under the Care
+  Act 2014, the six safeguarding principles, forms of abuse and their indicators,
+  high-risk groups, Making Safeguarding Personal, responding to disclosures, recording
+  and reporting, the referral process, consent and information sharing, whistleblowing,
+  and a summary. Use clear icons and diagrams rather than stock photos. Keep text
+  concise — bullet points not paragraphs. Use a professional but approachable colour
+  scheme. Include the suggested visuals noted in each slide.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

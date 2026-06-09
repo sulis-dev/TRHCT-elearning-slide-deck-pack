@@ -1,0 +1,383 @@
+course_id: data-protection-confidentiality
+course_title: Data Protection and Confidentiality
+category: governance
+level: induction
+audience: All staff working in adult social care settings
+duration_minutes: 35
+source_policies:
+- policy_code: CR07
+  title: Data Protection and Confidentiality Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/data protection/policies/CR07
+    -Data Protection and Confidentiality Policy and Procedure.md
+learning_objectives:
+- Explain the core principles of confidentiality in social care
+- Identify what constitutes personal and sensitive personal information
+- Describe the Caldicott Principles and how they apply to information sharing
+- Know when information can be shared without consent
+- Apply practical data security measures in day-to-day work
+- Understand the consequences of a confidentiality breach
+slides:
+- slide_number: 1
+  slide_title: Why Data Protection and Confidentiality Matter
+  purpose: Set the context for why protecting information is essential in care
+  key_points:
+  - Service users share personal and sensitive information in trust
+  - Respecting confidentiality supports the right to private life under Article 8
+    of the Human Rights Act
+  - Breaches can harm service users, damage trust and lead to disciplinary action
+    or prosecution
+  - UK GDPR, the Data Protection Act 2018 and the common law duty of confidentiality
+    all apply
+  speaker_notes: 'Open by reminding learners that care workers have access to some
+    of the most private information about a person — their health, their relationships,
+    their finances. That access comes with responsibility. A breach is not just a
+    policy issue — it can cause real harm to real people.
+
+    '
+  suggested_visual: Padlock icon over a personal file, with legislative references
+    listed below
+- slide_number: 2
+  slide_title: What Is Personal and Sensitive Information?
+  purpose: Define the types of information that must be protected
+  key_points:
+  - Personal information identifies a person — name, address, phone number, date of
+    birth
+  - 'Sensitive personal information includes: health conditions, sexual orientation,
+    ethnicity, religion, political views, criminal history'
+  - Business-sensitive information includes commercial data that could damage the
+    organisation if disclosed
+  - All types require appropriate protection
+  speaker_notes: 'Help learners understand that almost everything they handle in a
+    care role is personal information. Care plans, medication records, daily notes,
+    rotas with names — all need protecting. Sensitive personal information has extra
+    protections under UK GDPR because misuse could cause significant harm.
+
+    '
+  suggested_visual: Two-tier classification diagram — personal information on top,
+    sensitive personal information highlighted below
+- slide_number: 3
+  slide_title: The Caldicott Principles
+  purpose: Introduce the eight principles that guide handling of confidential information
+  key_points:
+  - 'Principle 1: Justify the purpose for using confidential information'
+  - 'Principle 2: Do not use personal confidential data unless absolutely necessary'
+  - 'Principle 3: Use the minimum necessary data'
+  - 'Principle 4: Access on a strict need-to-know basis'
+  - 'Principle 5: Everyone with access must understand their responsibilities'
+  - 'Principle 6: Comply with the law'
+  - 'Principle 7: The duty to share can be as important as the duty to protect'
+  - 'Principle 8: Inform service users about how their information is used'
+  speaker_notes: 'The Caldicott Principles are the gold standard for handling health
+    and care information. Walk through each briefly. Highlight Principle 7 — sometimes
+    not sharing information is the bigger risk, especially in safeguarding situations.
+
+    '
+  suggested_visual: Eight numbered cards in a row, each with a principle keyword and
+    small icon
+- slide_number: 4
+  slide_title: When Can You Share Information?
+  purpose: Clarify the rules around information sharing — with and without consent
+  key_points:
+  - Always try to get consent before sharing information
+  - Share only what is needed, with those who need to know, for a lawful purpose
+  - 'You can share without consent when: there is a risk of serious harm, it is required
+    by law, or it is in the public interest'
+  - For people who lack capacity, share in their best interests following the MCA
+  - Record every decision to share or not to share, and the reasons for it
+  speaker_notes: 'This is where staff often feel uncertain. Reassure them that the
+    law supports information sharing when it is needed to protect people. Confidentiality
+    should never be used as a barrier to raising a safeguarding concern or sharing
+    information that is essential for safe care.
+
+    '
+  suggested_visual: Decision tree — Does the person consent? → Yes → Share appropriately
+    / No → Is there a risk of serious harm? → Yes → Share and record
+- slide_number: 5
+  slide_title: Confidentiality in Practice
+  purpose: Give practical guidance on maintaining confidentiality day to day
+  key_points:
+  - Do not discuss service users in public places or where you can be overheard
+  - Keep written records secure — in locked cabinets, not in unattended vehicles
+  - Lock computer screens when you leave your desk and never share passwords
+  - Do not discuss service users on social media or post photos or videos
+  - Return rotas and documents containing personal information for secure disposal
+  speaker_notes: 'Breaches are often unintentional — a conversation overheard in a
+    supermarket, a rota left on a car seat, a care plan left open on a desk. Run through
+    the practical dos and don''ts. Emphasise that social media is a particularly high-risk
+    area — staff must never post anything that could identify a service user.
+
+    '
+  suggested_visual: Split dos and don'ts layout — green ticks for good practice, red
+    crosses for common mistakes
+- slide_number: 6
+  slide_title: Electronic Data Security
+  purpose: Cover the key rules for handling digital information safely
+  key_points:
+  - Use strong, unique passwords and never share them
+  - Do not save personal information on personal devices or removable media
+  - Send person-identifiable information by email only if encrypted
+  - Use email disclaimers for external correspondence
+  - Follow the organisation's policies on remote working and taking information off-site
+  speaker_notes: 'Digital security is increasingly important as more care records
+    move online. Staff must follow the same principles digitally as they would with
+    paper records. If you receive a fax or email containing personal information in
+    error, notify the sender immediately and do not forward it.
+
+    '
+  suggested_visual: Laptop with a shield icon, surrounded by security tips
+- slide_number: 7
+  slide_title: What Happens If Confidentiality Is Breached?
+  purpose: Explain the consequences of a breach and how to report one
+  key_points:
+  - Report any actual or suspected breach to the manager immediately
+  - Significant breaches may need to be reported to the Information Commissioner's
+    Office (ICO)
+  - Staff may face disciplinary action — and deliberate or reckless breaches can lead
+    to prosecution
+  - The duty of confidentiality continues after the service user has died
+  - Lessons learned from breaches are used to improve practice
+  speaker_notes: 'Be clear about consequences without being threatening. The aim is
+    to prevent breaches, not punish staff. Emphasise that reporting a breach early
+    limits the damage. Covering up a breach is always worse than reporting it.
+
+    '
+  suggested_visual: 'Warning triangle icon leading to a three-step response chain:
+    Report → Investigate → Learn'
+- slide_number: 8
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce the core messages from the course
+  key_points:
+  - Treat all personal information with respect — it belongs to the service user,
+    not to you
+  - Follow the Caldicott Principles — justify, minimise, secure
+  - Share information when it is needed for safe care or safeguarding — do not let
+    confidentiality become a barrier
+  - Keep records secure — paper and digital
+  - Report any breach immediately and learn from mistakes
+  speaker_notes: 'Recap the key points. Remind learners that confidentiality and data
+    protection are not about keeping secrets — they are about handling information
+    responsibly. Signpost to the organisation''s data protection policies and the
+    ICO website for further guidance.
+
+    '
+  suggested_visual: Padlock closing over a checklist of key takeaways
+quiz_questions:
+- question: Which of the following is an example of sensitive personal information?
+  options:
+    A: A service user's name and address
+    B: A service user's health condition and ethnic origin
+    C: The name of the service user's GP
+    D: The date a care plan was last reviewed
+  correct_answer: B
+  explanation: Sensitive personal information includes details about health, ethnicity,
+    religion, sexual orientation and other characteristics that require extra protection
+    under UK GDPR. Names and addresses are personal information but not classified
+    as sensitive.
+- question: 'Caldicott Principle 7 states that:'
+  options:
+    A: Personal data must never be shared outside the organisation
+    B: The duty to share information can be as important as the duty to protect confidentiality
+    C: All information sharing must be authorised by a Caldicott Guardian
+    D: Service users must always give written consent before information is shared
+  correct_answer: B
+  explanation: Principle 7 recognises that not sharing information can be just as
+    harmful as sharing it inappropriately. This is particularly important in safeguarding
+    situations where sharing information may be essential to protect someone from
+    harm.
+- question: You overhear a colleague discussing a service user's care in the supermarket.
+    What should you do?
+  options:
+    A: Join the conversation to correct any inaccuracies
+    B: Ignore it — it is not your responsibility
+    C: Raise it with the colleague privately and report the breach to your manager
+    D: Post about it on social media to raise awareness of poor practice
+  correct_answer: C
+  explanation: Discussing service user information in public places is a breach of
+    confidentiality. You should raise it with the colleague privately and report it
+    to your manager so it can be dealt with appropriately.
+- question: When can you share personal information without the service user's consent?
+  options:
+    A: Whenever a family member asks for an update
+    B: When there is a risk of serious harm, it is required by law, or it is in the
+      public interest
+    C: When it would save you time
+    D: When the service user is unlikely to find out
+  correct_answer: B
+  explanation: Information can be shared without consent when there is a risk of serious
+    harm, when the law requires it, or when it is in the public interest. It should
+    never be shared for convenience or without proper justification.
+- question: 'The duty of confidentiality ends when:'
+  options:
+    A: The service user moves to another provider
+    B: The service user dies
+    C: It does not end — the duty continues even after death
+    D: The service user's care package is reviewed
+  correct_answer: C
+  explanation: Although UK GDPR no longer applies to data about deceased individuals,
+    the common law duty of confidentiality continues after death. Information about
+    a deceased service user must still be treated with respect.
+- question: What is the best description of personal information?
+  options:
+    A: Information that can identify a person, directly or indirectly
+    B: Only information written in a care plan
+    C: Only information about health conditions
+    D: Information shared verbally but not written down
+  correct_answer: A
+  explanation: Personal information is any information that identifies, or could identify,
+    an individual. This can include names, addresses, dates of birth, phone numbers
+    and more.
+- question: Which Caldicott Principle says you should use the minimum necessary data?
+  options:
+    A: Principle 1
+    B: Principle 3
+    C: Principle 5
+    D: Principle 8
+  correct_answer: B
+  explanation: Principle 3 requires staff to use only the minimum confidential information
+    needed for the purpose.
+- question: What does need-to-know access mean in practice?
+  options:
+    A: Any staff member can open any record if they are curious
+    B: Information should only be available to people who need it for their role
+    C: All records should be shared in team group chats
+    D: Family members can view records whenever they visit
+  correct_answer: B
+  explanation: Need-to-know access means limiting confidential information to those
+    who require it to provide safe care or perform their job lawfully.
+- question: What should you do with paper records containing personal information
+    when they are not in use?
+  options:
+    A: Leave them in the car for the next visit
+    B: Keep them in a locked, secure place
+    C: Take them home for convenience
+    D: Put them in ordinary household recycling
+  correct_answer: B
+  explanation: Paper records must be kept secure, such as in locked cabinets or approved
+    secure storage, to prevent unauthorised access or loss.
+- question: Which action is most appropriate when you leave a computer workstation?
+  options:
+    A: Leave the screen open if you are only away for a minute
+    B: Ask a colleague to watch it
+    C: Lock the screen and keep your password private
+    D: Write your password on a sticky note by the monitor
+  correct_answer: C
+  explanation: Locking screens and protecting passwords are basic but essential digital
+    security measures to prevent unauthorised access.
+- question: Which statement about passwords is correct?
+  options:
+    A: It is acceptable to share them with trusted colleagues on the same shift
+    B: They should be strong, unique and never shared
+    C: They should be simple so they are easy to remember
+    D: They only matter for office staff
+  correct_answer: B
+  explanation: Staff must use strong, unique passwords and must not share them. Passwords
+    protect confidential care information and system access.
+- question: What is the safest rule about social media and service users?
+  options:
+    A: Post only if you do not mention the person’s surname
+    B: Post only in closed groups for care staff
+    C: Do not post photos, videos or identifying details about service users
+    D: Post if the service user is asleep and will not object
+  correct_answer: C
+  explanation: Social media is a high-risk area for confidentiality breaches. Staff
+    must never share identifiable information, images or videos about service users.
+- question: If you receive an email containing personal information by mistake, what
+    should you do?
+  options:
+    A: Forward it to colleagues for advice
+    B: Delete it and say nothing
+    C: Notify the sender promptly and follow organisational procedures
+    D: Save a copy on a personal device just in case
+  correct_answer: C
+  explanation: Mis-sent personal information must be dealt with quickly. The sender
+    should be informed and the incident handled in line with policy to reduce harm.
+- question: Why is recording the reason for information sharing important?
+  options:
+    A: It shows the decision was considered and supports accountability
+    B: It removes the need to ask for consent in future
+    C: It means any staff member can share the same information later
+    D: It avoids the need for secure storage
+  correct_answer: A
+  explanation: Recording why information was or was not shared creates a clear audit
+    trail and shows that confidentiality and safety were balanced properly.
+- question: Which legal framework is specifically named in the course as applying
+    to data handling in care?
+  options:
+    A: The Companies Act 2006 only
+    B: UK GDPR and the Data Protection Act 2018
+    C: The Equality Act 2010 only
+    D: The Health and Safety at Work Act only
+  correct_answer: B
+  explanation: The course references UK GDPR and the Data Protection Act 2018, alongside
+    the common law duty of confidentiality, as key legal frameworks.
+- question: What is the best reason to report a confidentiality breach immediately?
+  options:
+    A: It may limit harm and allow the organisation to take prompt action
+    B: It guarantees no further investigation will be needed
+    C: It automatically prevents disciplinary action
+    D: It means the ICO never needs to be informed
+  correct_answer: A
+  explanation: Early reporting helps contain the breach, assess risk, support affected
+    people and meet any regulatory reporting duties.
+- question: Which of the following is business-sensitive information?
+  options:
+    A: A service user’s allergy status
+    B: A member of staff’s shift preference
+    C: Commercial information that could damage the organisation if disclosed
+    D: A public CQC rating already published online
+  correct_answer: C
+  explanation: The course notes that business-sensitive information includes commercial
+    data that could harm the organisation if shared improperly.
+- question: What should staff remember about confidentiality and safeguarding?
+  options:
+    A: Confidentiality always prevents any safeguarding referral
+    B: Safeguarding information can never be shared verbally
+    C: Confidentiality should not be used as a barrier when sharing information is
+      needed to protect someone
+    D: Only the police may share safeguarding information
+  correct_answer: C
+  explanation: The duty to protect people can require information sharing. Staff should
+    not hide behind confidentiality when a person is at risk of abuse or serious harm.
+- question: Which of the following is the best example of poor confidentiality practice?
+  options:
+    A: Checking identity before giving information by telephone
+    B: Using encrypted email for identifiable information
+    C: Leaving a rota with service user names visible in an unattended car
+    D: Returning documents for secure disposal
+  correct_answer: C
+  explanation: Leaving documents in an unattended vehicle creates a clear risk of
+    unauthorised access or loss and is poor confidentiality practice.
+- question: Which statement best sums up good information governance in adult social
+    care?
+  options:
+    A: Keep every piece of information secret no matter what
+    B: Use, store and share information lawfully, securely and only for proper care
+      purposes
+    C: Let experienced staff decide the rules informally
+    D: Share widely to avoid missing anything
+  correct_answer: B
+  explanation: 'Good information governance means handling information responsibly:
+    using only what is needed, keeping it secure and sharing it appropriately for
+    lawful care and safeguarding purposes.'
+compliance_notes:
+- Meets CQC quality statement QSS5 — Safe environments (information governance)
+- Aligns with UK GDPR and the Data Protection Act 2018
+- References the Caldicott Principles (revised 2020) and the common law duty of confidentiality
+- Supports Article 8 of the Human Rights Act 1998 — Right to respect for private and
+  family life
+handoff_prompt: 'Create a professional e-learning slide deck for "Data Protection
+  and Confidentiality" aimed at adult social care staff.
+
+  The course has 8 slides covering: why data protection matters, personal and sensitive
+  information, the Caldicott Principles, information sharing rules, confidentiality
+  in practice, electronic data security, consequences of breaches, and a summary.
+  Use padlock/shield iconography and clear infographics. Keep text concise with bullet
+  points. Use a professional, trustworthy colour scheme (blues and greys).
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

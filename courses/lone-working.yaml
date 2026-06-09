@@ -1,0 +1,328 @@
+course_id: lone-working
+course_title: Lone Working Safety for Adult Social Care Staff
+category: safety
+level: induction
+audience: Adult social care staff who work alone in the community, in service users’
+  homes or in isolated tasks.
+duration_minutes: 45
+source_policies:
+- policy_code: PM22
+  title: Lone Working Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/PM22-Lone Working Policy and Procedure.md
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+learning_objectives:
+- Understand the main risks associated with lone working in social care.
+- Use risk assessments, safe systems and communication arrangements effectively.
+- Recognise warning signs of unsafe environments or behaviour.
+- Know what to do in an emergency or after an incident.
+- Balance personal safety with person-centred care.
+slides:
+- slide_number: 1
+  slide_title: What Lone Working Means
+  purpose: Define lone working and explain where it happens.
+  key_points:
+  - Lone working means working without close or direct supervision
+  - Common in domiciliary care and community visits
+  - Risks can involve environment, travel, violence, manual tasks or isolation
+  - Good systems reduce risk
+  speaker_notes: Clarify that lone working is common in care and not automatically
+    unsafe. The key issue is whether risks have been assessed and controlled, not
+    whether someone is physically alone for a period.
+  suggested_visual: Care worker arriving at a service user’s home alone
+- slide_number: 2
+  slide_title: Key Lone Working Risks
+  purpose: Identify the main hazard categories.
+  key_points:
+  - Unsafe environments
+  - Aggression or challenging behaviour
+  - Poor mobile signal or communication failure
+  - Travel and vehicle issues
+  - Stress and emotional impact
+  speaker_notes: Encourage learners to think broadly about risk. Lone working concerns
+    include not just assault or injury, but also delayed support, poor travel arrangements
+    and the impact of isolation on wellbeing.
+  suggested_visual: Five-icon risk wheel for lone working hazards
+- slide_number: 3
+  slide_title: Risk Assessment Before the Visit
+  purpose: Show how risk assessment supports safe lone working.
+  key_points:
+  - Consider the task, environment and person-specific risks
+  - Check known warnings or previous incidents
+  - Review travel, timing and access arrangements
+  - Do not proceed alone if risk is too high
+  speaker_notes: Make clear that lone working should never be treated as routine admin.
+    Good planning prevents harm. If risk is too high and cannot be controlled, the
+    visit arrangement must change.
+  suggested_visual: Pre-visit risk assessment checklist
+- slide_number: 4
+  slide_title: Safe Systems and Contact Arrangements
+  purpose: Explain the controls that keep lone workers safe.
+  key_points:
+  - Use agreed check-in and check-out systems
+  - Keep phones charged and accessible
+  - Know who to contact if plans change
+  - Follow escalation routes if contact is lost
+  speaker_notes: Lone working safety depends on reliable systems, not guesswork. Explain
+    how check-ins, route planning and escalation procedures help staff get support
+    quickly when something goes wrong.
+  suggested_visual: Timeline showing check-in, visit, check-out and escalation points
+- slide_number: 5
+  slide_title: Personal Safety During Visits
+  purpose: Cover behaviour that reduces risk on site.
+  key_points:
+  - Trust warning signs and reassess if the environment changes
+  - Position yourself with awareness of exits
+  - Keep communication calm and professional
+  - Leave and escalate if safety cannot be maintained
+  speaker_notes: Learners should know they are allowed to prioritise safety. If an
+    environment feels unsafe, or behaviour becomes threatening, withdrawing from the
+    situation can be the correct professional response.
+  suggested_visual: Room layout graphic showing safe positioning near an exit
+- slide_number: 6
+  slide_title: Challenging Behaviour and Conflict
+  purpose: Link lone working to de-escalation and boundaries.
+  key_points:
+  - Stay calm and avoid confrontation
+  - Use clear, respectful communication
+  - Do not continue a task that increases danger
+  - Call for help using agreed procedures
+  speaker_notes: This slide is about early de-escalation rather than restraint or
+    advanced behavioural techniques. Stress that staff should notice escalation signs
+    early and not normalise abusive or threatening behaviour.
+  suggested_visual: Escalation ladder with calm communication cues
+- slide_number: 7
+  slide_title: Travel, Equipment and Communication Risks
+  purpose: Cover practical lone worker vulnerabilities.
+  key_points:
+  - Allow safe travel time between visits
+  - Keep vehicles roadworthy and insured where relevant
+  - Know known poor-signal areas
+  - Carry essential equipment only
+  speaker_notes: 'Many lone working incidents happen around travel and logistics rather
+    than direct care. Practical preparation matters: timing, route planning, signal
+    issues and access to communication all affect safety.'
+  suggested_visual: Car, phone signal and route icons with safety checklist
+- slide_number: 8
+  slide_title: Incident Response and Reporting
+  purpose: Explain what must happen after concerns or harm.
+  key_points:
+  - Get to safety first
+  - Seek emergency help if needed
+  - Report the incident promptly
+  - Record facts and any follow-up risk changes
+  speaker_notes: Learners should know that even near misses can be important. Reporting
+    helps organisations review risk, change staffing arrangements and prevent repeat
+    harm.
+  suggested_visual: Incident response flowchart from danger to reporting
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise lone working good practice.
+  key_points:
+  - Plan the visit
+  - Follow the safe system
+  - Leave if risk becomes unacceptable
+  - Report and review concerns
+  speaker_notes: Close with the message that lone working can be safe when supported
+    by good assessment, good systems and a culture that backs staff when they raise
+    concerns.
+  suggested_visual: Summary shield with four safety pillars
+quiz_questions:
+- question: What is a key principle of safe lone working?
+  options:
+    A: Always continue the visit even if risk increases
+    B: Work without telling anyone where you are
+    C: Use agreed risk controls and contact systems
+    D: Ignore previous incident information
+  correct_answer: C
+  explanation: Safe lone working depends on planned controls and communication arrangements.
+- question: If a risk assessment shows the risk is too high for lone working, what
+    should happen?
+  options:
+    A: The visit should still go ahead alone
+    B: The arrangement should change or be escalated
+    C: The worker should keep quiet
+    D: The service user should be blamed
+  correct_answer: B
+  explanation: High-risk lone working should not proceed without safer arrangements.
+- question: Which is a common lone working risk?
+  options:
+    A: Reliable communication at all times
+    B: Poor mobile signal
+    C: Too many colleagues on site
+    D: Automatic safety without planning
+  correct_answer: B
+  explanation: Poor signal can delay help and is a recognised lone working hazard.
+- question: What should you do if a visit becomes unsafe?
+  options:
+    A: Stay and hope it improves
+    B: Leave if needed and follow escalation procedures
+    C: Ignore your instincts
+    D: Hide the incident afterwards
+  correct_answer: B
+  explanation: Personal safety comes first and unsafe situations must be escalated.
+- question: Why are near misses worth reporting?
+  options:
+    A: They waste time
+    B: They help identify risk and prevent future harm
+    C: They do not matter in care
+    D: They should only be discussed informally
+  correct_answer: B
+  explanation: Near misses provide valuable learning and can prompt safer arrangements.
+- question: What does lone working mean in adult social care?
+  options:
+    A: Working without close or direct supervision
+    B: Working only at night
+    C: Working from an office with several colleagues
+    D: Working without a care plan
+  correct_answer: A
+  explanation: Lone working is about the lack of immediate supervision, not just the
+    time of day or location.
+- question: Before a home visit, what should you check as part of lone working planning?
+  options:
+    A: Whether there are any known warnings, access issues or previous incidents
+    B: Only what snacks are available
+    C: Whether the weather is perfect
+    D: Only the service user’s date of birth
+  correct_answer: A
+  explanation: Pre-visit planning should include known risks, access arrangements
+    and incident history.
+- question: Why are agreed check-in and check-out systems important?
+  options:
+    A: They reduce the need for any risk assessment
+    B: They help others notice quickly if contact is lost or plans change
+    C: They are only for office staff
+    D: They allow workers to skip recording visits
+  correct_answer: B
+  explanation: Reliable contact arrangements are a core control in lone working.
+- question: Which action best supports personal safety during a visit?
+  options:
+    A: Positioning yourself with awareness of exits
+    B: Sitting where you cannot leave easily
+    C: Arguing to prove authority
+    D: Turning your phone off to avoid distractions
+  correct_answer: A
+  explanation: Awareness of exits supports safer withdrawal if the situation changes.
+- question: What should you do if a person’s behaviour begins to escalate during a
+    lone visit?
+  options:
+    A: Stay calm, use respectful communication and leave if safety cannot be maintained
+    B: Match their anger to regain control
+    C: Ignore the warning signs
+    D: Carry on the task regardless
+  correct_answer: A
+  explanation: Early de-escalation and safe withdrawal are professional responses
+    to increasing risk.
+- question: Why should mobile phones be charged and accessible during lone working?
+  options:
+    A: So staff can browse social media
+    B: So help can be contacted quickly if needed
+    C: Because charging replaces planning
+    D: Only to confirm arrival after the shift ends
+  correct_answer: B
+  explanation: Communication equipment must be ready to use in case of emergency or
+    change of plan.
+- question: Which travel issue can increase lone working risk?
+  options:
+    A: Safe travel time built into the rota
+    B: A well-maintained vehicle
+    C: Rushing between visits with no allowance for delays
+    D: Knowing your route in advance
+  correct_answer: C
+  explanation: Unsafe scheduling and travel pressure can increase stress, mistakes
+    and vulnerability.
+- question: What is the most appropriate response if you arrive and the environment
+    feels significantly different from the expected risk assessment?
+  options:
+    A: Proceed as normal because the rota must be completed
+    B: Reassess the risk and follow escalation routes if it is no longer safe
+    C: Pretend not to notice
+    D: Delete the original risk assessment
+  correct_answer: B
+  explanation: Lone workers should reassess changing conditions rather than treating
+    the original plan as fixed.
+- question: Why is lone working risk not limited to violence or aggression?
+  options:
+    A: Because travel, communication failure, isolation and environmental hazards
+      also matter
+    B: Because only emotional risks count
+    C: Because aggression is never relevant
+    D: Because lone work is risk-free if visits are short
+  correct_answer: A
+  explanation: Lone working risk is broad and includes practical and environmental
+    vulnerabilities.
+- question: When is it appropriate to prioritise personal safety over completing a
+    care task?
+  options:
+    A: Only after the end of the shift
+    B: When risk becomes unacceptable or safety cannot be maintained
+    C: Never, because the task always comes first
+    D: Only if another worker gives verbal permission while present
+  correct_answer: B
+  explanation: Care workers are expected to withdraw and escalate when continuing
+    would be unsafe.
+- question: What should be recorded after a lone working incident or near miss?
+  options:
+    A: Only your feelings about the person
+    B: Factual details, actions taken and any needed changes to risk controls
+    C: Nothing if you managed to leave
+    D: Rumours from neighbours
+  correct_answer: B
+  explanation: Clear reporting supports review, learning and changes to future arrangements.
+- question: Why is it unsafe to normalise abusive or threatening behaviour during
+    visits?
+  options:
+    A: Because it can stop staff recognising escalation and seeking support
+    B: Because it improves resilience
+    C: Because it only affects managers
+    D: Because it guarantees a safer next visit
+  correct_answer: A
+  explanation: Normalising threats can prevent proper reporting and leave risks unaddressed.
+- question: Which item is most useful to keep during lone working?
+  options:
+    A: Only non-essential bulky equipment
+    B: Essential equipment and reliable means of communication
+    C: Large amounts of cash
+    D: Personal valuables on display
+  correct_answer: B
+  explanation: Lone workers should carry what they need to work safely without increasing
+    vulnerability.
+- question: What is the benefit of reviewing previous incidents linked to a visit
+    location or person?
+  options:
+    A: It helps identify patterns and improve safety planning
+    B: It replaces the need for current judgement
+    C: It means no further reports are needed
+    D: It should only be done after something goes wrong again
+  correct_answer: A
+  explanation: Previous incident information can reveal risks that need stronger controls.
+- question: Which statement best reflects good lone working culture?
+  options:
+    A: Staff should keep quiet about feeling unsafe
+    B: Safe withdrawal and prompt reporting are professional actions
+    C: Lone workers must solve every problem alone
+    D: Risk assessments are only paperwork
+  correct_answer: B
+  explanation: A healthy safety culture supports workers who raise concerns and act
+    to protect themselves and others.
+compliance_notes:
+- Lone working activities should be supported by suitable risk assessment and clear
+  procedures.
+- Staff should know emergency arrangements, contact routes and escalation processes.
+- Incidents and near misses should be reported so risk controls can be reviewed.
+handoff_prompt: 'Design this deck around real-world community care lone working rather
+  than abstract corporate safety. Use home-visit imagery, route planning visuals,
+  signal/communication graphics and de-escalation cues. The tone should be practical
+  and supportive, showing staff that safe withdrawal and escalation are professional
+  actions. Make the risk-assessment and check-in systems visually memorable.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

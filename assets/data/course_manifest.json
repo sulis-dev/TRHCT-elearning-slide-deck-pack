@@ -1,0 +1,254 @@
+[
+  {
+    "course_id": "accident-and-incident-reporting",
+    "course_title": "Accident and Incident Reporting in Adult Social Care",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "HS01",
+      "HR02"
+    ]
+  },
+  {
+    "course_id": "basic-first-aid",
+    "course_title": "Basic First Aid in Adult Social Care",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "PM20",
+      "HS01"
+    ]
+  },
+  {
+    "course_id": "catheter-care-awareness",
+    "course_title": "Catheter Care Awareness",
+    "category": "clinical",
+    "level": "refresher",
+    "duration_minutes": 50,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC108"
+    ]
+  },
+  {
+    "course_id": "data-protection-confidentiality",
+    "course_title": "Data Protection and Confidentiality",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 35,
+    "slide_count": 8,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CR07"
+    ]
+  },
+  {
+    "course_id": "dementia-awareness",
+    "course_title": "Dementia Awareness in Adult Social Care",
+    "category": "specialist",
+    "level": "induction",
+    "duration_minutes": 50,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC41"
+    ]
+  },
+  {
+    "course_id": "end-of-life-care",
+    "course_title": "End of Life Care – Supporting a Good Death",
+    "category": "specialist",
+    "level": "induction",
+    "duration_minutes": 55,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CR23"
+    ]
+  },
+  {
+    "course_id": "equality-dignity-human-rights",
+    "course_title": "Equality, Dignity and Human Rights",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 40,
+    "slide_count": 10,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CR29",
+      "CR21"
+    ]
+  },
+  {
+    "course_id": "fire-safety",
+    "course_title": "Fire Safety in Care Settings and Service Users' Homes",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "MR04",
+      "MR08"
+    ]
+  },
+  {
+    "course_id": "food-hygiene-and-safe-food-handling",
+    "course_title": "Food Hygiene and Safe Food Handling",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "KH08"
+    ]
+  },
+  {
+    "course_id": "health-and-safety",
+    "course_title": "Health and Safety Essentials for Adult Social Care",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 50,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "HR02",
+      "HS27"
+    ]
+  },
+  {
+    "course_id": "infection-prevention-and-control",
+    "course_title": "Infection Prevention and Control in Care Settings",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC34"
+    ]
+  },
+  {
+    "course_id": "lone-working",
+    "course_title": "Lone Working Safety for Adult Social Care Staff",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "PM22",
+      "HS01"
+    ]
+  },
+  {
+    "course_id": "medication-management",
+    "course_title": "Medication Management",
+    "category": "clinical",
+    "level": "refresher",
+    "duration_minutes": 60,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CM03",
+      "CM34",
+      "CM37",
+      "CM38",
+      "CM40"
+    ]
+  },
+  {
+    "course_id": "mental-capacity-consent",
+    "course_title": "Mental Capacity and Consent",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CR88",
+      "CR22"
+    ]
+  },
+  {
+    "course_id": "moving-and-handling",
+    "course_title": "Safe Moving and Handling in Care Practice",
+    "category": "safety",
+    "level": "induction",
+    "duration_minutes": 50,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC79"
+    ]
+  },
+  {
+    "course_id": "nutrition-and-hydration",
+    "course_title": "Nutrition and Hydration in Adult Social Care",
+    "category": "core-care",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC33"
+    ]
+  },
+  {
+    "course_id": "positive-behaviour-support",
+    "course_title": "Positive Behaviour Support",
+    "category": "specialist",
+    "level": "refresher",
+    "duration_minutes": 65,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC141"
+    ]
+  },
+  {
+    "course_id": "pressure-ulcer-prevention",
+    "course_title": "Pressure Ulcer Prevention",
+    "category": "clinical",
+    "level": "refresher",
+    "duration_minutes": 55,
+    "slide_count": 9,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CC96"
+    ]
+  },
+  {
+    "course_id": "safeguarding-adults",
+    "course_title": "Safeguarding Adults",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 45,
+    "slide_count": 12,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "CR74"
+    ]
+  },
+  {
+    "course_id": "whistleblowing-duty-of-candour",
+    "course_title": "Whistleblowing and Duty of Candour",
+    "category": "governance",
+    "level": "induction",
+    "duration_minutes": 35,
+    "slide_count": 10,
+    "quiz_count": 20,
+    "source_policy_codes": [
+      "PM11",
+      "AR38"
+    ]
+  }
+]

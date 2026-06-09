@@ -1,0 +1,492 @@
+course_id: nutrition-and-hydration
+course_title: Nutrition and Hydration in Adult Social Care
+category: core-care
+level: induction
+audience: Care workers supporting service users with eating, drinking and nutrition
+duration_minutes: 45
+source_policies:
+- policy_code: CC33
+  title: Nutrition and Hydration Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC33-Nutrition and Hydration Policy and Procedure.md
+learning_objectives:
+- Understand the importance of nutrition and hydration to health and wellbeing
+- Screen for risk of malnutrition using simple assessment tools
+- Support service users to eat and drink safely
+- Recognise signs of swallowing difficulties
+- Adapt mealtimes to promote dignity and independence
+- Monitor intake and report concerns
+- Support service users with modified diets
+slides:
+- slide_number: 1
+  slide_title: Welcome to Nutrition and Hydration
+  purpose: Introduce the topic and its importance
+  key_points:
+  - Good nutrition is vital for health, immunity and recovery
+  - Malnutrition and dehydration are common in care settings
+  - Often preventable with good care planning
+  - Small actions by care workers make a big difference
+  - Food and drink are more than sustenance – they're about choice and pleasure
+  - Person-centred approach respects preferences and cultural needs
+  speaker_notes: Start by asking learners to reflect on mealtimes – are they rushed,
+    lonely, or a pleasant social time? Explain that food has emotional significance
+    beyond calories. A meaningful mealtime experience is part of dignity and wellbeing.
+    Malnutrition can lead to infections, poor wound healing, falls and reduced independence.
+    Prevention through good nutrition support is far better than trying to catch up
+    later.
+  suggested_visual: Diverse group of older adults sharing a meal, looking engaged
+    and content
+- slide_number: 2
+  slide_title: Recognising Nutritional Risk
+  purpose: Help care workers identify service users at risk
+  key_points:
+  - Recent weight loss (planned or unplanned)
+  - Reduced appetite or interest in food
+  - Difficulty chewing or swallowing
+  - Mouth or teeth problems
+  - Nausea or loss of appetite from medication
+  - Reduced physical activity
+  - Social isolation at mealtimes
+  - Poor access to food or assistance
+  speaker_notes: Emphasise observation skills. Care workers who see service users
+    regularly notice weight changes or reduced food intake. Ask learners to think
+    about service users they know – who might be at risk? Explain that some risks
+    are medical (medication side effects, dental problems) and can be referred to
+    healthcare professionals. Others are environmental (access to kitchen, social
+    factors) and can be addressed by care workers.
+  suggested_visual: Infographic showing risk factors with simple icons (scales showing
+    weight loss, medicine bottle, fork and knife crossed out, person sitting alone)
+- slide_number: 3
+  slide_title: Assessment and Care Planning
+  purpose: Understand how nutritional needs are assessed and planned
+  key_points:
+  - Initial nutritional screening on assessment
+  - Malnutrition Universal Screening Tool (MUST) used in community settings
+  - Care plan documents dietary preferences, allergies, medical diets
+  - Food and fluid charts track intake over time if high risk
+  - Regular review as needs change
+  - Involve service user and family in planning
+  - Referral to dietitian if specialist input needed
+  speaker_notes: Explain that MUST is simple and can be done by any care worker. It
+    looks at weight, height and recent weight loss. The care plan then translates
+    this into practical actions. For example, if high risk of malnutrition is identified,
+    the care plan might say "ensure milky drinks between meals" or "refer to dietitian".
+    Care workers implement these actions and monitor whether they're working.
+  suggested_visual: Simplified MUST scoring diagram and an example care plan excerpt
+    showing specific nutrition targets
+- slide_number: 4
+  slide_title: Creating a Positive Mealtime Experience
+  purpose: Support dignified and pleasurable eating and drinking
+  key_points:
+  - Mealtimes should be unhurried and pleasurable
+  - Service users choose when and what to eat (where possible)
+  - Encourage hand washing before meals
+  - Present food attractively – recognisable, not mixed together
+  - Puréed meals presented separately for visual appeal
+  - Seated position – preferably at a table or in a chair (90-degree bed if bed-bound)
+  - Offer drinks during meals unless medically contraindicated
+  - Respect cultural and religious food preferences
+  speaker_notes: Contrast a rushed, impersonal mealtime with a pleasant one. A service
+    user eating alone, watching TV, food unappetising – versus a service user seated,
+    food presented nicely, conversation and connection. Ask learners which they would
+    prefer. Explain that dignity at mealtimes includes privacy (not being exposed),
+    respect (not being hurried), and choice (preferred foods, condiments). Food that
+    looks unappetising will be eaten less, risking malnutrition.
+  suggested_visual: Before-and-after comparison of mealtime presentation – uninviting
+    (mixed puréed food on white plate) versus inviting (separate purées with colour
+    and texture variation)
+- slide_number: 5
+  slide_title: Supporting Service Users to Eat and Drink
+  purpose: Practical guidance for care workers assisting with mealtimes
+  key_points:
+  - Ask service user what they would like to eat and drink
+  - Positioning – sit at eye level, slightly to one side if not distracting
+  - Pace – allow time for chewing and swallowing
+  - Adapt cutlery and crockery if needed (weighted cutlery, plate guards)
+  - Provide finger foods for those with difficulty using cutlery
+  - Encourage independence – only assist where needed
+  - Monitor for signs of difficulty swallowing
+  - Remove distractions (TV, radio) if agreed by service user
+  speaker_notes: Walk through a mealtime assistance scenario step by step. Explain
+    that positioning is important for swallowing safety. Bright lights or loud TV
+    can be distracting. Encouraging independence means sometimes meals take longer,
+    but the service user maintains skills and dignity. Adapted equipment (lightweight
+    forks, non-slip plates) can enable independence that wouldn't otherwise be possible.
+  suggested_visual: Sequence showing a care worker positioned at eye level with service
+    user, food presented on appropriate plate, adapted cutlery examples
+- slide_number: 6
+  slide_title: Managing Specific Dietary Needs
+  purpose: Support service users with modified diets
+  key_points:
+  - Diabetic diets – balance carbohydrates, avoid excess sugar
+  - Texture modified diets for swallowing difficulties (purée, minced, soft)
+  - Low-sodium diets for heart or kidney conditions
+  - High-protein, high-calorie for those with malnutrition risk
+  - Follow prescriptions exactly – changes must be authorised by healthcare professional
+  - Check the care plan for specific requirements and restrictions
+  - Nutritional supplements – prescribed timing is important
+  speaker_notes: Stress that care workers must follow the care plan exactly. A diabetic
+    service user cannot be given sugary foods without permission. A service user on
+    a texture-modified diet needs the exact consistency prescribed. These diets are
+    prescribed because they are medically necessary. Changes must be agreed with the
+    GP or healthcare professional, documented and communicated to all staff. Explain
+    that nutritional supplements should be prescribed at times that don't interfere
+    with meals.
+  suggested_visual: Examples of different diet types with visual representations (diabetic
+    meal with controlled carbs, texture-modified meal showing purée consistency, high-protein
+    option with eggs/cheese/meat)
+- slide_number: 7
+  slide_title: Swallowing Difficulties (Dysphagia)
+  purpose: Recognise and respond to swallowing problems
+  key_points:
+  - Signs of swallowing difficulty – coughing after drinking, wet voice, difficulty
+    managing solids
+  - Increased risk of aspiration (food/drink going to lungs)
+  - Speech and Language Therapy assessment is essential
+  - Modified diet and fluids prescribed (IDDSI levels)
+  - Monitor for signs of aspiration
+  - Report any new signs of difficulty to manager/GP
+  - Support service user with prescribed modifications
+  - Never assume someone doesn't have swallowing difficulties without assessment
+  speaker_notes: Explain that swallowing is complex – even small changes in the brain
+    or muscles can affect it. Stroke, dementia, Parkinson's disease and aging all
+    increase risk. Coughing after drinking is a red flag – it means fluid is going
+    the wrong way. Aspiration can lead to aspiration pneumonia, which is serious.
+    Speech and Language Therapists are the experts – their recommendations must be
+    followed exactly. Care workers are the eyes and ears – reporting changes helps
+    catch problems early.
+  suggested_visual: Diagram showing normal swallowing pathway and aspiration (food
+    going to lungs instead of stomach), with signs/symptoms highlighted
+- slide_number: 8
+  slide_title: Hydration – The Hidden Risk
+  purpose: Emphasise importance of fluid intake
+  key_points:
+  - Recommended intake – NHS says 6-8 glasses per day
+  - Older adults often don't feel thirsty despite needing fluids
+  - Signs of dehydration – dry mouth, headache, confusion, reduced urination
+  - Encourage variety of drinks – water, tea, juice, milk
+  - Make fluids accessible – drink with meals, between meals
+  - Note service user's preferred drinks
+  - Monitor fluid intake if at risk – use fluid chart
+  - Medical advice if service user has fluid restrictions (kidney disease, heart failure)
+  speaker_notes: Explain that dehydration is often missed. A confused older person
+    doesn't communicate thirst. A person with dementia may forget they drank and drink
+    too little. Some medications increase fluid loss. Unlike malnutrition (which develops
+    over weeks), dehydration can happen quickly and make confusion worse. Offer fluids
+    regularly. Make them accessible. Encourage preferred drinks – someone who won't
+    drink water might drink tea or juice. Monitor and report changes.
+  suggested_visual: Timeline showing progression of dehydration (normal → dry mouth
+    → headache → confusion) and practical hydration tips
+- slide_number: 9
+  slide_title: Monitoring and Reporting
+  purpose: Ensure intake is tracked and concerns addressed
+  key_points:
+  - Document what service user ate and drank
+  - Record amount (all, 3/4, 1/2, 1/4, none) at mealtimes
+  - Note any changes from usual – eating less, leaving food
+  - Use food and fluid charts if at risk of malnutrition
+  - Report concerns to manager who will liaise with GP
+  - Weight monitoring – regular weekly or monthly weighing
+  - Early identification of problems allows early intervention
+  - Include service user in monitoring – ask their feedback
+  speaker_notes: Explain that documentation might seem administrative but it's vital.
+    Patterns emerge – if a service user always eats only 1/4 of main meals, they may
+    need smaller portions or different foods. If they're eating less this week than
+    last, that's a change worth investigating. Care workers' day-to-day observations
+    are crucial information for managers and healthcare professionals. Encourage learners
+    to document honestly and report promptly.
+  suggested_visual: Sample food and fluid chart with notes section, highlighting how
+    to record observations like "left most of lunch, said tummy sore"
+- slide_number: 10
+  slide_title: Cultural and Religious Considerations
+  purpose: Respect diversity in nutrition and food
+  key_points:
+  - Many religions have food rules (halal, kosher, vegetarian)
+  - Cultural preferences influence what people eat
+  - Service user choice is paramount
+  - Accommodate preferences in care planning
+  - Work with family if needed to understand traditions
+  - Dignity includes respect for food beliefs
+  - Substitutions can be made to meet nutritional needs whilst respecting choices
+  speaker_notes: Give examples of different religious and cultural food rules. Explain
+    that respecting these is about respecting the person. A service user who has observed
+    halal their whole life will not feel cared for if offered non-halal food. Family
+    can help explain preferences or prepare traditional foods. Nutritional needs can
+    still be met within cultural or religious constraints – for example, a vegetarian
+    diet can be adequate with proper planning.
+  suggested_visual: Diverse meals representing different cultural cuisines, with brief
+    notes on religious/cultural significance
+- slide_number: 11
+  slide_title: Addressing Malnutrition
+  purpose: Steps to address identified nutritional risk
+  key_points:
+  - If MUST indicates medium or high risk, action must be taken
+  - Increase calorie intake – add high-energy foods and drinks
+  - Milky drinks, cheese, eggs, oils added to foods
+  - Smaller, more frequent meals if appetite is poor
+  - Referral to dietitian for specialist advice
+  - Address underlying causes – pain, difficulty chewing, medication side effects
+  - Monitor whether interventions are working
+  - Regular review and adjustment
+  speaker_notes: Explain that addressing malnutrition early prevents serious consequences.
+    Simple measures like offering milky drinks, adding butter or cream to foods can
+    increase intake without requiring large meals. If appetite is poor, small frequent
+    snacks work better than three large meals. Underlying causes must be addressed
+    – a service user in pain won't eat, for example. Dietitians can prescribe supplements
+    or suggest alternatives if eating is very difficult.
+  suggested_visual: Practical tips infographic – examples of high-calorie additions
+    (butter, cream, cheese), milky drink options, small meal examples
+- slide_number: 12
+  slide_title: Summary – Nutrition is Care
+  purpose: Reinforce that nutrition is central to wellbeing
+  key_points:
+  - Nutrition and hydration are not optional add-ons – they're core to care
+  - Simple actions by care workers make real differences
+  - Observation and communication are key
+  - Respect preferences and involve service users in planning
+  - Early identification of problems prevents serious consequences
+  - Each mealtime is an opportunity to support wellbeing, not just fuel
+  - Ongoing learning keeps knowledge current as guidance evolves
+  speaker_notes: Wrap up by emphasising that care workers are not chefs or nutritionists
+    – they are the frontline. Their observations, encouragement and support directly
+    impact whether service users eat enough. A care worker who makes mealtimes pleasant
+    and accessible prevents malnutrition more effectively than any intervention later.
+    Thank learners for their commitment to this essential aspect of care.
+  suggested_visual: Positive image of a service user enjoying a meal with a care worker,
+    with motivational message about the impact of good nutrition support
+quiz_questions:
+- question: What does the Malnutrition Universal Screening Tool (MUST) assess?
+  options:
+    A: Only current weight and height
+    B: Weight, height, and recent unplanned weight loss
+    C: Calories consumed per day
+    D: Whether someone is overweight or underweight
+  correct_answer: B
+  explanation: MUST uses BMI, unplanned weight loss and, where relevant, acute disease
+    effect to identify malnutrition risk.
+- question: A service user on a texture-modified diet is leaving most of their meals.
+    What should the care worker do?
+  options:
+    A: Stop the modified diet because they are not eating it
+    B: Add more flavouring without checking the plan
+    C: Reduce portion size and present food more attractively whilst following the
+      care plan
+    D: Change the diet without consulting anyone
+  correct_answer: C
+  explanation: Texture-modified diets are prescribed for safety. Care workers should
+    improve presentation and report concerns rather than changing the prescribed consistency
+    themselves.
+- question: What is a key sign that a service user may have swallowing difficulties?
+  options:
+    A: Eating quickly
+    B: Coughing or choking after drinking, wet voice, difficulty managing solids
+    C: Refusing food they normally like
+    D: Only eating soft foods by choice
+  correct_answer: B
+  explanation: Coughing after drinks, a wet gurgly voice and difficulty managing food
+    are common red flags for dysphagia.
+- question: How much fluid should a care worker usually encourage a service user to
+    drink per day?
+  options:
+    A: As little as possible to reduce toileting
+    B: Only when the service user asks
+    C: Around 6-8 glasses a day, unless the care plan says otherwise
+    D: Only hot drinks
+  correct_answer: C
+  explanation: General guidance is around 6–8 drinks each day, but individual care
+    plans may differ, especially where fluid restrictions apply.
+- question: A service user has lost 3 kg in the past month without trying to lose
+    weight. What should the care worker do?
+  options:
+    A: Congratulate them on the weight loss
+    B: Document the weight loss and report it promptly
+    C: Increase portion sizes without telling anyone
+    D: Assume it is normal
+  correct_answer: B
+  explanation: Unplanned weight loss is a warning sign for malnutrition and needs
+    prompt reporting and review.
+- question: Why is nutrition important for wound healing and recovery?
+  options:
+    A: Because food only affects mood
+    B: Because the body needs energy, protein and nutrients to repair tissue and fight
+      infection
+    C: Because eating more always cures illness
+    D: Because hydration is unrelated to recovery
+  correct_answer: B
+  explanation: Adequate nutrition and hydration support healing, immunity, strength
+    and overall recovery.
+- question: Which mealtime approach best supports dignity?
+  options:
+    A: Rushing the meal so the task is completed on time
+    B: Offering choice, giving enough time and presenting food attractively
+    C: Mixing all foods together to make eating quicker
+    D: Standing over the person and talking to someone else
+  correct_answer: B
+  explanation: Dignified mealtimes are unhurried, respectful and centred on the person’s
+    preferences and comfort.
+- question: What is the safest seating position for most people eating or drinking?
+  options:
+    A: Lying flat in bed
+    B: Well supported in an upright position, ideally around 90 degrees if bed-bound
+    C: Leaning far back with the chin lifted
+    D: Any position if the meal is soft
+  correct_answer: B
+  explanation: An upright, supported posture helps safer swallowing and a better mealtime
+    experience.
+- question: Why might a care plan include a food and fluid chart?
+  options:
+    A: To replace speaking to the service user
+    B: To monitor intake over time when there is concern about nutrition or hydration
+    C: To count only cups of tea
+    D: To record shopping lists
+  correct_answer: B
+  explanation: Charts help identify patterns and support timely action where a person
+    is eating or drinking poorly.
+- question: What should a care worker do if a prescribed nutritional supplement is
+    listed in the care plan?
+  options:
+    A: Offer it only if the person asks
+    B: Give it according to the prescribed timing and record it as required
+    C: Replace meals with it automatically
+    D: Stop it if the person says they are full once
+  correct_answer: B
+  explanation: Supplements should be given as directed because timing and consistency
+    can affect overall nutritional support.
+- question: Which of the following may increase the risk of dehydration in an older
+    adult?
+  options:
+    A: Reduced thirst sensation
+    B: Hot weather or illness
+    C: Some medicines
+    D: All of the above
+  correct_answer: D
+  explanation: Older adults may drink less, lose more fluid and be affected by illness
+    or medication, so several factors can contribute.
+- question: Why should TV or loud distractions sometimes be reduced during meals?
+  options:
+    A: To punish poor eating
+    B: To help the person focus on chewing, swallowing and enjoying the meal if they
+      want a quieter environment
+    C: Because silence is always mandatory
+    D: To stop staff having to talk
+  correct_answer: B
+  explanation: Reducing distractions can support safer swallowing and a calmer mealtime,
+    though the person’s preferences still matter.
+- question: What is the best response if a service user with diabetes asks for a food
+    that appears outside their plan?
+  options:
+    A: Refuse rudely and walk away
+    B: Check the care plan and seek guidance if needed before making changes
+    C: Ignore the plan because choice always overrides safety
+    D: Change all future meals immediately
+  correct_answer: B
+  explanation: Choice matters, but prescribed dietary needs must also be followed
+    safely. If unsure, staff should check the plan and escalate appropriately.
+- question: Why should puréed foods ideally be presented separately rather than mixed
+    into one scoop?
+  options:
+    A: It makes washing up harder
+    B: It helps the meal look more appetising and recognisable
+    C: It changes the prescribed texture
+    D: It reduces calories
+  correct_answer: B
+  explanation: Good presentation can improve appetite and preserve dignity while keeping
+    the required texture.
+- question: What is aspiration?
+  options:
+    A: When food is fully digested
+    B: When food or drink goes into the lungs instead of the stomach
+    C: When a person eats too quickly
+    D: When someone skips a meal
+  correct_answer: B
+  explanation: Aspiration can cause coughing, choking and serious chest infections
+    such as aspiration pneumonia.
+- question: Who should assess and recommend changes for new swallowing difficulties?
+  options:
+    A: Any family visitor
+    B: A Speech and Language Therapist or relevant clinician through proper referral
+    C: The newest member of staff
+    D: The person’s neighbour
+  correct_answer: B
+  explanation: Swallowing assessment needs the right professional input, and recommendations
+    must then be reflected in care planning.
+- question: Which is the best example of supporting independence at mealtimes?
+  options:
+    A: Feeding the person every mouthful without asking
+    B: Offering adapted cutlery and allowing the person to do what they can
+    C: Removing drinks to avoid spills
+    D: Cutting up food and leaving the room without explanation
+  correct_answer: B
+  explanation: Adaptations and patience can help the person keep skills and control
+    whilst staying safe.
+- question: Why must cultural or religious food preferences be included in care planning?
+  options:
+    A: Because they are optional extras with no impact on care
+    B: Because respecting food beliefs and preferences is part of person-centred,
+      dignified care
+    C: Because all service users eat the same foods
+    D: Because nutrition only matters medically
+  correct_answer: B
+  explanation: Food preferences are part of identity, comfort and dignity and should
+    be respected alongside nutritional needs.
+- question: What should a care worker record if a service user only eats a quarter
+    of their lunch?
+  options:
+    A: Nothing if they say they are fine
+    B: The amount eaten and any relevant observations or reasons given
+    C: A guess about an eating disorder
+    D: Only whether the plate looked empty
+  correct_answer: B
+  explanation: Accurate recording of intake and observations helps identify patterns
+    and supports appropriate follow-up.
+- question: What is the overall aim of nutrition and hydration support in adult social
+    care?
+  options:
+    A: To make everyone follow the same diet
+    B: To meet health needs whilst preserving safety, dignity, choice and wellbeing
+    C: To maximise portion size at every meal
+    D: To stop service users making decisions
+  correct_answer: B
+  explanation: Good support balances medical needs with choice, enjoyment, independence
+    and person-centred care.
+compliance_notes:
+- Aligns with CQC Regulation 14 (meeting nutritional and hydration needs)
+- Complies with NICE guidance on nutritional support and management of dysphagia
+- Supports Mental Capacity Act 2005 regarding consent and best interest decisions
+- Addresses Health and Social Care Act 2008 requirements for safe care
+handoff_prompt: 'Design an e-learning module on nutrition and hydration in adult social
+  care. Include:
+
+  - Interactive MUST scoring tool showing how risk is calculated from weight, height
+  and weight loss data
+
+  - Video demonstrations of pleasant mealtimes versus rushed ones, highlighting dignity
+  and engagement differences
+
+  - Animations showing normal swallowing versus aspiration, explaining IDDSI texture
+  levels (purée, minced, soft, etc.)
+
+  - Virtual mealtime scenarios where learners decide on positioning, portion size,
+  and adaptations
+
+  - Practical tips graphics showing high-calorie food additions, hydration strategies,
+  cultural meal examples
+
+  - Food and fluid chart template with worked examples of how to document observations
+
+  - Infographics on signs of malnutrition, dehydration and swallowing difficulty
+
+  - Use warm, inclusive imagery showing diverse service users and culturally diverse
+  foods
+
+  - British spelling and terminology (e.g. dietitian, purée, high-calorie drinks)
+
+  - Embed the five quiz questions with explanatory feedback
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

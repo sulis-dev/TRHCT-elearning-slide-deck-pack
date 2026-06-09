@@ -1,0 +1,2584 @@
+course_id: basic-first-aid
+course_title: Basic First Aid in Adult Social Care
+category: safety
+level: induction
+audience: Adult social care workers who may need to respond to illness or injury before
+  emergency help arrives.
+duration_minutes: 45
+source_policies:
+- policy_code: PM20
+  title: First Aid Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/PM20-First Aid Policy and Procedure.md
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+learning_objectives:
+- Understand the purpose and limits of first aid in care settings.
+- Respond safely to common emergencies using a calm, structured approach.
+- Know when to call 999, seek urgent clinical advice or escalate internally.
+- Protect the person, yourself and others from further harm.
+- Record and report first aid events promptly and accurately.
+slides:
+- slide_number: 1
+  slide_title: What Basic First Aid Means in Care
+  purpose: Introduce the course and set safe expectations.
+  key_points:
+  - First aid is immediate help until further support arrives
+  - Care workers must work within training and competence
+  - Quick action can reduce harm and distress
+  - Safety comes before speed
+  speaker_notes: Explain that first aid in social care is about safe, prompt support
+    rather than heroic action. Stress that staff must stay within their training,
+    follow local procedures and call for help early when needed. Reassure learners
+    that calm, structured action is often the most important skill.
+  suggested_visual: Care worker reassuring a service user with a simple first-aid
+    icon set
+- slide_number: 2
+  slide_title: Scene Safety First
+  purpose: Show how to assess danger before approaching.
+  key_points:
+  - Check for hazards such as blood, sharps, fire or unsafe flooring
+  - Use PPE where appropriate
+  - Do not put yourself at risk
+  - Move only if there is immediate danger
+  speaker_notes: Emphasise that a second casualty helps no one. Learners should stop,
+    look, think and only approach when it is safe. Link this to infection control
+    and manual handling principles where relevant.
+  suggested_visual: Hazard check checklist beside a domestic care setting
+- slide_number: 3
+  slide_title: A Simple Emergency Response Sequence
+  purpose: Provide a basic decision-making framework.
+  key_points:
+  - Check response
+  - Assess airway and breathing
+  - Call 999 if life-threatening
+  - Get support from colleagues or household members if available
+  - Continue monitoring until help arrives
+  speaker_notes: Walk through a simple response sequence in plain language. Do not
+    overcomplicate with advanced clinical detail. The aim is that learners know the
+    order of priorities and when emergency services must be called without delay.
+  suggested_visual: Step-by-step flow diagram for emergency response
+- slide_number: 4
+  slide_title: Responding to Common Emergencies
+  purpose: Cover likely first-aid scenarios in social care.
+  key_points:
+  - Bleeding: apply pressure if trained to do so
+  - Falls: do not rush to move the person
+  - Burns: cool with running water where appropriate
+  - Choking: follow current training and seek urgent help
+  - Seizures: protect from injury and observe
+  speaker_notes: Keep this practical and focused on common situations care staff may
+    encounter. Reinforce that some incidents need immediate clinical help and that
+    moving a person after a fall without assessment can increase harm.
+  suggested_visual: Five-panel illustrated emergency scenarios
+- slide_number: 5
+  slide_title: When to Call 999
+  purpose: Make escalation thresholds clear.
+  key_points:
+  - Unconsciousness or unresponsiveness
+  - Severe breathing difficulty
+  - Heavy bleeding or suspected major injury
+  - Chest pain, stroke symptoms or seizure concerns
+  - Any situation where life is at risk
+  speaker_notes: Learners should never feel they are overreacting when symptoms suggest
+    a life-threatening emergency. Encourage clear communication with emergency handlers
+    and good handover information including what happened, what was observed and what
+    action has been taken.
+  suggested_visual: Emergency call card with red flag symptoms
+- slide_number: 6
+  slide_title: Infection Prevention During First Aid
+  purpose: Link first aid to safe infection control practice.
+  key_points:
+  - Wash or sanitise hands before and after care where possible
+  - Use gloves and other PPE when exposure is likely
+  - Dispose of waste safely
+  - Clean contaminated surfaces or equipment appropriately
+  speaker_notes: First aid often happens quickly, but infection prevention still matters.
+    Explain how standard precautions protect both the service user and the worker,
+    especially when dealing with blood or bodily fluids.
+  suggested_visual: Gloves, apron, hand hygiene and cleaning icons
+- slide_number: 7
+  slide_title: Reassurance, Dignity and Communication
+  purpose: Reinforce person-centred support during an incident.
+  key_points:
+  - Explain what you are doing
+  - Gain cooperation where possible
+  - Preserve privacy and dignity
+  - Offer calm reassurance throughout
+  speaker_notes: First aid is not only physical. A calm voice, clear explanations
+    and privacy can reduce panic and help the person feel safe. Mention adapting communication
+    for dementia, sensory loss or learning disability if needed.
+  suggested_visual: Care worker speaking calmly with privacy screen or blanket
+- slide_number: 8
+  slide_title: Recording and Reporting
+  purpose: Show what must happen after the immediate response.
+  key_points:
+  - Record facts promptly and accurately
+  - Include time, observations and actions taken
+  - Report internally according to procedure
+  - Escalate externally if reportable under relevant rules
+  speaker_notes: Link first aid to accident and incident reporting. Good records support
+    follow-up care, learning and regulatory compliance. Stress factual language and
+    avoiding guesses.
+  suggested_visual: Incident form with highlighted key fields
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the expected standard of practice.
+  key_points:
+  - Stay calm and make the area safe
+  - Work within competence
+  - Call for help early when needed
+  - Protect dignity and document clearly
+  speaker_notes: Close by reinforcing that safe first aid is structured, calm and
+    well reported. Invite learners to treat this module as a foundation, not a substitute
+    for any practical first-aid training their role requires.
+  suggested_visual: Summary slide with four shield-style icons
+quiz_questions:
+- question: What is the main purpose of first aid in a care setting?
+  options:
+    A: To replace emergency medical treatment
+    B: To provide immediate support until further help arrives
+    C: To diagnose the cause of illness
+    D: To move the person to a safer room in every case
+  correct_answer: B
+  explanation: First aid gives prompt support until the right level of clinical or
+    emergency help takes over.
+- question: What should you do first before helping an injured person?
+  options:
+    A: Move them straight away
+    B: Check the environment is safe
+    C: Start writing the incident form
+    D: Ask them to stand up
+  correct_answer: B
+  explanation: Scene safety comes first so you do not create further harm or become
+    another casualty.
+- question: Which situation is most likely to need a 999 call?
+  options:
+    A: A small paper cut
+    B: Mild tiredness after lunch
+    C: Severe breathing difficulty
+    D: A forgotten routine task
+  correct_answer: C
+  explanation: Severe breathing difficulty can be life-threatening and needs urgent
+    emergency help.
+- question: Why is PPE important during some first-aid situations?
+  options:
+    A: It makes paperwork easier
+    B: It protects against exposure to blood and bodily fluids
+    C: It replaces hand hygiene
+    D: It is only for hospital staff
+  correct_answer: B
+  explanation: Gloves and other PPE can reduce infection risk where blood or body
+    fluids may be present.
+- question: What should be included in the incident record?
+  options:
+    A: Only your opinion of what caused it
+    B: Facts, observations, actions taken and time
+    C: Nothing if the person seems fine later
+    D: Information copied from a different incident
+  correct_answer: B
+  explanation: Records should be factual, timely and clear so follow-up care and review
+    are well supported.
+- question: Why should a care worker avoid putting themselves at risk during first
+    aid?
+  options:
+    A: Because staff safety matters and a second casualty makes the situation worse
+    B: Because first aid is never urgent
+    C: Because only managers may approach hazards
+    D: Because it reduces paperwork
+  correct_answer: A
+  explanation: Scene safety protects everyone and prevents the incident becoming more
+    serious.
+- question: What is usually the first step in a simple emergency response sequence
+    once it is safe to approach?
+  options:
+    A: Check if the person is responsive
+    B: Look for the accident form
+    C: Offer food and drink
+    D: Leave them alone for five minutes
+  correct_answer: A
+  explanation: After ensuring scene safety, the first practical check is whether the
+    person responds.
+- question: If a person is unconscious and not breathing normally, what should happen?
+  options:
+    A: Wait to see if they improve
+    B: Call 999 and follow emergency guidance immediately
+    C: Help them walk to a chair
+    D: Give them a drink
+  correct_answer: B
+  explanation: Unconsciousness with abnormal or absent breathing is a medical emergency
+    requiring immediate escalation.
+- question: What is the safest general approach after a fall if the person may be
+    injured?
+  options:
+    A: Move them quickly into bed
+    B: Do not rush to move them; assess and seek help as needed
+    C: Pull them up by their arms
+    D: Sit them up before speaking to them
+  correct_answer: B
+  explanation: Moving someone after a fall without checking for injury can make things
+    worse.
+- question: How should a minor burn usually be managed in basic first aid?
+  options:
+    A: Cover it with butter
+    B: Cool it under running water as appropriate and seek further help if needed
+    C: Burst any blisters
+    D: Put adhesive tape directly on it
+  correct_answer: B
+  explanation: Cooling with running water is a standard first-aid response for many
+    burns, while harmful myths such as using butter should be avoided.
+- question: What is an important first-aid aim during a seizure?
+  options:
+    A: Hold the person down firmly
+    B: Protect them from injury and observe until the seizure passes
+    C: Put something in their mouth
+    D: Offer them medication without instructions
+  correct_answer: B
+  explanation: During a seizure, the focus is on safety, observation and getting urgent
+    help when needed.
+- question: Why is calm communication important during a first-aid incident?
+  options:
+    A: It can reduce distress and help the person cooperate
+    B: It replaces clinical assessment
+    C: It stops the need for reporting
+    D: It is only needed for witnesses
+  correct_answer: A
+  explanation: A calm manner supports reassurance, dignity and clearer responses from
+    the person if they are able to communicate.
+- question: What should a care worker do if they are unsure whether a situation is
+    life-threatening?
+  options:
+    A: Avoid calling for help in case it is unnecessary
+    B: Escalate early and seek urgent advice or emergency help as appropriate
+    C: Wait until the end of the shift
+    D: Ask social media for advice
+  correct_answer: B
+  explanation: When red flags are present or uncertainty remains, early escalation
+    is safer than delay.
+- question: Why should contaminated surfaces or equipment be cleaned after first aid?
+  options:
+    A: Only to improve appearance
+    B: To reduce infection risk for the person, staff and others
+    C: Because reporting is optional otherwise
+    D: To replace hand hygiene
+  correct_answer: B
+  explanation: First-aid incidents may involve blood or body fluids, so safe cleaning
+    and disposal are part of infection prevention.
+- question: What is the best reason to explain what you are doing during first aid?
+  options:
+    A: To fill time until help arrives
+    B: To support cooperation, reduce fear and maintain dignity
+    C: To avoid checking breathing
+    D: To test the person’s memory
+  correct_answer: B
+  explanation: Clear explanations are part of person-centred care and can help the
+    person feel safer and more involved.
+- question: Which symptom should raise concern about a possible stroke and urgent
+    escalation?
+  options:
+    A: A new facial droop or sudden weakness on one side
+    B: Mild hunger before tea
+    C: A long-standing bruise
+    D: Slight boredom
+  correct_answer: A
+  explanation: Sudden facial droop, arm weakness or speech problems are classic stroke
+    red flags and need urgent response.
+- question: What should a care worker avoid doing if they are not trained for a specific
+    first-aid technique?
+  options:
+    A: Acting outside their competence
+    B: Calling for help
+    C: Using gloves
+    D: Recording the event
+  correct_answer: A
+  explanation: Staff must stay within training and competence and seek appropriate
+    help rather than attempting unsafe interventions.
+- question: Why is accurate handover to paramedics or clinicians important?
+  options:
+    A: It helps them understand what happened, what was observed and what actions
+      were taken
+    B: It replaces the incident form forever
+    C: It means the person does not need further assessment
+    D: It is only for hospital settings
+  correct_answer: A
+  explanation: A clear handover supports continuity of care and quicker decision-making
+    by responders.
+- question: What is the best approach to privacy during first aid in a home or care
+    setting?
+  options:
+    A: Ignore privacy because speed is all that matters
+    B: Protect dignity where possible, for example with covers or by limiting unnecessary
+      exposure
+    C: Leave the person alone so privacy is perfect
+    D: Ask unrelated visitors to watch
+  correct_answer: B
+  explanation: Even during urgent care, dignity still matters and should be preserved
+    as far as the situation allows.
+- question: What is the overall standard expected of basic first aid in adult social
+    care?
+  options:
+    A: Calm, safe, prompt action within competence, with clear escalation and reporting
+    B: Advanced hospital-level treatment
+    C: No action until a manager arrives
+    D: Immediate movement of every injured person
+  correct_answer: A
+  explanation: The role is to respond safely, seek the right help and document clearly
+    rather than providing advanced treatment.
+compliance_notes:
+- Staff must work within the limits of their training and role.
+- First-aid events should be documented and escalated according to reporting procedures.
+- Emergency help must be sought promptly where life-threatening signs are present.
+handoff_prompt: 'Create a clear, reassuring slide deck for adult social care workers
+  on basic first aid. Use a practical, non-clinical tone with domestic care imagery
+  rather than hospital scenes. Emphasise scene safety, emergency escalation, infection
+  prevention, dignity and reporting. Include simple flow diagrams, red-flag callout
+  boxes and accessible icon-led summary slides.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: fire-safety
+course_title: Fire Safety in Care Settings and Service Users' Homes
+category: safety
+level: induction
+audience: Adult social care workers delivering care in offices, community settings
+  and people’s homes.
+duration_minutes: 45
+source_policies:
+- policy_code: MR04
+  title: Fire Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/building
+    services/MR04-Fire Safety Policy and Procedure.md
+- policy_code: MR08
+  title: Fire Safety in Service Users' Homes Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/building
+    services/MR08-Fire Safety in Service Users' Homes Policy and Procedure.md
+learning_objectives:
+- Recognise common fire risks in care environments and people’s homes.
+- Understand prevention, safe response and evacuation principles.
+- Know how to raise the alarm and call the fire service.
+- Support service users safely during an emergency.
+- Report fire risks and concerns promptly.
+slides:
+- slide_number: 1
+  slide_title: Why Fire Safety Matters in Social Care
+  purpose: Introduce the topic and its relevance.
+  key_points:
+  - Fire can spread quickly and cause fatal harm
+  - Many service users have mobility, sensory or cognitive vulnerabilities
+  - Prevention is everyone’s responsibility
+  - Home care staff may spot risks others miss
+  speaker_notes: Set the context by explaining why adult social care workers are in
+    a key position to prevent harm from fire. In domiciliary care, staff often see
+    real-world hazards such as overloaded sockets, smoking risks and blocked exits.
+  suggested_visual: Split image of office fire alarm and domestic living room hazard
+    scene
+- slide_number: 2
+  slide_title: Common Fire Hazards
+  purpose: Help learners identify typical risks.
+  key_points:
+  - Smoking materials and naked flames
+  - Faulty or overloaded electrical equipment
+  - Unsafe heaters or cooking practices
+  - Oxygen use or flammable products near heat
+  - Clutter blocking exits
+  speaker_notes: Use familiar examples from real care environments. Encourage learners
+    to think beyond dramatic hazards and notice ordinary unsafe habits which increase
+    fire risk over time.
+  suggested_visual: Hazard spot-the-risk illustration in a living room or kitchen
+- slide_number: 3
+  slide_title: Fire Prevention in Daily Practice
+  purpose: Turn hazard awareness into action.
+  key_points:
+  - Keep exits clear
+  - Report damaged electrics or unsafe equipment
+  - Follow safe smoking guidance
+  - Store flammable items appropriately
+  - Support good housekeeping
+  speaker_notes: Prevention is the best protection. Explain that care staff may not
+    own the environment, but they are responsible for reporting hazards and taking
+    sensible precautions within their role.
+  suggested_visual: Checklist graphic with prevention actions
+- slide_number: 4
+  slide_title: Raising the Alarm and Calling for Help
+  purpose: Explain what to do when fire or smoke is discovered.
+  key_points:
+  - Raise the alarm immediately
+  - Call 999 without delay
+  - Give accurate location details
+  - Do not assume someone else has called
+  speaker_notes: Keep this direct. If fire or smoke is discovered, fast action matters.
+    Learners should know that delay causes harm and that clear communication with
+    emergency services is essential.
+  suggested_visual: Alarm button, phone and emergency location card
+- slide_number: 5
+  slide_title: Evacuation Principles
+  purpose: Explain safe evacuation priorities.
+  key_points:
+  - Leave by the nearest safe exit
+  - Do not stop to collect belongings
+  - Never use lifts where prohibited
+  - Close doors if safe to reduce spread
+  - Go to the assembly point or safe place
+  speaker_notes: 'Explain that the exact evacuation method depends on the setting,
+    but the principles stay the same: act fast, move safely and reduce spread where
+    possible. Avoid overwhelming learners with building-specific detail.'
+  suggested_visual: Simple evacuation route diagram with arrows
+- slide_number: 6
+  slide_title: Supporting Service Users During a Fire Emergency
+  purpose: Focus on vulnerable people and person-centred support.
+  key_points:
+  - Consider mobility, cognition, hearing and vision needs
+  - Use calm, simple communication
+  - Follow any personal emergency evacuation information
+  - Never place yourself or others in avoidable danger
+  speaker_notes: Some people may freeze, become distressed or not understand instructions.
+    Explain how to adapt support while staying within safe limits. Stress that staff
+    should not take unsafe risks if the situation escalates.
+  suggested_visual: Care worker assisting a service user using calm hand gestures
+- slide_number: 7
+  slide_title: Fire Safety in Service Users' Homes
+  purpose: Cover home-based care realities.
+  key_points:
+  - Watch for overloaded sockets, portable heaters and unsafe smoking
+  - Check smoke alarms are present and seem in working order where appropriate
+  - Report concerns and escalate through the correct route
+  - Respect the person while still addressing serious risk
+  speaker_notes: Domiciliary care often involves balancing autonomy with safety. Encourage
+    respectful conversations about risk while making clear that significant hazards
+    must still be reported and managed.
+  suggested_visual: Domestic hazard map with labelled concerns
+- slide_number: 8
+  slide_title: After the Incident
+  purpose: Explain follow-up responsibilities.
+  key_points:
+  - Account for people if relevant to the setting
+  - Seek medical assessment if needed
+  - Record the incident and actions taken
+  - Report hazards, near misses and lessons learned
+  speaker_notes: Fire safety does not end when the flames are out. Good reporting
+    supports investigation, learning and prevention of repeat events.
+  suggested_visual: Incident review board with report and lessons learned icons
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Reinforce the core expectations.
+  key_points:
+  - Spot hazards early
+  - Raise the alarm fast
+  - Evacuate safely
+  - Support vulnerable people without taking reckless risks
+  speaker_notes: Finish by anchoring the four behaviours that matter most. Encourage
+    learners to treat every fire risk report as important, even when nothing has happened
+    yet.
+  suggested_visual: Four-part summary graphic with flame shield icons
+quiz_questions:
+- question: Which is a common fire risk in a service user’s home?
+  options:
+    A: Clear exits
+    B: Overloaded plug sockets
+    C: A working smoke alarm
+    D: A labelled assembly point
+  correct_answer: B
+  explanation: Overloaded sockets are a common domestic fire hazard.
+- question: What should you do first if you discover a fire?
+  options:
+    A: Finish your current task
+    B: Raise the alarm and call for help
+    C: Open all windows
+    D: Search the whole building alone
+  correct_answer: B
+  explanation: Fast alarm raising and emergency contact are immediate priorities.
+- question: What should you do during evacuation?
+  options:
+    A: Collect personal belongings first
+    B: Use the nearest safe exit
+    C: Go back for paperwork
+    D: Ignore the service user’s needs
+  correct_answer: B
+  explanation: Evacuation should use the nearest safe exit without unnecessary delay.
+- question: Why is fire safety especially important in social care?
+  options:
+    A: Because only managers are responsible
+    B: Because many service users are vulnerable in an emergency
+    C: Because all fires are small
+    D: Because homes cannot have fire risks
+  correct_answer: B
+  explanation: Mobility, cognition and health needs can make escape harder and increase
+    risk.
+- question: What should happen after a fire incident or near miss?
+  options:
+    A: Nothing if no one was injured
+    B: It should be recorded and reviewed
+    C: The details should be guessed later
+    D: Staff should keep it private
+  correct_answer: B
+  explanation: Reporting and review help improve safety and prevent recurrence.
+- question: Which everyday item can become a fire hazard if used unsafely?
+  options:
+    A: A portable heater placed near curtains
+    B: A closed fire door
+    C: A tested smoke alarm
+    D: A clear hallway
+  correct_answer: A
+  explanation: Portable heaters too close to soft furnishings can easily start a fire.
+- question: Why should you avoid assuming someone else has called 999?
+  options:
+    A: Because duplicate calls are not allowed
+    B: Because delays in contacting the fire service can increase danger
+    C: Because only managers may call
+    D: Because alarms automatically contact every fire service
+  correct_answer: B
+  explanation: Prompt emergency contact is vital and assumptions can waste critical
+    time.
+- question: What is the safest reason to close a door behind you during evacuation,
+    if it is safe to do so?
+  options:
+    A: To protect furniture
+    B: To stop staff re-entering
+    C: To help slow the spread of fire and smoke
+    D: To keep the room tidy
+  correct_answer: C
+  explanation: Closing doors can help contain fire and smoke, buying time for escape.
+- question: How should you support a service user with hearing loss during a fire
+    emergency?
+  options:
+    A: Give calm, clear visual cues and simple instructions
+    B: Shout from another room
+    C: Leave them to follow others
+    D: Give several instructions at once
+  correct_answer: A
+  explanation: People with sensory needs may need adapted, calm communication to understand
+    what is happening.
+- question: What should home care staff do if they notice a smoke alarm appears missing
+    or not working in a service user’s home?
+  options:
+    A: Ignore it because it is a private home
+    B: Remove other alarms as well
+    C: Report and escalate the concern through the correct route
+    D: Promise to repair it personally without permission
+  correct_answer: C
+  explanation: Significant domestic fire risks should be reported and managed through
+    the proper process.
+- question: Which practice best supports safe smoking in a care context?
+  options:
+    A: Smoking near oxygen equipment
+    B: Leaving lit cigarettes unattended
+    C: Following agreed smoking controls and monitoring obvious risks
+    D: Emptying ashtrays into a paper bin while embers are hot
+  correct_answer: C
+  explanation: Smoking must be managed carefully because it is a major fire risk.
+- question: Why is good housekeeping part of fire prevention?
+  options:
+    A: It helps keep exits clear and reduces fuel for a fire
+    B: It replaces the need for alarms
+    C: It means staff do not need training
+    D: It only matters in offices
+  correct_answer: A
+  explanation: Clutter can block escape routes and increase how quickly a fire spreads.
+- question: What information is most useful when calling 999 about a fire?
+  options:
+    A: Your opinion about who caused it
+    B: Accurate location details and what is happening
+    C: The week’s rota
+    D: Whether paperwork has been completed
+  correct_answer: B
+  explanation: Emergency services need clear location and incident details to respond
+    quickly.
+- question: Why should staff avoid taking reckless risks to rescue property or continue
+    care tasks?
+  options:
+    A: Because property is always replaceable but life safety comes first
+    B: Because reports are more important than people
+    C: Because staff must always stay seated
+    D: Because assembly points are optional
+  correct_answer: A
+  explanation: Fire response must prioritise life safety over belongings or routine
+    tasks.
+- question: Which domestic situation should raise concern about electrical fire risk?
+  options:
+    A: One appliance per socket used properly
+    B: Daisy-chained extension leads powering several heaters
+    C: Electrical items switched off when not in use
+    D: A recently checked appliance
+  correct_answer: B
+  explanation: Overloaded extensions and multiple high-powered items increase electrical
+    fire risk.
+- question: What is the best approach if a service user becomes distressed and confused
+    during evacuation?
+  options:
+    A: Argue until they comply
+    B: Use calm, simple reassurance while guiding them to safety
+    C: Leave them without explanation
+    D: Delay evacuation until they fully understand every detail
+  correct_answer: B
+  explanation: Calm, person-centred reassurance can support safer evacuation for vulnerable
+    people.
+- question: Why should fire hazards in a service user’s home still be discussed respectfully?
+  options:
+    A: Because autonomy and dignity matter even when risks need addressing
+    B: Because staff should never mention risk
+    C: Because hazards only matter to visitors
+    D: Because respect removes the need to report concerns
+  correct_answer: A
+  explanation: Home care requires balancing respect for the person with clear action
+    on serious risks.
+- question: Which action best supports learning after a fire near miss?
+  options:
+    A: Keeping the event informal and unrecorded
+    B: Reviewing what happened and sharing lessons through the proper process
+    C: Avoiding discussion to protect feelings
+    D: Only telling one colleague verbally
+  correct_answer: B
+  explanation: Near misses provide valuable learning that can prevent a future fire.
+- question: What is the main reason to keep exits and escape routes clear?
+  options:
+    A: To make cleaning easier
+    B: To improve decoration
+    C: To allow fast, safe evacuation
+    D: To create storage space nearby
+  correct_answer: C
+  explanation: Blocked exits can delay escape and increase danger during a fire.
+- question: Which statement best reflects a care worker’s role in fire safety?
+  options:
+    A: Fire safety is only for maintenance staff
+    B: Care workers help prevent, report and respond to fire risks within their role
+    C: Fire safety only matters after an incident
+    D: Domestic fire risks are outside care practice
+  correct_answer: B
+  explanation: Care workers play an important role in spotting hazards, taking sensible
+    precautions and escalating concerns.
+compliance_notes:
+- Fire risks and concerns must be reported promptly through the correct channels.
+- Staff should know local alarm, evacuation and emergency call procedures.
+- Home care staff should escalate significant domestic fire risks that affect safe
+  care delivery.
+handoff_prompt: 'Build this deck around practical fire safety for both care premises
+  and service users’ homes. Use domestic visuals, hazard-spotting scenes, evacuation
+  diagrams and calm emergency-response layouts. Keep the tone direct and safety-focused,
+  with clear red-flag callouts for when to raise the alarm, call 999 and escalate
+  risks. Make accessibility and vulnerability visible throughout.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: food-hygiene-and-safe-food-handling
+course_title: Food Hygiene and Safe Food Handling
+category: safety
+level: induction
+audience: Adult social care staff who store, prepare, cook or serve food as part of
+  care.
+duration_minutes: 45
+source_policies:
+- policy_code: KH08
+  title: Food Hygiene Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/support devices/hygiene/KH08-Food
+    Hygiene Policy and Procedure.md
+learning_objectives:
+- Explain the basics of food hygiene in home and care settings.
+- Store, prepare, cook and cool food safely.
+- Prevent cross-contamination, including around raw food and care tasks.
+- Recognise when food, equipment or the environment is unsafe and needs action.
+slides:
+- slide_number: 1
+  slide_title: Why food hygiene matters
+  purpose: Set the scene for safe food support in care.
+  key_points:
+  - Unsafe food handling can cause serious illness
+  - Food support should meet both safety and nutritional needs
+  - Good hygiene protects the person, staff and the home environment
+  speaker_notes: Food preparation in social care is often part of a wider support
+    task, but it still carries real safety risks. People using services may be older,
+    unwell or more vulnerable to food-borne illness. Safe handling is therefore a
+    basic care standard, not an optional extra.
+  suggested_visual: Kitchen and care icons linked by a safety shield.
+- slide_number: 2
+  slide_title: Personal hygiene before food handling
+  purpose: Teach the first barrier against contamination.
+  key_points:
+  - Wash hands properly before handling food and after care tasks
+  - Protect clothing and use clean PPE where needed
+  - Do not prepare food if you are unwell with vomiting or diarrhoea
+  speaker_notes: Personal hygiene is one of the strongest controls against food poisoning.
+    In care settings there is also a risk of cross-over between personal care tasks
+    and food tasks, so handwashing and changing protective items matter even more.
+    Clean habits prevent harmful bacteria spreading.
+  suggested_visual: Handwashing sequence with apron and glove reminders.
+- slide_number: 3
+  slide_title: Safe food storage
+  purpose: Explain how to keep food safe before use.
+  key_points:
+  - Store chilled and frozen foods promptly
+  - Keep raw meat sealed and below ready-to-eat foods
+  - Label defrosted or cooled food clearly and watch fridge or freezer performance
+  speaker_notes: Food storage starts as soon as shopping arrives. Chilled food should
+    go into the fridge promptly and frozen food into the freezer. If a fridge or freezer
+    is not maintaining a safe temperature, staff should report it and record the concern.
+  suggested_visual: Fridge shelf diagram showing raw food on the bottom shelf.
+- slide_number: 4
+  slide_title: Preparing food safely
+  purpose: Cover safe set-up before cooking or serving.
+  key_points:
+  - Use clean surfaces, utensils and cloths
+  - Wash fruit and vegetables and keep soil away from other foods
+  - Separate food preparation from care activities to reduce contamination
+  speaker_notes: Preparation areas should be clean and organised before food is handled.
+    Reusing dirty cloths or mixing care and kitchen tasks without cleaning raises
+    the risk of cross-contamination. A few simple routines prevent many avoidable
+    problems.
+  suggested_visual: Kitchen prep station with clean board, knife and wiped surface.
+- slide_number: 5
+  slide_title: Cooking and reheating
+  purpose: Show how heat controls harmful bacteria.
+  key_points:
+  - Cook food thoroughly and check it is piping hot throughout
+  - Follow instructions for microwaves and prepared foods
+  - Reheat safely and avoid casual reheating of high-risk items
+  speaker_notes: Thorough cooking and reheating kill many harmful bacteria. Staff
+    should take extra care with poultry, meat dishes, rice and other higher-risk foods.
+    Food must be hot enough to be safe but not so hot that it could burn the person’s
+    mouth.
+  suggested_visual: Thermometer and steaming plate beside common high-risk foods.
+- slide_number: 6
+  slide_title: Cooling, leftovers and defrosting
+  purpose: Manage the risk after cooking.
+  key_points:
+  - Cool food promptly in a clean place before refrigerating
+  - Do not leave food out for long periods
+  - Defrost safely, label clearly and follow use-by guidance
+  speaker_notes: Food can become unsafe during cooling just as easily as during cooking.
+    The policy advises cooling cooked food ideally within about 90 minutes before
+    refrigerating. Leftovers and defrosted foods need clear dates so nobody is guessing
+    later.
+  suggested_visual: Timeline graphic from cook to cool to label to refrigerate.
+- slide_number: 7
+  slide_title: Preventing cross-contamination
+  purpose: Reinforce one of the most common causes of food-borne illness.
+  key_points:
+  - Keep raw and cooked foods separate
+  - Clean surfaces and equipment after raw food use
+  - Do not leave dirty cloths or towels on food preparation surfaces
+  speaker_notes: Cross-contamination can happen through hands, knives, chopping boards,
+    cloths, packaging and drips in the fridge. In care work it can also happen when
+    staff move between personal care and food tasks without proper cleaning. Clean
+    separation is simple and effective.
+  suggested_visual: Split-screen do and do not graphic for raw and cooked foods.
+- slide_number: 8
+  slide_title: Allergies, individual needs and high-risk foods
+  purpose: Link food safety to person-centred care.
+  key_points:
+  - Check care plans for allergies, intolerances, diabetes, dysphagia or other needs
+  - Take extra care with high-risk foods such as cooked meats, dairy products and
+    cooked rice
+  - Serve food that is safe, suitable and enjoyable for the individual
+  speaker_notes: Food hygiene is not only about bacteria. People may have allergies,
+    swallowing risks or specific dietary needs that must be respected. Staff should
+    always use the care plan and ask when unsure rather than making assumptions.
+  suggested_visual: Plate graphic with allergy, texture and diabetes icons.
+- slide_number: 9
+  slide_title: Cleaning, checks and reporting concerns
+  purpose: Close with ongoing standards and escalation.
+  key_points:
+  - Clean up thoroughly after preparing food
+  - Report faulty fridges, unsafe food, pest concerns or repeated poor practice
+  - Record concerns and follow local guidance when food safety is in doubt
+  speaker_notes: A safe kitchen is maintained through daily habits, not occasional
+    deep cleans alone. Staff should feel confident to stop and report unsafe situations
+    rather than carrying on. Good reporting prevents food-related illness and improves
+    service quality.
+  suggested_visual: Checklist board for clean, check, report.
+quiz_questions:
+- question: Where should raw meat usually be stored in a fridge?
+  options:
+    A: On the top shelf above cooked food
+    B: In a sealed container on the bottom shelf
+    C: Anywhere if wrapped once
+    D: Next to fruit and salads
+  correct_answer: B
+  explanation: Raw meat should be sealed and stored low down to prevent drips contaminating
+    ready-to-eat food.
+- question: What is one of the most important first steps before handling food?
+  options:
+    A: Open all windows
+    B: Wash hands properly
+    C: Taste the food
+    D: Turn the fridge up
+  correct_answer: B
+  explanation: Clean hands are one of the main defences against contamination, especially
+    in care work where staff may move between different tasks.
+- question: How should cooked food be checked before serving?
+  options:
+    A: It should be piping hot throughout but safe to eat
+    B: It only needs to be warm on the outside
+    C: Temperature does not matter if it smells fine
+    D: It should always be cooled first
+  correct_answer: A
+  explanation: Food should be thoroughly cooked or reheated so that it is hot all
+    the way through, while still being suitable to serve safely.
+- question: Which action helps prevent cross-contamination?
+  options:
+    A: Using the same cloth for raw meat and salad
+    B: Leaving dirty tea towels on the worktop
+    C: Cleaning surfaces after raw food use and separating raw from cooked food
+    D: Stacking uncovered leftovers above raw chicken
+  correct_answer: C
+  explanation: Keeping raw and ready-to-eat foods separate and cleaning properly are
+    key food hygiene controls.
+- question: What should you do if the fridge does not seem to be keeping food cold
+    enough?
+  options:
+    A: Ignore it if the door still shuts
+    B: Use the food quickly and tell no one
+    C: Report the concern and record it according to local process
+    D: Move raw meat to the top shelf
+  correct_answer: C
+  explanation: Unsafe fridge temperatures can allow bacteria to multiply, so concerns
+    should be reported and documented promptly.
+- question: Why should staff avoid preparing food if they have vomiting or diarrhoea?
+  options:
+    A: Because the kitchen will smell unpleasant
+    B: Because they may spread infection through food and surfaces
+    C: Because only managers may prepare food
+    D: Because PPE makes it impossible
+  correct_answer: B
+  explanation: Symptoms such as vomiting and diarrhoea can indicate infectious illness
+    that can easily contaminate food.
+- question: What is the safest way to store ready-to-eat food near raw ingredients?
+  options:
+    A: Below raw meat if covered loosely
+    B: Separated from raw foods to avoid drips or contact
+    C: Touching sealed raw poultry packaging is fine
+    D: On the same chopping board for convenience
+  correct_answer: B
+  explanation: Ready-to-eat food must be protected from raw food contamination at
+    all stages.
+- question: Why should fruit and vegetables be washed before preparation?
+  options:
+    A: To cool them down
+    B: To remove dirt and reduce contamination from soil or handling
+    C: To make them sweeter
+    D: Because all vegetables are eaten raw
+  correct_answer: B
+  explanation: Washing helps remove visible dirt and some contaminants before preparation
+    or serving.
+- question: What is a good reason to keep food preparation separate from personal
+    care tasks?
+  options:
+    A: To reduce travel between rooms only
+    B: To lower the risk of transferring germs from care activities to food
+    C: To avoid talking to service users
+    D: To make food taste better
+  correct_answer: B
+  explanation: Care tasks can involve contact with bodily fluids or contaminated surfaces,
+    so separation and hand hygiene are essential.
+- question: What should happen to leftovers after a meal if they are to be kept?
+  options:
+    A: Leave them on the side until later
+    B: Cool them safely, label them clearly and refrigerate promptly
+    C: Mix them with fresh food the next day
+    D: Keep them uncovered in the fridge door
+  correct_answer: B
+  explanation: Leftovers need safe cooling, dating and storage so staff are not guessing
+    later whether they are safe to use.
+- question: Why is cooked rice treated as a higher-risk food if handled badly?
+  options:
+    A: Because rice never needs cooling
+    B: Because bacteria associated with rice can multiply if it is left at unsafe
+      temperatures
+    C: Because rice is always raw inside
+    D: Because people with diabetes cannot eat it
+  correct_answer: B
+  explanation: Cooked rice can become unsafe if left out too long or cooled poorly,
+    so storage guidance matters.
+- question: What is the safest way to defrost frozen food in a care setting?
+  options:
+    A: On a sunny windowsill
+    B: According to safe instructions, usually in the fridge or another approved method
+    C: Next to a radiator overnight
+    D: In a sink of standing water for the day
+  correct_answer: B
+  explanation: Defrosting should be controlled so the food does not sit for long at
+    unsafe temperatures.
+- question: Why should dirty cloths not be left on food preparation surfaces?
+  options:
+    A: They look untidy
+    B: They can spread bacteria onto clean areas and equipment
+    C: They help surfaces dry faster
+    D: They keep flies away
+  correct_answer: B
+  explanation: Reusable cloths can harbour bacteria and re-contaminate cleaned surfaces
+    if left lying around.
+- question: What should a care worker check before serving food to someone with known
+    allergies?
+  options:
+    A: Only whether the food smells fresh
+    B: The care plan, ingredients and any allergy risks
+    C: Whether another staff member likes the meal
+    D: Whether the portion is large enough
+  correct_answer: B
+  explanation: Allergy information and care planning must be checked carefully because
+    mistakes can be serious.
+- question: How does dysphagia relate to food safety?
+  options:
+    A: It only affects food temperature
+    B: Texture and consistency may need to be modified to reduce choking or aspiration
+      risk
+    C: It means the person should always be given dry food
+    D: It has nothing to do with serving food
+  correct_answer: B
+  explanation: Food safety in care includes making sure the meal is safe for the person’s
+    swallowing needs, not just microbiologically safe.
+- question: What is the best response if you notice signs of pests in a food storage
+    area?
+  options:
+    A: Ignore it if food is wrapped
+    B: Report it and follow local procedures to protect food safety
+    C: Use the food quickly before it is wasted
+    D: Move the food into a bedroom cupboard
+  correct_answer: B
+  explanation: Pest concerns must be escalated because they create contamination risks.
+- question: Why should chopping boards and utensils be cleaned after contact with
+    raw food?
+  options:
+    A: To keep them shiny only
+    B: To prevent bacteria transferring to ready-to-eat foods
+    C: Because all food has the same risk
+    D: To avoid using washing-up liquid later
+  correct_answer: B
+  explanation: Equipment used with raw food can carry harmful bacteria unless cleaned
+    effectively before reuse.
+- question: What is the best reason to label cooled or defrosted food clearly?
+  options:
+    A: So the label colour matches the kitchen
+    B: So staff know what it is and when it should be used by
+    C: So it can be left out longer
+    D: So it becomes lower risk automatically
+  correct_answer: B
+  explanation: Clear labelling helps safe stock rotation and avoids guesswork about
+    age and safety.
+- question: In a home-care setting, why is person-centred food support still linked
+    to hygiene?
+  options:
+    A: Because safe food must also match the person’s needs and care plan
+    B: Because hygiene only matters in commercial kitchens
+    C: Because enjoyment is more important than safety
+    D: Because the home setting has no food risks
+  correct_answer: A
+  explanation: Adult social care food support needs to be both safe and suitable for
+    the individual’s needs, preferences and risks.
+- question: What is the overall aim of safe food handling in adult social care?
+  options:
+    A: To make meals look restaurant quality
+    B: To prevent food-related harm while supporting the person’s nutritional and
+      care needs
+    C: To use as many cleaning products as possible
+    D: To avoid all leftovers
+  correct_answer: B
+  explanation: Safe food handling protects health whilst fitting the person’s care
+    plan, home environment and dietary needs.
+compliance_notes:
+- Adapt food hygiene practice to the person’s care plan, home setting and dietary
+  risks.
+- Follow local rules on food business registration, temperature checks and incident
+  reporting where relevant.
+- Refresh training regularly for staff who prepare or serve food.
+handoff_prompt: Create a bright, practical hygiene deck with strong kitchen visuals
+  and clear do-and-don’t examples. Emphasise hand hygiene, storage, cross-contamination
+  and safe cooking with minimal jargon. Use a home-care context rather than a commercial
+  kitchen feel. Keep the tone straightforward, safety-focused and easy for induction
+  learners to follow.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: health-and-safety
+course_title: Health and Safety Essentials for Adult Social Care
+category: safety
+level: induction
+audience: All adult social care staff needing a core understanding of workplace health
+  and safety responsibilities.
+duration_minutes: 50
+source_policies:
+- policy_code: HR02
+  title: Health and Safety Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/risk
+    assessment/HR02-Health and Safety Policy and Procedure.md
+- policy_code: HS27
+  title: Health and Safety Training Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS27-Health and Safety Training Policy and Procedure.md
+learning_objectives:
+- Understand the shared responsibilities for health and safety in care work.
+- Recognise the role of risk assessment, training and safe systems of work.
+- Identify common hazards in adult social care.
+- Know when to stop, report or escalate unsafe practice.
+- Support a culture of prevention and continuous learning.
+slides:
+- slide_number: 1
+  slide_title: Health and Safety in Care Work
+  purpose: Introduce the topic and why it matters.
+  key_points:
+  - Health and safety protects workers, service users and visitors
+  - Good safety supports quality care
+  - It includes physical, environmental and organisational risks
+  - Everyone has a role
+  speaker_notes: Explain that health and safety is not separate from good care. Safe
+    services are more reliable, more respectful and less stressful for everyone involved.
+  suggested_visual: Care worker, service user and home environment with safety icons
+- slide_number: 2
+  slide_title: Who Is Responsible?
+  purpose: Clarify shared accountability.
+  key_points:
+  - Employers must provide safe systems, training and oversight
+  - Staff must follow procedures and take reasonable care
+  - Managers must respond to risks and concerns
+  - Unsafe issues should not be ignored
+  speaker_notes: Emphasise that responsibility is shared. Workers are not expected
+    to solve everything alone, but they are expected to follow training, raise concerns
+    and act safely.
+  suggested_visual: Responsibility map linking employer, manager and staff roles
+- slide_number: 3
+  slide_title: Risk Assessment Basics
+  purpose: Explain how hazards are identified and controlled.
+  key_points:
+  - Spot the hazard
+  - Decide who could be harmed and how
+  - Put controls in place
+  - Review and update when things change
+  speaker_notes: Keep the explanation practical. Risk assessment is simply a structured
+    way of preventing harm before it happens. Give examples from moving and handling,
+    infection control, travel and home environments.
+  suggested_visual: Four-step risk assessment cycle
+- slide_number: 4
+  slide_title: Common Hazards in Adult Social Care
+  purpose: Make the topic relevant to everyday practice.
+  key_points:
+  - Slips, trips and falls
+  - Manual handling and equipment risks
+  - Infection and hazardous substances
+  - Fire, electrical and environmental hazards
+  - Stress, fatigue and lone working
+  speaker_notes: Social care contains a wide mix of hazards because staff work in
+    offices, vehicles and people’s homes. Encourage learners to recognise both obvious
+    and hidden risks.
+  suggested_visual: Icon grid of common care-sector hazards
+- slide_number: 5
+  slide_title: Training, Competence and Safe Practice
+  purpose: Link safety to skills and supervision.
+  key_points:
+  - Staff need induction, refresher and role-specific training
+  - Training should match the work being done
+  - Competence must be maintained, not assumed
+  - Ask for guidance when unsure
+  speaker_notes: Draw on the health and safety training policy here. Being trained
+    once is not enough if roles, equipment or best practice change. Learners should
+    feel able to ask for help before doing something unsafe.
+  suggested_visual: Training matrix or compliance dashboard concept
+- slide_number: 6
+  slide_title: Reporting Hazards and Concerns
+  purpose: Encourage early escalation of unsafe situations.
+  key_points:
+  - Report hazards before harm occurs
+  - Raise equipment, environment or staffing concerns promptly
+  - Record issues clearly and factually
+  - Follow up if the risk remains
+  speaker_notes: Prevention works best when concerns are raised early. Explain that
+    speaking up about safety is part of good care, not complaining.
+  suggested_visual: Hazard report form with warning symbols
+- slide_number: 7
+  slide_title: Safe Behaviour in Daily Work
+  purpose: Turn policy into everyday habits.
+  key_points:
+  - Follow procedures and use equipment correctly
+  - Keep areas tidy and access routes safe
+  - Use PPE where required
+  - Do not improvise beyond competence
+  speaker_notes: People often think of safety as big incidents, but daily habits matter
+    just as much. Small shortcuts can create large risks over time.
+  suggested_visual: Before-and-after scene showing safe vs unsafe practice
+- slide_number: 8
+  slide_title: Learning from Incidents and Near Misses
+  purpose: Reinforce continuous improvement.
+  key_points:
+  - Review what happened and why
+  - Update controls if needed
+  - Share learning appropriately
+  - Prevent repeat events
+  speaker_notes: A strong safety culture learns rather than simply blames. Encourage
+    learners to see reporting and review as part of better care.
+  suggested_visual: Continuous improvement loop with incident, review and action
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise the standard expected.
+  key_points:
+  - Safety is everyone’s job
+  - Use risk assessment and training properly
+  - Report concerns early
+  - Never normalise unsafe practice
+  speaker_notes: 'Finish with a straightforward message: safe care depends on noticing
+    risk, following systems and speaking up when something is wrong.'
+  suggested_visual: Summary card with four bold takeaways
+quiz_questions:
+- question: Which statement best describes health and safety in social care?
+  options:
+    A: It is only the manager’s responsibility
+    B: It is separate from good care
+    C: It is a shared responsibility that supports safe care
+    D: It only matters in offices
+  correct_answer: C
+  explanation: Health and safety is a shared responsibility and is central to quality
+    care.
+- question: What is the purpose of a risk assessment?
+  options:
+    A: To assign blame after harm happens
+    B: To identify hazards and control risk
+    C: To avoid all work activity
+    D: To replace training
+  correct_answer: B
+  explanation: Risk assessments help prevent harm by identifying hazards and appropriate
+    controls.
+- question: Which is an example of a common social care hazard?
+  options:
+    A: Slips and trips
+    B: Perfectly maintained equipment
+    C: Adequate training
+    D: Clear evacuation routes
+  correct_answer: A
+  explanation: Slips and trips are a common and relevant hazard in care work.
+- question: What should staff do if they are unsure how to perform a task safely?
+  options:
+    A: Improvise and hope for the best
+    B: Ask for guidance and follow training
+    C: Ignore the task forever
+    D: Copy unsafe practice from others
+  correct_answer: B
+  explanation: Staff should seek support and work within competence.
+- question: Why are near misses important?
+  options:
+    A: They show where harm could have happened
+    B: They can always be ignored
+    C: They only matter in hospitals
+    D: They reduce the need for training
+  correct_answer: A
+  explanation: Near misses provide warning signs and learning opportunities before
+    serious harm occurs.
+- question: Who should take reasonable care for health and safety in daily work?
+  options:
+    A: Only senior managers
+    B: Only external inspectors
+    C: All staff within their role
+    D: Only maintenance workers
+  correct_answer: C
+  explanation: Health and safety responsibilities are shared across employers, managers
+    and staff.
+- question: What should happen when work equipment is damaged or appears unsafe?
+  options:
+    A: Keep using it until it completely fails
+    B: Report it promptly and follow local procedure
+    C: Hide it from colleagues
+    D: Take it home to repair without authorisation
+  correct_answer: B
+  explanation: Unsafe equipment should be reported and managed before it causes harm.
+- question: Which step comes after identifying a hazard in a risk assessment?
+  options:
+    A: Ignore who could be harmed
+    B: Decide who could be harmed and how
+    C: Assume the risk will disappear
+    D: Close the record permanently
+  correct_answer: B
+  explanation: Risk assessment considers both the hazard and who may be affected by
+    it.
+- question: Why does health and safety training need refreshing over time?
+  options:
+    A: Because competence can change as roles, equipment and practice change
+    B: Because first-day induction lasts forever
+    C: Because refresher training is optional decoration
+    D: Because policies never change
+  correct_answer: A
+  explanation: Ongoing training helps staff stay competent and aligned with current
+    practice.
+- question: Which daily habit best supports safe practice?
+  options:
+    A: Leaving walkways cluttered during busy periods
+    B: Using PPE where required and keeping areas tidy
+    C: Skipping checks to save time
+    D: Improvising with unfamiliar equipment
+  correct_answer: B
+  explanation: Routine safe habits reduce risk and support consistent care.
+- question: Why should unsafe practice never be normalised?
+  options:
+    A: Because shortcuts can build risk and eventually cause harm
+    B: Because only inspectors notice it
+    C: Because unsafe practice is efficient
+    D: Because policies are only for office staff
+  correct_answer: A
+  explanation: Repeated shortcuts often lead to incidents, especially in busy care
+    environments.
+- question: What is the safest response if a risk remains after you have reported
+    it?
+  options:
+    A: Assume someone else has fixed it without checking
+    B: Follow up through the proper route if the risk is still present
+    C: Stay silent to avoid bothering anyone
+    D: Carry on regardless forever
+  correct_answer: B
+  explanation: Persistent risks should be followed up so they can be addressed properly.
+- question: Which of these hazards is most clearly linked to the care setting rather
+    than only office work?
+  options:
+    A: Manual handling of people or equipment
+    B: Choosing a screen saver
+    C: Filing coloured paper
+    D: Ordering stationery
+  correct_answer: A
+  explanation: Manual handling is a common health and safety issue across adult social
+    care settings.
+- question: What is the main purpose of reporting hazards before anyone is harmed?
+  options:
+    A: To prevent incidents rather than react after the event
+    B: To create blame records
+    C: To avoid all service delivery
+    D: To replace supervision
+  correct_answer: A
+  explanation: Early reporting allows action to be taken before injury or other harm
+    occurs.
+- question: Which statement best matches working within competence?
+  options:
+    A: Doing any task as long as someone is busy
+    B: Only carrying out tasks you are trained, authorised and able to do safely
+    C: Learning by trial and error with service users
+    D: Ignoring updated guidance if you have done it before
+  correct_answer: B
+  explanation: Staff should work within their training and seek help when something
+    falls outside it.
+- question: How does good health and safety support service users as well as staff?
+  options:
+    A: It helps create more reliable, respectful and safer care environments
+    B: It only protects buildings
+    C: It reduces the need for communication
+    D: It applies only after accidents
+  correct_answer: A
+  explanation: Safe systems and environments support quality care for everyone involved.
+- question: What should happen after an incident review identifies new risks?
+  options:
+    A: Nothing, because the incident is over
+    B: Controls and practice should be updated where needed
+    C: Records should be deleted
+    D: Only external agencies can respond
+  correct_answer: B
+  explanation: Learning from incidents should lead to changes that reduce repeat harm.
+- question: Which choice best reflects the role of managers in health and safety?
+  options:
+    A: Responding to risks and concerns raised by staff
+    B: Expecting staff to solve everything alone
+    C: Avoiding oversight to build confidence
+    D: Using training only after an accident
+  correct_answer: A
+  explanation: Managers have a responsibility to act on health and safety concerns
+    and maintain oversight.
+- question: Why is stress and fatigue included in health and safety discussions?
+  options:
+    A: Because they can affect wellbeing, judgement and safe practice
+    B: Because they are personal issues only
+    C: Because they never affect care quality
+    D: Because they remove the need for breaks
+  correct_answer: A
+  explanation: Health and safety includes organisational and human factors that can
+    increase risk.
+- question: Which statement best captures a positive health and safety culture?
+  options:
+    A: People ignore concerns unless harm has happened
+    B: Staff use training, speak up early and support continuous learning
+    C: Only one person is responsible for safety
+    D: Procedures matter less than speed
+  correct_answer: B
+  explanation: A strong safety culture depends on prevention, reporting and learning
+    across the organisation.
+compliance_notes:
+- Health and safety depends on suitable risk assessment, training and supervision.
+- Staff should work within competence and follow safe systems of work.
+- Hazards, incidents and unsafe practice should be reported promptly.
+handoff_prompt: 'Create a foundational health and safety deck for adult social care
+  workers using clear, practical visuals rather than heavy legal content. Use icon-led
+  hazard categories, a simple risk-assessment cycle, and realistic care-environment
+  scenes. Make the tone steady and no-nonsense, with strong emphasis on reporting,
+  competence and everyday safe habits.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: infection-prevention-and-control
+course_title: Infection Prevention and Control in Care Settings
+category: safety
+level: induction
+audience: Adult social care workers providing personal care and support
+duration_minutes: 45
+source_policies:
+- policy_code: CC34
+  title: Infection Control Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC34-Infection Control Policy and Procedure.md
+learning_objectives:
+- Understand how infections spread and the chain of infection
+- Apply standard infection control precautions in daily care practice
+- Perform hand hygiene correctly using appropriate products
+- Use personal protective equipment safely and effectively
+- Clean and decontaminate care equipment according to risk level
+- Recognise signs of infection and report concerns promptly
+slides:
+- slide_number: 1
+  slide_title: Welcome to Infection Prevention and Control
+  purpose: Course introduction and relevance to care work
+  key_points:
+  - Infections are common but can be serious
+  - Care workers play a vital role in preventing spread
+  - Good practice protects service users, staff and visitors
+  - Understanding the chain of infection is essential
+  speaker_notes: Start by emphasizing that infection prevention is everyone's responsibility.
+    Explain that even small actions like hand hygiene can make a huge difference to
+    service user safety and outcomes. This course will equip care workers with practical
+    knowledge to work safely.
+  suggested_visual: Healthcare worker applying hand sanitiser with a backdrop of care
+    settings
+- slide_number: 2
+  slide_title: Understanding Infection
+  purpose: Define infections and their impact on service users
+  key_points:
+  - Infections caused by germs – bacteria, viruses, fungi, parasites
+  - Can range from mild to life-threatening
+  - May worsen existing medical conditions
+  - Some germs are antibiotic-resistant (MDROs)
+  - Preventing infection improves service user outcomes
+  speaker_notes: Explain that germs are everywhere but most do not cause infection.
+    Focus on the fact that infections in care settings can be serious, especially
+    for vulnerable service users. Introduce the concept of multi-drug resistant organisms
+    briefly – explain these are germs that antibiotics cannot kill easily.
+  suggested_visual: Microscopic view of bacteria and viruses, simple icons representing
+    different microorganisms
+- slide_number: 3
+  slide_title: The Chain of Infection
+  purpose: Help care workers understand how infections spread
+  key_points:
+  - Pathogen – the germ that causes disease
+  - Reservoir – where the germ lives and multiplies
+  - Portal of exit – how germs leave the body
+  - Means of transmission – how germs spread
+  - Portal of entry – how germs enter the body
+  - Susceptible host – person at risk of infection
+  speaker_notes: Walk through each link of the chain. Use relatable examples – e.g.
+    sneezing (portal of exit), shaking hands (transmission), touching eyes or mouth
+    (portal of entry). Explain that breaking any one link stops the infection spreading.
+    This is the foundation for all prevention measures.
+  suggested_visual: Circular diagram showing the 6 links of the chain of infection,
+    each with clear labels and examples
+- slide_number: 4
+  slide_title: Breaking the Chain – Practical Actions
+  purpose: Translate chain of infection understanding into preventive actions
+  key_points:
+  - Complete antibiotics to prevent resistance
+  - Clean and decontaminate equipment and environments
+  - Use barriers such as tissues when coughing or sneezing
+  - Hand hygiene removes germs from hands
+  - Vaccinations protect vulnerable people
+  - Isolate service users if they have confirmed infections
+  speaker_notes: Emphasise that each action targets a different link. For example,
+    hand hygiene targets the 'means of transmission' link. Ask learners to think about
+    which actions they use most in their daily work. Reinforce that simple measures
+    are often the most effective.
+  suggested_visual: 6-panel infographic showing action matching each link of the chain
+- slide_number: 5
+  slide_title: Standard Infection Control Precautions – Part 1
+  purpose: Introduce SICPs, the foundation of good practice
+  key_points:
+  - Used at all times with all service users
+  - Reduce risk of infections spreading
+  - 10 key measures form the national standard
+  - Start with service user assessment
+  - Hand hygiene is number one priority
+  - Include respiratory and cough hygiene
+  speaker_notes: Explain that SICPs are not just for confirmed infections – they're
+    routine practice. Mention that service user assessment includes checking for infection
+    risks before care begins. This allows staff to plan appropriate precautions. These
+    are 'standard' because they apply to everyone, every time.
+  suggested_visual: Checklist of 10 SICPs with simple icons for each measure
+- slide_number: 6
+  slide_title: Hand Hygiene – When and How
+  purpose: Provide detailed hand hygiene guidance
+  key_points:
+  - Five key moments for hand hygiene during care
+  - Before and after touching service users
+  - Before and after handling food
+  - After contact with body fluids
+  - After using the toilet or handling waste
+  - Hand washing with soap and water is best when hands are visibly dirty
+  - Alcohol-based handrub can be used on clean hands
+  speaker_notes: Go through the five moments – before touching, before clean procedures,
+    after body fluid exposure, after touching, after touching service user's environment.
+    Explain that these moments happen multiple times during a shift. Mention that
+    correct technique (15-20 seconds of rubbing all surfaces) is vital – rushing defeats
+    the purpose.
+  suggested_visual: Step-by-step photographs or illustrations of correct hand-washing
+    technique and the five moments
+- slide_number: 7
+  slide_title: Personal Protective Equipment (PPE)
+  purpose: Guide appropriate use of gloves, aprons and face masks
+  key_points:
+  - PPE protects both care worker and service user
+  - Disposable gloves for personal care and when handling body fluids
+  - Aprons protect uniforms from contamination
+  - Face masks and eye protection if splashing risk
+  - Must be changed between service users and after each task
+  - Correct donning and doffing technique is essential
+  - PPE is not a substitute for hand hygiene
+  speaker_notes: Emphasise that PPE should be risk-assessed – it's not a 'one size
+    fits all'. A care worker helping a service user with personal hygiene needs gloves;
+    a care worker assisting with mobility may not. Stress that hand hygiene before
+    and after PPE is still required. Mention that overuse of PPE has environmental
+    impact, so use should be thoughtful.
+  suggested_visual: Images of correct PPE use, showing gloved hands, apron, face mask,
+    and step-by-step donning/doffing
+- slide_number: 8
+  slide_title: Cleaning and Decontaminating Equipment
+  purpose: Explain how to safely clean care equipment
+  key_points:
+  - Cleaning removes visible dirt and some microorganisms
+  - Use detergent and warm water for most equipment
+  - Disinfection is stronger – needed for items touching mucous membranes
+  - Bleach dilution varies by contamination type
+  - Equipment must be dry before storage
+  - Always follow manufacturer's instructions
+  - Separate cloths for toileting equipment
+  speaker_notes: 'Explain the three levels of decontamination – cleaning (for low-risk
+    items), disinfection (medium-risk), and sterilisation (high-risk, done professionally).
+    Give practical examples: a raised toilet seat needs cleaning; a commode needs
+    disinfection. Stress manufacturer''s instructions because some materials can be
+    damaged by bleach or incorrect methods.'
+  suggested_visual: Images of common care equipment (hoists, shower chairs, commodes)
+    with cleaning methods labelled
+- slide_number: 9
+  slide_title: Respiratory and Cough Hygiene
+  purpose: Prevent spread of respiratory infections
+  key_points:
+  - Cover nose and mouth when sneezing or coughing
+  - Dispose of tissues immediately
+  - Clean hands after coughing or sneezing
+  - Keep environment well-ventilated
+  - Service users should have tissues in reach
+  - Cough into elbow if tissue not available
+  - Inform service users of importance
+  speaker_notes: Explain that respiratory germs travel on droplets – covering the
+    nose and mouth stops them spreading. Mention that some service users may need
+    prompting or assistance. In community settings, ventilation may be limited, so
+    open windows when possible. Link back to the chain of infection – this breaks
+    the 'portal of exit' and 'means of transmission' links.
+  suggested_visual: Before-and-after showing correct and incorrect cough/sneeze technique
+- slide_number: 10
+  slide_title: Environmental Cleaning
+  purpose: Guide cleaning of service user environments
+  key_points:
+  - Staff responsibility to leave environment tidy after care
+  - High-touch areas are priority – door handles, light switches
+  - Use detergent wipes or general-purpose cleaner
+  - Separate cloths for kitchen and toilets
+  - When service user has infection, disinfect after cleaning
+  - Bleach solution must be made fresh and disposed after 24 hours
+  - Proper PPE when cleaning
+  speaker_notes: Remind care workers that they're guests in the service user's home.
+    Leaving it clean is respectful and reduces infection risk. High-touch areas are
+    important because hands touch them frequently – germs accumulate there. In community
+    settings, service users provide cleaning materials, so check what's available
+    and use what's requested by the service user.
+  suggested_visual: Diagram of a room highlighting high-touch areas (door handles,
+    light switches, taps, armrests)
+- slide_number: 11
+  slide_title: Recognising and Reporting Infections
+  purpose: Help care workers identify signs of infection
+  key_points:
+  - Watch for fever, temperature, respiratory symptoms
+  - Unexplained rash or skin changes
+  - Diarrhoea or vomiting
+  - Confusion or uncharacteristic behaviour
+  - Report concerns to manager promptly
+  - Don't diagnose – describe what you observe
+  - Early reporting allows early treatment
+  speaker_notes: Emphasise observation skills. Care workers see service users regularly
+    and notice changes. These observations are valuable. Explain that confusion or
+    a fall in an older person could indicate infection (urinary tract infection, for
+    example). Encourage workers to trust their instincts – if something seems wrong,
+    report it. Document what was observed, not assumptions.
+  suggested_visual: Infographic showing common signs of infection (fever, rash, respiratory
+    symptoms, diarrhoea, behavioural changes)
+- slide_number: 12
+  slide_title: Summary and Key Takeaways
+  purpose: Reinforce learning and highlight critical points
+  key_points:
+  - Infection prevention is everyone's responsibility
+  - Hand hygiene is the single most important action
+  - Standard precautions apply to all service users, all the time
+  - Assessment, cleaning, and reporting are essential
+  - Small actions make a big difference to service user safety
+  - Ongoing learning keeps knowledge current
+  speaker_notes: Recap the chain of infection and how breaking it prevents spread.
+    Highlight that care workers are the frontline – their actions directly affect
+    service user outcomes. Encourage questions and discussion. Remind learners that
+    policies are living documents and should refer to their workplace guidance for
+    any updates or specific procedures.
+  suggested_visual: Motivational summary slide with key icons representing hand hygiene,
+    PPE, cleaning, and reporting
+quiz_questions:
+- question: Why is hand hygiene considered the most important infection control measure?
+  options:
+    A: It removes germs from hands, breaking the transmission link in the chain of
+      infection
+    B: It is cheaper than using PPE
+    C: It is mentioned in all policies
+    D: It makes hands feel cleaner
+  correct_answer: A
+  explanation: Hand hygiene removes microorganisms from the hands, which are a common
+    route of transmission. Breaking that link helps prevent infection spreading between
+    people and surfaces.
+- question: When should alcohol-based handrub NOT be used?
+  options:
+    A: When hands are visibly dirty or soiled
+    B: When caring for a service user with diarrhoea
+    C: When a service user has C. difficile
+    D: All of the above
+  correct_answer: D
+  explanation: Alcohol handrub is not suitable when hands are visibly soiled and is
+    not relied on for diarrhoeal illness or C. difficile, where soap and water are
+    needed.
+- question: What is the correct approach to decontaminating a commode that has been
+    used by a service user with confirmed infection?
+  options:
+    A: Wash with soap and water only
+    B: Clean with detergent, then disinfect with bleach solution as directed in policy
+    C: Wipe with a damp cloth and leave to dry
+    D: Disinfect without cleaning first
+  correct_answer: B
+  explanation: Visible dirt must be removed first because cleaning allows disinfectant
+    to work properly. The policy then guides the correct disinfectant and dilution.
+- question: What does 'bare below the elbows' mean in infection control practice?
+  options:
+    A: Care workers must wear short sleeves and remove hand and wrist jewellery
+    B: Care workers must wear wrist bands
+    C: Care workers can keep loose sleeves over their wrists
+    D: Care workers must be willing to help with any task
+  correct_answer: A
+  explanation: Bare below the elbows supports effective hand and wrist hygiene by
+    keeping forearms exposed and free from jewellery that traps germs.
+- question: A care worker notices a service user has developed a new rash and is running
+    a temperature. What should they do?
+  options:
+    A: Continue care as normal and mention it at the next review
+    B: Apply hand sanitiser more frequently and avoid other service users
+    C: Report it promptly and document clear observations
+    D: Assume it is minor and reassure the service user
+  correct_answer: C
+  explanation: New signs of infection should be reported promptly so the concern can
+    be assessed. Care workers should record what they observed rather than trying
+    to diagnose.
+- question: Which of the following is one link in the chain of infection?
+  options:
+    A: Hydration
+    B: Portal of entry
+    C: Manual handling
+    D: Care planning
+  correct_answer: B
+  explanation: The chain of infection includes pathogen, reservoir, portal of exit,
+    means of transmission, portal of entry and susceptible host.
+- question: What is the main purpose of standard infection control precautions?
+  options:
+    A: To be used only when a service user has a confirmed infection
+    B: To reduce infection risk with all service users at all times
+    C: To replace assessment and care planning
+    D: To avoid using PPE
+  correct_answer: B
+  explanation: Standard precautions are routine measures used with everyone because
+    infection risks are not always obvious.
+- question: When are the five moments of hand hygiene most relevant?
+  options:
+    A: Only at the beginning and end of a shift
+    B: During key points of direct care and contact with the service user or their
+      environment
+    C: Only before putting on gloves
+    D: Only after personal care tasks
+  correct_answer: B
+  explanation: The five moments focus on critical points of care, such as before touching
+    a service user and after body fluid exposure risk.
+- question: What should a care worker do before putting on disposable gloves for personal
+    care?
+  options:
+    A: Wash or decontaminate their hands
+    B: Put on an apron only
+    C: Check whether the gloves look clean
+    D: Ask the service user to wash their own hands
+  correct_answer: A
+  explanation: Gloves are not a substitute for hand hygiene. Clean hands are still
+    needed before and after glove use.
+- question: When should PPE be changed?
+  options:
+    A: At the end of the working week
+    B: Between service users and after each task if contaminated or no longer needed
+    C: Only when visibly torn
+    D: Only after cleaning tasks
+  correct_answer: B
+  explanation: Single-use PPE should be changed between tasks and people to prevent
+    cross-contamination.
+- question: Which item would usually count as a high-touch surface in a service user’s
+    environment?
+  options:
+    A: Curtain hem
+    B: Ceiling light fitting
+    C: Door handle
+    D: Skirting board behind furniture
+  correct_answer: C
+  explanation: Door handles are touched often by different people, so they are a priority
+    for routine cleaning.
+- question: Why must separate cloths be used for toilet areas and food or general
+    areas?
+  options:
+    A: To save time during cleaning
+    B: To prevent germs spreading from heavily contaminated areas to cleaner areas
+    C: To reduce the need for disinfectant
+    D: To avoid reporting cleaning tasks
+  correct_answer: B
+  explanation: Using separate cloths reduces the risk of transferring microorganisms
+    from toilets to other surfaces.
+- question: What is the best action if a service user coughs or sneezes into their
+    hands?
+  options:
+    A: Ignore it if they seem well
+    B: Encourage tissues or coughing into the elbow and support hand hygiene afterwards
+    C: Offer food and drink straight away
+    D: Spray air freshener
+  correct_answer: B
+  explanation: Respiratory hygiene includes covering coughs and sneezes and cleaning
+    hands afterwards to reduce droplet spread.
+- question: Why is ventilation helpful when managing respiratory infection risks in
+    a home?
+  options:
+    A: It replaces the need for hand hygiene
+    B: It helps reduce the build-up of respiratory droplets in the air
+    C: It guarantees infection cannot spread
+    D: It is only needed in hospitals
+  correct_answer: B
+  explanation: Fresh air can help reduce the concentration of airborne particles,
+    especially when combined with other precautions.
+- question: What is the difference between cleaning and disinfection?
+  options:
+    A: Cleaning kills all germs and disinfection removes dirt
+    B: Cleaning removes dirt and some microorganisms, while disinfection reduces microorganisms
+      further
+    C: They mean exactly the same thing
+    D: Disinfection is only used on floors
+  correct_answer: B
+  explanation: Cleaning is the first stage that removes visible soil. Disinfection
+    is an extra step used where risk is higher.
+- question: What should a care worker do if manufacturer instructions for a piece
+    of equipment differ from usual cleaning practice?
+  options:
+    A: Ignore the instructions and clean it as normal
+    B: Follow the manufacturer instructions and local policy
+    C: Stop cleaning the equipment completely
+    D: Use the strongest bleach available
+  correct_answer: B
+  explanation: Equipment materials and design vary, so manufacturer guidance helps
+    ensure safe and effective decontamination.
+- question: Which symptom may be an early sign of infection in an older service user?
+  options:
+    A: Sudden confusion or unusual behaviour
+    B: Improved appetite
+    C: Sleeping less because they feel well
+    D: Lower care needs
+  correct_answer: A
+  explanation: Older adults may show infection through confusion or altered behaviour
+    before obvious symptoms such as fever.
+- question: Why should care workers avoid diagnosing an infection themselves?
+  options:
+    A: Because all infections are minor
+    B: Because their role is to observe, report and follow policy rather than make
+      clinical diagnoses
+    C: Because only family members can diagnose
+    D: Because symptoms never matter
+  correct_answer: B
+  explanation: Care workers play a key observational role. Clinical diagnosis and
+    treatment decisions sit with qualified professionals.
+- question: How can vaccination support infection prevention in care settings?
+  options:
+    A: It removes the need to clean equipment
+    B: It reduces susceptibility to some infections and helps protect vulnerable people
+    C: It means PPE is unnecessary
+    D: It only benefits staff, not service users
+  correct_answer: B
+  explanation: Vaccination can reduce the likelihood or severity of certain infections
+    and helps protect both individuals and the wider care environment.
+- question: What is the overall goal of breaking the chain of infection?
+  options:
+    A: To stop germs spreading and causing illness
+    B: To reduce paperwork
+    C: To make care visits shorter
+    D: To avoid using cleaning products
+  correct_answer: A
+  explanation: Infection prevention measures are aimed at interrupting one or more
+    links in the chain so infection cannot spread easily.
+compliance_notes:
+- Meets HSE manual handling standards and CQC Regulation 12 (safe care and treatment)
+- Aligns with Health and Social Care Act 2008 Code of Practice on Prevention and Control
+  of Infections
+- Complies with UK Health Security Agency guidance on infection prevention in adult
+  social care
+- Addresses Mental Capacity Act 2005 in relation to consent and capacity issues
+handoff_prompt: 'Create a visually engaging e-learning course module on infection
+  prevention and control for adult social care workers. The module should include:
+
+  - Clear, accessible animations showing hand-washing technique and the chain of infection
+
+  - Relatable scenarios depicting care workers in community settings (service user
+  homes)
+
+  - Interactive infographics for the five moments of hand hygiene and the ten standard
+  precautions
+
+  - Before-and-after images showing correct and incorrect PPE use, environmental cleaning,
+  and cough/sneeze technique
+
+  - Colour-coded sections for different cleaning and disinfection levels (low, medium,
+  high risk)
+
+  - Use healthcare green and clean whites to reinforce hygiene messaging
+
+  - Include British terminology (e.g. antibiotics, decontamination, faeces)
+
+  - Embed the five quiz questions with immediate feedback and links back to relevant
+  slides for remedial learning
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: lone-working
+course_title: Lone Working Safety for Adult Social Care Staff
+category: safety
+level: induction
+audience: Adult social care staff who work alone in the community, in service users’
+  homes or in isolated tasks.
+duration_minutes: 45
+source_policies:
+- policy_code: PM22
+  title: Lone Working Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/PM22-Lone Working Policy and Procedure.md
+- policy_code: HS01
+  title: Accident and Incident Reporting Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/health and safety/health
+    and safety/HS01 -Accident and Incident Reporting Policy and Procedure.md
+learning_objectives:
+- Understand the main risks associated with lone working in social care.
+- Use risk assessments, safe systems and communication arrangements effectively.
+- Recognise warning signs of unsafe environments or behaviour.
+- Know what to do in an emergency or after an incident.
+- Balance personal safety with person-centred care.
+slides:
+- slide_number: 1
+  slide_title: What Lone Working Means
+  purpose: Define lone working and explain where it happens.
+  key_points:
+  - Lone working means working without close or direct supervision
+  - Common in domiciliary care and community visits
+  - Risks can involve environment, travel, violence, manual tasks or isolation
+  - Good systems reduce risk
+  speaker_notes: Clarify that lone working is common in care and not automatically
+    unsafe. The key issue is whether risks have been assessed and controlled, not
+    whether someone is physically alone for a period.
+  suggested_visual: Care worker arriving at a service user’s home alone
+- slide_number: 2
+  slide_title: Key Lone Working Risks
+  purpose: Identify the main hazard categories.
+  key_points:
+  - Unsafe environments
+  - Aggression or challenging behaviour
+  - Poor mobile signal or communication failure
+  - Travel and vehicle issues
+  - Stress and emotional impact
+  speaker_notes: Encourage learners to think broadly about risk. Lone working concerns
+    include not just assault or injury, but also delayed support, poor travel arrangements
+    and the impact of isolation on wellbeing.
+  suggested_visual: Five-icon risk wheel for lone working hazards
+- slide_number: 3
+  slide_title: Risk Assessment Before the Visit
+  purpose: Show how risk assessment supports safe lone working.
+  key_points:
+  - Consider the task, environment and person-specific risks
+  - Check known warnings or previous incidents
+  - Review travel, timing and access arrangements
+  - Do not proceed alone if risk is too high
+  speaker_notes: Make clear that lone working should never be treated as routine admin.
+    Good planning prevents harm. If risk is too high and cannot be controlled, the
+    visit arrangement must change.
+  suggested_visual: Pre-visit risk assessment checklist
+- slide_number: 4
+  slide_title: Safe Systems and Contact Arrangements
+  purpose: Explain the controls that keep lone workers safe.
+  key_points:
+  - Use agreed check-in and check-out systems
+  - Keep phones charged and accessible
+  - Know who to contact if plans change
+  - Follow escalation routes if contact is lost
+  speaker_notes: Lone working safety depends on reliable systems, not guesswork. Explain
+    how check-ins, route planning and escalation procedures help staff get support
+    quickly when something goes wrong.
+  suggested_visual: Timeline showing check-in, visit, check-out and escalation points
+- slide_number: 5
+  slide_title: Personal Safety During Visits
+  purpose: Cover behaviour that reduces risk on site.
+  key_points:
+  - Trust warning signs and reassess if the environment changes
+  - Position yourself with awareness of exits
+  - Keep communication calm and professional
+  - Leave and escalate if safety cannot be maintained
+  speaker_notes: Learners should know they are allowed to prioritise safety. If an
+    environment feels unsafe, or behaviour becomes threatening, withdrawing from the
+    situation can be the correct professional response.
+  suggested_visual: Room layout graphic showing safe positioning near an exit
+- slide_number: 6
+  slide_title: Challenging Behaviour and Conflict
+  purpose: Link lone working to de-escalation and boundaries.
+  key_points:
+  - Stay calm and avoid confrontation
+  - Use clear, respectful communication
+  - Do not continue a task that increases danger
+  - Call for help using agreed procedures
+  speaker_notes: This slide is about early de-escalation rather than restraint or
+    advanced behavioural techniques. Stress that staff should notice escalation signs
+    early and not normalise abusive or threatening behaviour.
+  suggested_visual: Escalation ladder with calm communication cues
+- slide_number: 7
+  slide_title: Travel, Equipment and Communication Risks
+  purpose: Cover practical lone worker vulnerabilities.
+  key_points:
+  - Allow safe travel time between visits
+  - Keep vehicles roadworthy and insured where relevant
+  - Know known poor-signal areas
+  - Carry essential equipment only
+  speaker_notes: 'Many lone working incidents happen around travel and logistics rather
+    than direct care. Practical preparation matters: timing, route planning, signal
+    issues and access to communication all affect safety.'
+  suggested_visual: Car, phone signal and route icons with safety checklist
+- slide_number: 8
+  slide_title: Incident Response and Reporting
+  purpose: Explain what must happen after concerns or harm.
+  key_points:
+  - Get to safety first
+  - Seek emergency help if needed
+  - Report the incident promptly
+  - Record facts and any follow-up risk changes
+  speaker_notes: Learners should know that even near misses can be important. Reporting
+    helps organisations review risk, change staffing arrangements and prevent repeat
+    harm.
+  suggested_visual: Incident response flowchart from danger to reporting
+- slide_number: 9
+  slide_title: Key Takeaways
+  purpose: Summarise lone working good practice.
+  key_points:
+  - Plan the visit
+  - Follow the safe system
+  - Leave if risk becomes unacceptable
+  - Report and review concerns
+  speaker_notes: Close with the message that lone working can be safe when supported
+    by good assessment, good systems and a culture that backs staff when they raise
+    concerns.
+  suggested_visual: Summary shield with four safety pillars
+quiz_questions:
+- question: What is a key principle of safe lone working?
+  options:
+    A: Always continue the visit even if risk increases
+    B: Work without telling anyone where you are
+    C: Use agreed risk controls and contact systems
+    D: Ignore previous incident information
+  correct_answer: C
+  explanation: Safe lone working depends on planned controls and communication arrangements.
+- question: If a risk assessment shows the risk is too high for lone working, what
+    should happen?
+  options:
+    A: The visit should still go ahead alone
+    B: The arrangement should change or be escalated
+    C: The worker should keep quiet
+    D: The service user should be blamed
+  correct_answer: B
+  explanation: High-risk lone working should not proceed without safer arrangements.
+- question: Which is a common lone working risk?
+  options:
+    A: Reliable communication at all times
+    B: Poor mobile signal
+    C: Too many colleagues on site
+    D: Automatic safety without planning
+  correct_answer: B
+  explanation: Poor signal can delay help and is a recognised lone working hazard.
+- question: What should you do if a visit becomes unsafe?
+  options:
+    A: Stay and hope it improves
+    B: Leave if needed and follow escalation procedures
+    C: Ignore your instincts
+    D: Hide the incident afterwards
+  correct_answer: B
+  explanation: Personal safety comes first and unsafe situations must be escalated.
+- question: Why are near misses worth reporting?
+  options:
+    A: They waste time
+    B: They help identify risk and prevent future harm
+    C: They do not matter in care
+    D: They should only be discussed informally
+  correct_answer: B
+  explanation: Near misses provide valuable learning and can prompt safer arrangements.
+- question: What does lone working mean in adult social care?
+  options:
+    A: Working without close or direct supervision
+    B: Working only at night
+    C: Working from an office with several colleagues
+    D: Working without a care plan
+  correct_answer: A
+  explanation: Lone working is about the lack of immediate supervision, not just the
+    time of day or location.
+- question: Before a home visit, what should you check as part of lone working planning?
+  options:
+    A: Whether there are any known warnings, access issues or previous incidents
+    B: Only what snacks are available
+    C: Whether the weather is perfect
+    D: Only the service user’s date of birth
+  correct_answer: A
+  explanation: Pre-visit planning should include known risks, access arrangements
+    and incident history.
+- question: Why are agreed check-in and check-out systems important?
+  options:
+    A: They reduce the need for any risk assessment
+    B: They help others notice quickly if contact is lost or plans change
+    C: They are only for office staff
+    D: They allow workers to skip recording visits
+  correct_answer: B
+  explanation: Reliable contact arrangements are a core control in lone working.
+- question: Which action best supports personal safety during a visit?
+  options:
+    A: Positioning yourself with awareness of exits
+    B: Sitting where you cannot leave easily
+    C: Arguing to prove authority
+    D: Turning your phone off to avoid distractions
+  correct_answer: A
+  explanation: Awareness of exits supports safer withdrawal if the situation changes.
+- question: What should you do if a person’s behaviour begins to escalate during a
+    lone visit?
+  options:
+    A: Stay calm, use respectful communication and leave if safety cannot be maintained
+    B: Match their anger to regain control
+    C: Ignore the warning signs
+    D: Carry on the task regardless
+  correct_answer: A
+  explanation: Early de-escalation and safe withdrawal are professional responses
+    to increasing risk.
+- question: Why should mobile phones be charged and accessible during lone working?
+  options:
+    A: So staff can browse social media
+    B: So help can be contacted quickly if needed
+    C: Because charging replaces planning
+    D: Only to confirm arrival after the shift ends
+  correct_answer: B
+  explanation: Communication equipment must be ready to use in case of emergency or
+    change of plan.
+- question: Which travel issue can increase lone working risk?
+  options:
+    A: Safe travel time built into the rota
+    B: A well-maintained vehicle
+    C: Rushing between visits with no allowance for delays
+    D: Knowing your route in advance
+  correct_answer: C
+  explanation: Unsafe scheduling and travel pressure can increase stress, mistakes
+    and vulnerability.
+- question: What is the most appropriate response if you arrive and the environment
+    feels significantly different from the expected risk assessment?
+  options:
+    A: Proceed as normal because the rota must be completed
+    B: Reassess the risk and follow escalation routes if it is no longer safe
+    C: Pretend not to notice
+    D: Delete the original risk assessment
+  correct_answer: B
+  explanation: Lone workers should reassess changing conditions rather than treating
+    the original plan as fixed.
+- question: Why is lone working risk not limited to violence or aggression?
+  options:
+    A: Because travel, communication failure, isolation and environmental hazards
+      also matter
+    B: Because only emotional risks count
+    C: Because aggression is never relevant
+    D: Because lone work is risk-free if visits are short
+  correct_answer: A
+  explanation: Lone working risk is broad and includes practical and environmental
+    vulnerabilities.
+- question: When is it appropriate to prioritise personal safety over completing a
+    care task?
+  options:
+    A: Only after the end of the shift
+    B: When risk becomes unacceptable or safety cannot be maintained
+    C: Never, because the task always comes first
+    D: Only if another worker gives verbal permission while present
+  correct_answer: B
+  explanation: Care workers are expected to withdraw and escalate when continuing
+    would be unsafe.
+- question: What should be recorded after a lone working incident or near miss?
+  options:
+    A: Only your feelings about the person
+    B: Factual details, actions taken and any needed changes to risk controls
+    C: Nothing if you managed to leave
+    D: Rumours from neighbours
+  correct_answer: B
+  explanation: Clear reporting supports review, learning and changes to future arrangements.
+- question: Why is it unsafe to normalise abusive or threatening behaviour during
+    visits?
+  options:
+    A: Because it can stop staff recognising escalation and seeking support
+    B: Because it improves resilience
+    C: Because it only affects managers
+    D: Because it guarantees a safer next visit
+  correct_answer: A
+  explanation: Normalising threats can prevent proper reporting and leave risks unaddressed.
+- question: Which item is most useful to keep during lone working?
+  options:
+    A: Only non-essential bulky equipment
+    B: Essential equipment and reliable means of communication
+    C: Large amounts of cash
+    D: Personal valuables on display
+  correct_answer: B
+  explanation: Lone workers should carry what they need to work safely without increasing
+    vulnerability.
+- question: What is the benefit of reviewing previous incidents linked to a visit
+    location or person?
+  options:
+    A: It helps identify patterns and improve safety planning
+    B: It replaces the need for current judgement
+    C: It means no further reports are needed
+    D: It should only be done after something goes wrong again
+  correct_answer: A
+  explanation: Previous incident information can reveal risks that need stronger controls.
+- question: Which statement best reflects good lone working culture?
+  options:
+    A: Staff should keep quiet about feeling unsafe
+    B: Safe withdrawal and prompt reporting are professional actions
+    C: Lone workers must solve every problem alone
+    D: Risk assessments are only paperwork
+  correct_answer: B
+  explanation: A healthy safety culture supports workers who raise concerns and act
+    to protect themselves and others.
+compliance_notes:
+- Lone working activities should be supported by suitable risk assessment and clear
+  procedures.
+- Staff should know emergency arrangements, contact routes and escalation processes.
+- Incidents and near misses should be reported so risk controls can be reviewed.
+handoff_prompt: 'Design this deck around real-world community care lone working rather
+  than abstract corporate safety. Use home-visit imagery, route planning visuals,
+  signal/communication graphics and de-escalation cues. The tone should be practical
+  and supportive, showing staff that safe withdrawal and escalation are professional
+  actions. Make the risk-assessment and check-in systems visually memorable.
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
+---
+course_id: moving-and-handling
+course_title: Safe Moving and Handling in Care Practice
+category: safety
+level: induction
+audience: Care workers assisting service users with mobility and manual handling tasks
+duration_minutes: 50
+source_policies:
+- policy_code: CC79
+  title: Moving and Handling Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC79-Moving and Handling Policy and Procedure.md
+learning_objectives:
+- Understand the legal and organisational responsibilities for moving and handling
+- Apply the TILEO assessment framework to identify risks
+- Perform basic manual handling techniques safely
+- Use moving and handling equipment correctly
+- Recognise when specialist advice is needed
+- Maintain own health and report injuries or concerns
+- Support service user independence whilst managing risk
+slides:
+- slide_number: 1
+  slide_title: Introduction to Safe Moving and Handling
+  purpose: Establish relevance and legal context
+  key_points:
+  - Manual handling is a major cause of musculoskeletal injury
+  - Care workers are at high risk of back, shoulder and neck injury
+  - Legal duty under Health and Safety at Work etc. Act 1974
+  - Employer must provide risk assessments and safe equipment
+  - Employee must follow safe systems and report concerns
+  - Service users have right to safe, respectful handling
+  speaker_notes: Begin by asking learners about any aches or pains they've experienced
+    in care work. This makes the topic personally relevant. Explain that the statistics
+    are sobering – many care workers leave the profession due to injuries. However,
+    with proper technique and equipment, injuries can be prevented. Emphasise that
+    safe handling also improves service user outcomes.
+  suggested_visual: Statistics graphic showing percentage of care workers with back
+    pain or injury, and impact on workforce retention
+- slide_number: 2
+  slide_title: The Risk Assessment Process
+  purpose: Explain how moving and handling risks are assessed
+  key_points:
+  - Risk assessment is carried out before care commences
+  - Updated when tasks change or service user needs change
+  - Five-step process: identify hazards, assess risk, control measures, implement,
+      review
+  - Uses TILEO framework – Task, Individual, Load, Environment, Other
+  - Written Care Plan documents moving and handling requirements
+  - Service user involved in assessment where possible
+  speaker_notes: Explain that risk assessment is not a one-time thing. A service user
+    may become weaker over time, requiring new equipment or more staff. Changes in
+    medication or mental health can also affect handling needs. Emphasise that the
+    care plan is a living document. Workers should read it before each shift to understand
+    specific requirements for each service user.
+  suggested_visual: TILEO framework diagram with 5 boxes, showing factors to consider
+    under each heading
+- slide_number: 3
+  slide_title: TILEO Assessment – Task
+  purpose: First element of risk assessment framework
+  key_points:
+  - Does the task involve twisting or stooping?
+  - Is there strenuous pushing or pulling?
+  - Is lifting excessive or at distance from the body?
+  - Is there high frequency without adequate rest?
+  - Poor positioning of the load increases injury risk
+  - Use of mechanical aids can reduce risk
+  speaker_notes: 'Give practical examples: helping a service user stand from a low
+    armchair (stooping risk), transferring from bed to wheelchair (twisting risk if
+    not positioned carefully), or repositioning in bed (pushing/pulling). Explain
+    that even small adjustments to how a task is performed can reduce injury risk
+    – moving closer to the service user, bending knees instead of back.'
+  suggested_visual: Stick figures demonstrating risky postures (stooping, twisting
+    at distance from body) and safer alternatives
+- slide_number: 4
+  slide_title: TILEO Assessment – Individual, Load, Environment
+  purpose: Second and third elements of TILEO framework
+  key_points:
+  - Individual – your training, strength, health (pregnancy, injury, disability)
+  - Load – weight, size, instability, fragility, unpredictability of service user
+  - Environment – space constraints, floors, temperature, lighting, ventilation
+  - Combinations of risk factors compound injury risk
+  - Specialist advice needed if multiple high-risk factors
+  - Communication with healthcare professionals is essential
+  speaker_notes: Stress that this is not about judging anyone. A pregnant care worker
+    has different capacity than usual. A care worker with a back injury should not
+    lift heavily. A small care worker assisting a large service user needs different
+    equipment or more staff. Environmental risks are often overlooked – a cluttered
+    bedroom with loose rugs increases fall risk. Cold temperatures can affect grip
+    strength.
+  suggested_visual: Infographic showing examples under each heading – icons of a pregnant
+    worker, a larger person, a small cluttered room
+- slide_number: 5
+  slide_title: TILEO Assessment – Other Factors
+  purpose: Final element and holistic risk understanding
+  key_points:
+  - Is correct PPE available?
+  - Is equipment clean, well-maintained, serviced?
+  - Does the service user understand and cooperate?
+  - Are there behavioural considerations?
+  - Time of day – is the service user more agitated at certain times?
+  - Medical conditions – pain, stiffness, medication side effects
+  speaker_notes: Highlight that moving and handling is not just about technique –
+    it's about the whole picture. A service user who is confused may not follow instructions,
+    increasing risk. A service user in pain may resist movement. Equipment that is
+    not properly maintained is dangerous. A service user who is agitated at bedtime
+    may need extra staff. All these factors must be considered and documented in the
+    care plan.
+  suggested_visual: Checklist of 'other' factors to consider, with brief explanations
+    or examples
+- slide_number: 6
+  slide_title: Basic Manual Handling Principles
+  purpose: Foundation techniques for safe handling
+  key_points:
+  - Assess the load is light enough; if not, use equipment or more staff
+  - Clear the route of obstructions
+  - Position yourself close to the load
+  - Feet shoulder-width apart, one foot forward
+  - Bend knees, keep back straight (S-shape, not C-shape)
+  - Grip firmly, hold close to body
+  - Use leg muscles to lift, not back muscles
+  - Avoid twisting whilst holding a load
+  - Move smoothly and steadily
+  speaker_notes: Walk through each principle with physical demonstration if possible.
+    Emphasise the importance of positioning – many workers bend from the hips with
+    straight legs, which strains the back. Knees bent, back straight is the correct
+    position. Holding the load away from the body increases strain on the back. Even
+    small loads can cause injury if held incorrectly over time. Encourage learners
+    to practice and think about their own technique.
+  suggested_visual: Side-by-side comparison of incorrect (C-shaped back, straight
+    legs) and correct (S-shaped back, bent knees) lifting postures
+- slide_number: 7
+  slide_title: Moving and Handling Equipment
+  purpose: Types of equipment and appropriate use
+  key_points:
+  - Equipment reduces risk of injury to care worker and service user
+  - Hoists (mobile or ceiling-tracked) for transfers where service user cannot assist
+  - Walking frames, perching stools for stability and independence
+  - Slide sheets, transfer boards for lateral movements
+  - Wheelchair for service users with reduced mobility
+  - All equipment must be regularly maintained and checked
+  - Care workers must be trained in use of specific equipment
+  - Equipment should never replace service user independence where possible
+  speaker_notes: Stress that equipment is not about limiting service user independence
+    – it's about enabling safe independence. A hoist allows a service user to move
+    between bed and chair without injury risk to either party. A walking frame allows
+    a service user to walk safely when they might otherwise fall. All equipment has
+    a shelf life – hoists need annual servicing, slings need replacement. Care workers
+    should know how to do a visual safety check before use.
+  suggested_visual: Images of common equipment (mobile hoist with sling, walking frame,
+    perching stool, wheelchair, slide sheets) with brief descriptions
+- slide_number: 8
+  slide_title: Key Principles – Supporting Service User Independence
+  purpose: Balance safety with encouraging independence
+  key_points:
+  - Service users should do as much as they can independently
+  - Ask service user to assist their own movement
+  - This maintains strength and dignity
+  - Using a hoist for ease (when service user could assist) may be unlawful
+  - When assisting, allow time and encouragement
+  - Adapt the environment to support independence (grab rails, raised toilet seat)
+  - Regular review ensures changing needs are met
+  speaker_notes: Explain the person-centred approach. A service user may take longer
+    to stand independently than if staff lifted them, but that effort maintains muscle
+    strength and self-esteem. Occupational therapists can advise on adaptations that
+    promote independence. Explain that 'no lifting' policies don't mean service users
+    can't be helped – it means equipment or extra staff must be used so care workers
+    don't bear the weight unsafely.
+  suggested_visual: Images showing service user assisted by equipment (grab rails,
+    hoist) but actively participating in their own movement
+- slide_number: 9
+  slide_title: Managing Falls and Falling Service Users
+  purpose: Guidance on preventing and responding to falls
+  key_points:
+  - Care workers must not put themselves at injury risk when service user falls
+  - May need to release hold and allow controlled fall
+  - Move obstacles away to prevent further injury
+  - Service users at risk of falling have a Falls Management Care Plan
+  - Report all falls and near misses
+  - Risk assessment reviewed after a fall
+  - Services such as physiotherapy may be needed
+  speaker_notes: Reassure workers that it's not their failure if a service user falls
+    – it's a known risk for many people. However, workers should never try to catch
+    a falling person if it means they would be injured – this harms both of them.
+    Instead, try to guide the fall to be as safe as possible. All falls must be reported
+    and documented, and the risk assessment reviewed to prevent recurrence.
+  suggested_visual: Infographic showing safe response to a falling service user –
+    stepping back safely, checking for injury, documenting
+- slide_number: 10
+  slide_title: Team Handling and Communication
+  purpose: Safe practice when multiple care workers assist
+  key_points:
+  - When more than one person lifts, they must be coordinated
+  - Ideally, lifters should be similar height and build
+  - One person gives clear instructions – "Stand, move, lower on three"
+  - All personnel lower at the same time
+  - Adding more people does not double safe load weight
+  - Service user must understand the plan
+  - Practise coordination to work effectively together
+  speaker_notes: Explain that lack of coordination during team handling causes injury.
+    If one person is stronger or moves faster, uneven load distribution occurs. Clear
+    communication is essential – everyone must know exactly when to move. Emphasise
+    that team handling should be planned and practiced, not improvised during care.
+    Service users should be included in planning – they know how their body feels
+    and can give valuable feedback.
+  suggested_visual: Sequence of images showing coordinated team handling – workers
+    positioned around service user, speaking clearly, moving together
+- slide_number: 11
+  slide_title: Personal Health and Reporting Concerns
+  purpose: Care workers' responsibility to protect their own health
+  key_points:
+  - Report any pre-existing health conditions affecting capacity (pregnancy, injury)
+  - Report any new pain, aches or injuries immediately
+  - Special assessment required for pregnant workers and young workers
+  - Sickness absence patterns reviewed to identify injury trends
+  - No care worker should perform unsafe moving and handling
+  - Use line manager support if concerned about capability
+  - Regular training and competency checks maintain skills
+  speaker_notes: Emphasise that reporting health issues is not weakness – it's professional.
+    A care worker with a bad back who tries to hide it risks serious injury. A pregnant
+    care worker has different physical capacity. Managers need to know so they can
+    provide appropriate support (modified duties, extra staff, equipment). Encourage
+    a culture where workers feel safe reporting concerns without fear of losing hours
+    or support.
+  suggested_visual: Infographic encouraging workers to report health issues, with
+    examples and reassurance about support available
+- slide_number: 12
+  slide_title: Summary and Commitment to Safe Practice
+  purpose: Reinforce learning and encourage safe work habits
+  key_points:
+  - Safe moving and handling protects you, service users and colleagues
+  - Risk assessment and care planning are essential
+  - Equipment and teamwork reduce injury risk
+  - Report all concerns and incidents
+  - Continuous learning keeps skills current
+  - Your safety is as important as service user safety
+  - Take responsibility for safe practice
+  speaker_notes: Wrap up by encouraging learners to apply what they've learned. Remind
+    them that the policy and care plan are their guides – refer to them before each
+    task. Encourage them to speak up if they see unsafe practice. Create a culture
+    where safety is valued and respected. Thank them for their commitment to safe
+    care.
+  suggested_visual: Motivational summary with key icons (risk assessment checklist,
+    equipment, teamwork, reporting) and a positive message about safety culture
+quiz_questions:
+- question: When using the TILEO assessment, which factor relates to the care worker's
+    own health and training?
+  options:
+    A: Task
+    B: Individual
+    C: Load
+    D: Environment
+  correct_answer: B
+  explanation: The Individual part of TILEO looks at the worker’s own capability,
+    training, health and any factors such as pregnancy or injury.
+- question: How should a care worker respond if a service user begins to fall whilst
+    being assisted?
+  options:
+    A: Try to catch them to prevent the fall
+    B: Release their hold and try to guide the fall to be as safe as possible
+    C: Hold them firmly in place
+    D: Call for help immediately before moving
+  correct_answer: B
+  explanation: Trying to catch a falling adult can injure both people. The safer response
+    is to avoid putting yourself at serious risk and minimise harm as far as possible.
+- question: What is the key principle regarding service user independence in moving
+    and handling?
+  options:
+    A: Service users should be lifted by care workers to save time
+    B: Service users should do as much as they can independently, with equipment and
+      assistance as needed
+    C: Service users must move independently or remain in bed
+    D: Care workers should use hoists for all transfers for efficiency
+  correct_answer: B
+  explanation: Person-centred moving and handling supports safe independence rather
+    than taking over unnecessarily.
+- question: When multiple care workers assist with handling a service user, why is
+    clear communication essential?
+  options:
+    A: To ensure the service user understands what is happening
+    B: To coordinate movement so all workers move at the same time
+    C: To prevent injury from uneven load distribution
+    D: All of the above
+  correct_answer: D
+  explanation: Good communication supports teamwork, safer timing and better service
+    user understanding.
+- question: A care worker has been experiencing lower back pain for two weeks but
+    is worried about reporting it. What should they do?
+  options:
+    A: Continue working and hope it goes away
+    B: Only tell colleagues but not their manager
+    C: Report it to their manager immediately so support can be provided
+    D: Request to only care for service users who do not need moving and handling
+  correct_answer: C
+  explanation: Reporting pain early helps prevent further injury and allows safer
+    planning, support or adjusted duties.
+- question: What does the T in TILEO stand for?
+  options:
+    A: Technique
+    B: Task
+    C: Timing
+    D: Transfer
+  correct_answer: B
+  explanation: Task refers to the nature of the moving and handling activity, including
+    twisting, stooping, frequency and distance from the body.
+- question: Which example best fits the Environment part of TILEO?
+  options:
+    A: The service user’s weight and unpredictability
+    B: Whether the bedroom is cramped with poor lighting and loose rugs
+    C: The worker’s pregnancy
+    D: Whether the task involves pulling
+  correct_answer: B
+  explanation: Environment covers space, floors, lighting, temperature and other surroundings
+    that affect safety.
+- question: Why should a care worker keep a load close to the body when handling it?
+  options:
+    A: It makes the load look lighter
+    B: It reduces strain on the back and improves control
+    C: It allows twisting more easily
+    D: It replaces the need to bend the knees
+  correct_answer: B
+  explanation: Holding a load close reduces leverage on the spine and helps maintain
+    better balance and posture.
+- question: Which posture is usually safest when lifting a light object from low level?
+  options:
+    A: Straight legs with a rounded back
+    B: Feet apart, knees bent and back in a neutral position
+    C: Twisting whilst lifting to save time
+    D: Reaching as far forward as possible
+  correct_answer: B
+  explanation: A stable base, bent knees and a neutral back reduce strain compared
+    with rounded, reaching postures.
+- question: What should a care worker do before using a hoist or sling?
+  options:
+    A: Use it if it looks roughly familiar
+    B: Check the care plan, inspect the equipment and ensure they are trained
+    C: Ask the service user to direct the transfer alone
+    D: Use any sling as long as it fits under the person
+  correct_answer: B
+  explanation: Specific equipment must be used according to care planning, safety
+    checks and staff competence.
+- question: Why is a service user described as an unpredictable load?
+  options:
+    A: Because they are an object to be moved
+    B: Because pain, confusion, weakness or sudden movement can change the risk during
+      the task
+    C: Because their weight changes hourly
+    D: Because they should not be spoken to during transfers
+  correct_answer: B
+  explanation: Unlike inanimate objects, people may move unexpectedly or be affected
+    by pain, anxiety or cognition.
+- question: What is the best response if the care plan says two carers and a hoist
+    are required, but only one trained worker is present?
+  options:
+    A: Proceed carefully to avoid delaying care
+    B: Use manual lifting just this once
+    C: Do not carry out the unsafe transfer and escalate for support
+    D: Ask a family member to help without guidance
+  correct_answer: C
+  explanation: Care plans and safe systems must be followed. If the required staff
+    or equipment are not available, the task should be escalated rather than improvised
+    unsafely.
+- question: Why does adding more people to a lift not simply make it safe?
+  options:
+    A: Because extra people always get in the way
+    B: Because coordination, space and uneven load sharing can still create risk
+    C: Because only one person should ever assist
+    D: Because equipment cannot be used by teams
+  correct_answer: B
+  explanation: More people can help in planned team handling, but they do not automatically
+    remove risk and may increase it if the task is poorly coordinated.
+- question: Which of the following is a sign that specialist advice may be needed?
+  options:
+    A: The service user’s needs have changed and current equipment no longer seems
+      suitable
+    B: The worker prefers a different shift pattern
+    C: The care visit finished early
+    D: The room has a chair in it
+  correct_answer: A
+  explanation: Changes in mobility, pain, behaviour or the suitability of equipment
+    should trigger reassessment and possibly advice from therapists or other professionals.
+- question: What is one reason cluttered floors are dangerous during moving and handling?
+  options:
+    A: They make rooms feel smaller only
+    B: They increase trip risk and reduce safe positioning space
+    C: They help keep equipment nearby
+    D: They matter only for service users, not staff
+  correct_answer: B
+  explanation: Clutter can cause trips, block equipment and stop carers getting into
+    a safe position.
+- question: How should instructions be given during a coordinated transfer?
+  options:
+    A: Quietly and differently by each worker
+    B: Clearly by one identified lead person
+    C: Only after the transfer has started
+    D: Only to other staff, not the service user
+  correct_answer: B
+  explanation: A single lead voice improves timing and reduces confusion for both
+    staff and the service user.
+- question: What is the most appropriate aim when supporting a person to stand from
+    a chair?
+  options:
+    A: To lift all of their weight as quickly as possible
+    B: To encourage them to use their own ability while providing safe support as
+      planned
+    C: To avoid any communication so they focus
+    D: To pull them by their arms
+  correct_answer: B
+  explanation: Standing support should promote the person’s own movement and follow
+    the agreed safer method.
+- question: Which item is commonly used to reduce friction when repositioning someone
+    in bed?
+  options:
+    A: Slide sheets
+    B: Tea towels
+    C: Pillowcases
+    D: Aprons
+  correct_answer: A
+  explanation: Slide sheets are designed to reduce friction and help reposition people
+    more safely when used correctly.
+- question: Why must incidents and near misses involving moving and handling be reported?
+  options:
+    A: So they can be hidden from inspection
+    B: So risks can be reviewed and future injuries prevented
+    C: Only because paperwork is required
+    D: Only if a service user complains
+  correct_answer: B
+  explanation: Reporting helps the organisation review risk, update care plans and
+    learn from unsafe situations.
+- question: What is the overall purpose of safe moving and handling practice?
+  options:
+    A: To finish care visits faster
+    B: To protect service users and workers whilst supporting dignity and independence
+    C: To avoid using equipment
+    D: To keep service users passive
+  correct_answer: B
+  explanation: Good moving and handling balances safety, respect and independence
+    for everyone involved.
+compliance_notes:
+- Complies with Health and Safety at Work etc. Act 1974 and Manual Handling Operations
+  Regulations 1992
+- Meets HSE guidance on manual handling in health and social care
+- Aligns with CQC Regulation 12 (safe care and treatment)
+- Supports staff wellbeing and injury prevention priorities
+handoff_prompt: 'Create an engaging e-learning module on safe moving and handling
+  in care settings. Include:
+
+  - Video demonstrations of correct lifting posture (S-shaped back, bent knees) and
+  incorrect posture (C-shaped back)
+
+  - Interactive TILEO risk assessment tool showing how different combinations of factors
+  increase risk
+
+  - Animations of common moving and handling tasks in home settings (helping someone
+  stand, transferring from bed to chair)
+
+  - 3D models or photographs of common equipment (mobile hoists, walking frames, slide
+  sheets) with usage guides
+
+  - Scenario-based learning showing team handling communication and coordination
+
+  - Emphasise person-centred approaches and service user independence
+
+  - Include visuals of environmental risks (clutter, poor lighting, loose rugs)
+
+  - Use clear language avoiding jargon, with British spellings and terminology
+
+  - Embed the five quiz questions with branching logic for remedial pathways
+
+  '
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true

@@ -1,0 +1,337 @@
+course_id: pressure-ulcer-prevention
+course_title: Pressure Ulcer Prevention
+category: clinical
+level: refresher
+audience: Adult social care staff supporting people at risk of skin damage and pressure
+  ulcers.
+duration_minutes: 55
+source_policies:
+- policy_code: CC96
+  title: Pressure Ulcer Management Policy and Procedure
+  path: /home/sulis/.openclaw/workspace/policies_md_job/md_clean/care management/care
+    practice/CC96-Pressure Ulcer Management Policy and Procedure.md
+learning_objectives:
+- Recognise risk factors and early signs of pressure damage.
+- Use care planning principles such as aSSKINg to reduce risk.
+- Support safe repositioning, skin care, continence, nutrition and equipment use.
+- Record and escalate concerns promptly, including red flag findings.
+slides:
+- slide_number: 1
+  slide_title: Why prevention matters
+  purpose: Introduce the impact of pressure ulcers and the goal of prevention.
+  key_points:
+  - Pressure ulcers can cause pain, infection, longer recovery and avoidable distress
+  - Many are preventable with early action and consistent care
+  - Prevention depends on teamwork, observation and good records
+  speaker_notes: Pressure damage can develop quickly when skin and underlying tissue
+    are exposed to unrelieved pressure or shear. In social care, staff often notice
+    the earliest warning signs during daily support. Prevention is safer and kinder
+    than treatment after damage has occurred.
+  suggested_visual: Illustration of skin under pressure with a prevention shield icon.
+- slide_number: 2
+  slide_title: Who is at risk
+  purpose: Help learners spot common risk factors.
+  key_points:
+  - Reduced mobility, poor nutrition, dehydration and incontinence increase risk
+  - Existing or previous pressure ulcers mean higher risk
+  - Medical devices, long lies and poor ability to reposition are red flags
+  speaker_notes: Every person should be considered potentially at risk until assessed.
+    Risk rises where people cannot change position easily, have fragile skin or are
+    unwell. A single score never tells the whole story, so staff should combine tools
+    with clinical judgement and observation.
+  suggested_visual: Risk factor wheel with mobility, moisture, nutrition, devices
+    and history.
+- slide_number: 3
+  slide_title: Risk assessment and care planning
+  purpose: Explain how risk should be assessed and turned into action.
+  key_points:
+  - Use a recognised risk assessment tool and review when needs change
+  - Document individual risk factors, not just the total score
+  - Care plans should show prevention actions, review points and escalation routes
+  speaker_notes: The policy expects a structured assessment before or at the start
+    of care and regular review afterwards. High risk people may need more frequent
+    skin checks, specialist advice and pressure-relieving equipment. Good care plans
+    tell staff what to do on every visit, not just what to watch for.
+  suggested_visual: Assessment form feeding into a personalised care plan.
+- slide_number: 4
+  slide_title: Using the aSSKINg approach
+  purpose: Provide a memorable prevention framework.
+  key_points:
+  - Assess risk
+  - Skin assessment and skin care, Surface, Keep moving
+  - Incontinence, Nutrition and Giving information
+  speaker_notes: The extended aSSKINg framework pulls together the main ingredients
+    of pressure ulcer prevention. It helps staff think beyond one task and see the
+    whole picture. Used well, it supports consistent care and good handovers.
+  suggested_visual: Acronym graphic for aSSKINg with one icon per element.
+- slide_number: 5
+  slide_title: Spotting early skin changes
+  purpose: Build confidence in recognising warning signs.
+  key_points:
+  - Look for pain, heat, swelling, colour change, firmness or broken skin
+  - Non-blanching redness is a warning sign and may be harder to see on darker skin
+    tones
+  - Check key pressure areas and beneath medical devices
+  speaker_notes: Assessment must work for all skin tones. On darker skin, pressure
+    damage may appear as grey, purple or darker areas rather than bright redness.
+    Staff should use touch, pain reports and comparison with surrounding skin, not
+    sight alone.
+  suggested_visual: Body map showing common pressure areas with inclusive skin tone
+    examples.
+- slide_number: 6
+  slide_title: Repositioning and moving safely
+  purpose: Explain how movement reduces pressure.
+  key_points:
+  - Encourage or support repositioning based on assessed risk
+  - Use safe handling techniques to reduce friction and shear
+  - Document positions, frequency and any refusals or difficulties
+  speaker_notes: Repositioning schedules vary with risk, comfort and clinical need.
+    Some people may need support at least every 6 hours, 4 hours or 2 hours, while
+    others can move independently with prompts. If someone often declines repositioning,
+    the care plan should be reviewed rather than ignored.
+  suggested_visual: Clock-based repositioning chart with side, back and seated positions.
+- slide_number: 7
+  slide_title: Skin care, moisture and continence
+  purpose: Cover practical skin protection steps.
+  key_points:
+  - Keep skin clean, dry and appropriately moisturised
+  - Cleanse promptly after incontinence and use prescribed barrier products
+  - Do not rub vulnerable skin or use unsuitable products that worsen damage
+  speaker_notes: Moisture weakens skin and makes pressure damage more likely. Staff
+    should follow continence and skin care plans closely, dry skin gently and record
+    any changes. Moisture-associated skin damage can look different from pressure
+    damage but still needs action.
+  suggested_visual: Gentle skin care routine with barrier cream and continence icons.
+- slide_number: 8
+  slide_title: Nutrition, hydration and equipment
+  purpose: Show how wider care needs affect skin integrity.
+  key_points:
+  - Poor food and fluid intake increases risk and slows healing
+  - Use prescribed mattresses, cushions and heel offloading devices correctly
+  - Check equipment works properly and suits the person’s risk level
+  speaker_notes: Pressure ulcer prevention is not only about turning people. Tissue
+    needs nutrition, hydration and the right support surface. Staff should record
+    poor intake, follow nutrition plans and report equipment faults or fit concerns
+    without delay.
+  suggested_visual: Split visual of meal, water, mattress and cushion checks.
+- slide_number: 9
+  slide_title: Reporting and escalation
+  purpose: Explain what to do when concerns are found.
+  key_points:
+  - Act immediately on red flag findings by offloading pressure and seeking clinical
+    input
+  - Urgently refer category 3, category 4 or deteriorating ulcers
+  - Record findings, body maps, actions and handover information clearly
+  speaker_notes: Prompt escalation prevents further harm. If skin is broken, worsening
+    or linked to urgent red flag concerns, staff should follow local referral routes
+    and document everything they have observed and done. Incident review and audit
+    help services learn and improve.
+  suggested_visual: Escalation pathway from observe to offload, document, refer and
+    review.
+quiz_questions:
+- question: Which person is at higher risk of a pressure ulcer?
+  options:
+    A: Someone mobile, hydrated and changing position independently
+    B: Someone with reduced mobility, poor intake and incontinence
+    C: Someone who walks daily and has intact skin
+    D: Someone with no history of skin damage and no devices
+  correct_answer: B
+  explanation: Reduced mobility, poor nutrition or hydration and moisture from incontinence
+    are key risk factors.
+- question: What does the K in aSSKINg stand for?
+  options:
+    A: Keep moving
+    B: Keep records only
+    C: Know the diagnosis
+    D: Kitchen hygiene
+  correct_answer: A
+  explanation: The aSSKINg framework includes Keep moving as a core prevention action.
+- question: Which finding should be treated as an early warning sign of pressure damage?
+  options:
+    A: Skin that briefly blanches and returns to normal
+    B: Non-blanching redness or discolouration over a bony area
+    C: A healed scar from years ago with no change
+    D: Warm hands after exercise
+  correct_answer: B
+  explanation: Non-blanching redness or discolouration is a recognised warning sign
+    and needs action.
+- question: Why must staff be careful when checking skin on darker skin tones?
+  options:
+    A: Because pressure damage cannot happen
+    B: Because redness is always obvious
+    C: Because colour change may appear darker, grey or purple rather than red
+    D: Because blanch testing is never needed
+  correct_answer: C
+  explanation: Pressure damage can look different on darker skin, so staff should
+    use touch, pain reports and comparison as well as sight.
+- question: What should you do if a person repeatedly declines repositioning?
+  options:
+    A: Stop offering it and say nothing
+    B: Force the move
+    C: Document the refusal and review the care plan and strategies
+    D: Only tell staff at the next monthly meeting
+  correct_answer: C
+  explanation: Refusals must be recorded and the care plan updated so safer, person-centred
+    strategies can be agreed.
+- question: Why is pressure ulcer prevention so important?
+  options:
+    A: Because pressure ulcers are only a paperwork issue
+    B: Because they can cause pain, infection, distress and avoidable harm
+    C: Because they only matter in hospitals
+    D: Because they always heal quickly without treatment
+  correct_answer: B
+  explanation: Pressure ulcers can be very painful and lead to infection, delayed
+    recovery and significant distress. Preventing them is safer and kinder than treating
+    established damage.
+- question: What is the main purpose of a recognised pressure ulcer risk assessment
+    tool?
+  options:
+    A: To replace observation and judgement completely
+    B: To support structured assessment alongside clinical judgement and observation
+    C: To decide who should receive personal care
+    D: To prove a person will definitely develop skin damage
+  correct_answer: B
+  explanation: Risk tools help staff assess people systematically, but they do not
+    replace careful observation of the individual and changes in need.
+- question: Which part of aSSKINg relates most directly to pressure-relieving mattresses
+    or cushions?
+  options:
+    A: Surface
+    B: Giving information
+    C: Nutrition
+    D: Assess risk only
+  correct_answer: A
+  explanation: Surface refers to the support surfaces and equipment used to reduce
+    pressure and protect vulnerable skin.
+- question: Where should staff pay particular attention when checking for early pressure
+    damage?
+  options:
+    A: Only the person’s hands
+    B: Common pressure areas and beneath medical devices
+    C: Only places covered by clothing
+    D: Only areas the person says feel normal
+  correct_answer: B
+  explanation: Pressure damage often occurs over bony prominences and can also develop
+    under equipment such as masks, tubing or other devices.
+- question: How does safe repositioning help prevent pressure ulcers?
+  options:
+    A: It eliminates the need for skin checks
+    B: It relieves prolonged pressure and reduces friction and shear
+    C: It hardens the skin
+    D: It is only helpful once a wound is present
+  correct_answer: B
+  explanation: Changing position reduces the time tissue is exposed to pressure and
+    helps lower friction and shear, both of which contribute to skin damage.
+- question: Which skin care action is most appropriate for someone at risk of pressure
+    damage?
+  options:
+    A: Rub reddened areas vigorously to improve circulation
+    B: Keep skin clean, dry and gently moisturised using suitable products
+    C: Leave the skin damp after washing
+    D: Use any fragranced product available
+  correct_answer: B
+  explanation: At-risk skin should be cared for gently. Keeping it clean, dry and
+    appropriately moisturised helps maintain skin integrity without causing further
+    damage.
+- question: Why does incontinence increase pressure ulcer risk?
+  options:
+    A: Because moisture can weaken the skin and make damage more likely
+    B: Because continence pads always cause ulcers
+    C: Because wet skin heals faster
+    D: Because incontinence prevents all movement
+  correct_answer: A
+  explanation: Moisture from urine or faeces can damage and soften the skin, making
+    it more vulnerable to pressure and shear.
+- question: What should staff do if a pressure-relieving cushion appears faulty or
+    unsuitable?
+  options:
+    A: Keep using it until the annual review
+    B: Report the issue promptly and follow local equipment escalation processes
+    C: Replace it with any pillow without recording the change
+    D: Ignore it if the person seems comfortable at the time
+  correct_answer: B
+  explanation: Faulty or inappropriate equipment can increase risk. Prompt reporting
+    helps ensure the person has the right surface and prevents further harm.
+- question: How do poor nutrition and dehydration affect skin integrity?
+  options:
+    A: They make no difference to tissue health
+    B: They increase risk and can slow healing if damage occurs
+    C: They only matter once an ulcer reaches category 4
+    D: They can be ignored if repositioning is done
+  correct_answer: B
+  explanation: Tissue needs adequate food and fluids. Poor intake can increase the
+    chance of damage and make healing slower if the skin does break down.
+- question: Which of the following should be recorded when repositioning support is
+    provided?
+  options:
+    A: Only whether the worker feels busy
+    B: Positions used, frequency and any refusals or difficulties
+    C: Only the colour of the bedding
+    D: Nothing unless skin is already broken
+  correct_answer: B
+  explanation: Clear records show what prevention support has been provided and help
+    the team review whether current strategies are effective.
+- question: What is the best response to a red flag skin finding?
+  options:
+    A: Wait until the next routine review
+    B: Offload pressure, document clearly and seek prompt clinical input
+    C: Apply perfumed cream and check again next week
+    D: Tell the person it is probably normal ageing
+  correct_answer: B
+  explanation: Prompt action on concerning skin changes helps prevent further deterioration
+    and ensures the person gets the right assessment and treatment quickly.
+- question: Why is it unsafe to rely on skin colour alone when assessing pressure
+    damage?
+  options:
+    A: Because skin assessment should also include pain, temperature, firmness and
+      comparison with surrounding tissue
+    B: Because colour never changes
+    C: Because only broken skin matters
+    D: Because assessment should be left to memory
+  correct_answer: A
+  explanation: Pressure damage can present differently across skin tones. Touch, pain
+    reports and other changes are important parts of a full assessment.
+- question: Which statement about previous pressure ulcers is correct?
+  options:
+    A: Once healed, they do not affect future risk
+    B: A history of pressure ulcers increases future risk and should inform care planning
+    C: They only matter if they happened in hospital
+    D: They replace the need for any other assessment
+  correct_answer: B
+  explanation: Previous pressure damage is a significant risk factor and should be
+    considered alongside the person’s current mobility, skin condition and health
+    status.
+- question: Why is giving information included in the aSSKINg framework?
+  options:
+    A: Because people and carers should understand risks and prevention actions
+    B: Because written leaflets prevent all ulcers
+    C: Because staff should avoid explaining care
+    D: Because only managers need the information
+  correct_answer: A
+  explanation: Sharing information helps people, carers and staff understand why prevention
+    steps matter and supports consistent action across the care team.
+- question: What makes a pressure ulcer care plan useful in everyday practice?
+  options:
+    A: It lists only the person’s diagnosis
+    B: It gives clear prevention actions, review points and escalation routes for
+      staff to follow
+    C: It is kept hidden from front-line staff
+    D: It is updated only once a year regardless of change
+  correct_answer: B
+  explanation: A practical care plan tells staff exactly what to do, when to review
+    and how to escalate concerns so prevention happens consistently.
+compliance_notes:
+- Use local risk tools, body maps and reposition charts consistently.
+- Escalate urgent skin concerns through agreed clinical and safeguarding routes.
+- Audit documentation, equipment checks and incident themes regularly.
+handoff_prompt: Turn this into a practical clinical deck with strong visual teaching
+  on early skin changes, positioning and the aSSKINg framework. Use inclusive skin
+  tone examples and body maps to avoid bias. Keep slides uncluttered and action-focused,
+  with simple icons for nutrition, continence, movement and support surfaces. The
+  overall feel should be calm, preventative and respectful of dignity.
+assessment_rules:
+  questions_per_attempt: 5
+  pass_mark_percent: 80
+  randomise_question_subset: true
+  randomise_answer_order: true
+  reshuffle_on_retake: true
