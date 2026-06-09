@@ -13,7 +13,8 @@ Use this skill to hand another agent a ready-made care e-learning dataset instea
 2. Use `scripts/extract_course.py --list` or `--course-id <id>` to inspect or extract a single course from `assets/data/all_courses.yaml`.
 3. If another agent needs separate files, run `scripts/split_courses.py --outdir <dir>` to create one YAML file per course.
 4. Use `assets/data/SLIDE_DECK_AGENT_PROMPT.md` as the base instruction for the deck-building agent.
-5. Hand over either:
+5. Require the deck-building agent to use **Higgsfield MCP and Skills** for slide imagery, icons and animated motion graphics rather than relying on bland default visuals.
+6. Hand over either:
    - one extracted course YAML for single-deck generation, or
    - the full `assets/data/all_courses.yaml` bundle plus the prompt for batch work.
 
@@ -25,6 +26,7 @@ Use this skill to hand another agent a ready-made care e-learning dataset instea
 - `assets/data/COURSE_SCHEMA.md` — output schema
 - `assets/data/SLIDE_DECK_AGENT_PROMPT.md` — base prompt for the next agent
 - `assets/data/ASSESSMENT_SPEC.md` — assessment rules for LMS or deck-builder implementation
+- `assets/data/INTERACTIVITY_SPEC.md` — interaction and engagement requirements for the finished e-learning
 
 ## Expected course structure
 
@@ -47,6 +49,8 @@ Each course document already includes:
 - Preserve course ids and slide order.
 - Do not invent extra legal or clinical claims beyond the supplied dataset.
 - Prefer community and domiciliary care visuals over hospital-only imagery unless the course topic requires otherwise.
+- For Claude Code builds, require Higgsfield MCP and Skills for images, icons and animated motion graphics.
+- Default to interactive e-learning, not static slides: include click-to-reveal, matching, drag-and-drop, hotspot or mini-check interactions where the platform supports them.
 
 ## Resources
 

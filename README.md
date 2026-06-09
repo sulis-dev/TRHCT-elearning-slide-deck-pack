@@ -10,6 +10,7 @@ Policy-grounded adult health and social care course content for building e-learn
 - **Clustered bundles** for grouped handoff in `assets/data/cluster_*.yaml`
 - **Slide-deck handoff prompt** in `assets/data/SLIDE_DECK_AGENT_PROMPT.md`
 - **Assessment rules** in `assets/data/ASSESSMENT_SPEC.md`
+- **Interactivity requirements** in `assets/data/INTERACTIVITY_SPEC.md`
 - **Schema** in `assets/data/COURSE_SCHEMA.md`
 - **Helper scripts** to list, extract, or split courses
 
@@ -35,7 +36,15 @@ Assessment target:
 - **1 correct answer**
 - **reshuffle on retake where supported**
 
-See `assets/data/ASSESSMENT_SPEC.md`.
+Engagement target:
+
+- interactive learning moments throughout the module
+- click-to-reveal content blocks
+- matching / sequencing / drag-and-drop where supported
+- mini knowledge checks between sections
+- custom visuals, icons and motion graphics via **Higgsfield MCP and Skills** for Claude Code builds
+
+See `assets/data/ASSESSMENT_SPEC.md` and `assets/data/INTERACTIVITY_SPEC.md`.
 
 ## Quick use
 
@@ -62,3 +71,4 @@ python3 scripts/split_courses.py --outdir out/courses
 - UK English throughout
 - Written for adult social care / domiciliary care context
 - Grounded in source policy references bundled into each course YAML
+- Intended for interactive e-learning, not static decks

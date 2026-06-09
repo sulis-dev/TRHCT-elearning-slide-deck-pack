@@ -27,3 +27,17 @@ For each course, use:
 If the target platform supports quiz engines natively, configure the random draw and pass mark in the LMS.
 
 If the target platform is slide-only, still keep the 20-question bank intact and pass this spec to the developer building the assessment layer.
+
+## Engagement requirement
+
+Do not rely on the final scored quiz alone.
+
+The course should also include lightweight in-module interactions where supported, for example:
+
+- click to reveal more information
+- match the item to the correct description
+- drag and drop into the correct category or sequence
+- hotspot or tap-to-explore diagrams
+- short knowledge checks between content sections
+
+These interactions should support attention, recall and understanding, not just decoration.
